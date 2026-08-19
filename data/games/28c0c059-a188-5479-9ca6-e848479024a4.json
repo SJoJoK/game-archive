@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "28c0c059-a188-5479-9ca6-e848479024a4",
+  "slug": "douban-27663467",
+  "title": "美妙世界：最终混音 すばらしきこのせかい -Final",
+  "original_title": "Remix-",
+  "full_title": "美妙世界：最终混音 すばらしきこのせかい -Final Remix-",
+  "external_ids": {
+    "douban": "27663467"
+  },
+  "release": {
+    "dates": [
+      "2018-09-27"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "NS / 角色扮演 / 动作 / 2018-09-27 / 2018-09-27"
+  },
+  "cover": {
+    "path": "/covers/douban-27663467.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29840738.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "654f97fb-406d-5924-8a07-72e6972f671a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-07-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27663467",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27663467/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

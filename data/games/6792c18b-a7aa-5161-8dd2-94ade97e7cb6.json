@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "6792c18b-a7aa-5161-8dd2-94ade97e7cb6",
+  "slug": "douban-35932929",
+  "title": "最终幻想7 核心危机 重聚",
+  "original_title": "CRISIS CORE –FINAL FANTASY VII– REUNION",
+  "full_title": "最终幻想7 核心危机 重聚 CRISIS CORE –FINAL FANTASY VII– REUNION",
+  "external_ids": {
+    "douban": "35932929"
+  },
+  "release": {
+    "dates": [
+      "2022-12-13"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2022-12-13 / 2022-12-13"
+  },
+  "cover": {
+    "path": "/covers/douban-35932929.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34310021.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6084faa0-f85d-5226-9d91-936525b8ac0b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35932929",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35932929/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

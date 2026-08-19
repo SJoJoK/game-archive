@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "818bd347-979d-52b1-a340-cb6b832b7309",
+  "slug": "douban-26732291",
+  "title": "神界：原罪2",
+  "original_title": "Divinity: Original Sin II",
+  "full_title": "神界：原罪2 Divinity: Original Sin II",
+  "external_ids": {
+    "douban": "26732291"
+  },
+  "release": {
+    "dates": [
+      "2017-09-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPAD",
+      "PS5",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / IPAD / PS5 / NS / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 2017-09-14 / 2017-09-14"
+  },
+  "cover": {
+    "path": "/covers/douban-26732291.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29603142.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e08ee71f-5166-502f-a60f-bb5285158b6d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26732291",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26732291/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

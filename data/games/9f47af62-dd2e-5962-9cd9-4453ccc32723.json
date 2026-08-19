@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "9f47af62-dd2e-5962-9cd9-4453ccc32723",
+  "slug": "douban-36437468",
+  "title": "波斯王子：失落的王冠",
+  "original_title": "Prince of Persia: The Lost Crown",
+  "full_title": "波斯王子：失落的王冠 Prince of Persia: The Lost Crown",
+  "external_ids": {
+    "douban": "36437468"
+  },
+  "release": {
+    "dates": [
+      "2024-01-18"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / IPHN / ANDR / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2024-01-18 / 2024-01-18"
+  },
+  "cover": {
+    "path": "/covers/douban-36437468.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34557012.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "aa54f699-434a-5d9c-9fc0-dfe1ecf9f72e",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-01-11",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36437468",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36437468/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

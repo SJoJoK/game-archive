@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "6177b972-efcc-5966-822d-0336254f6e8a",
+  "slug": "douban-10735285",
+  "title": "无主之地2",
+  "original_title": "Borderlands 2",
+  "full_title": "无主之地2 Borderlands 2",
+  "external_ids": {
+    "douban": "10735285"
+  },
+  "release": {
+    "dates": [
+      "2012-09-18"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360",
+      "VITA"
+    ],
+    "genres": [
+      "角色扮演",
+      "第一人称射击"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / XONE / PS3 / X360 / VITA / 角色扮演 / 第一人称射击 / 2012-09-18 / 2012-09-18"
+  },
+  "cover": {
+    "path": "/covers/douban-10735285.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s28475473.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "7fb2899b-3483-5f3d-a795-44da5c4d45f7",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10735285",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10735285/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

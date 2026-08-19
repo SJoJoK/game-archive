@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "cebd4e28-ce45-502c-b6a1-b68881697db4",
+  "slug": "douban-35097630",
+  "title": "迷失",
+  "original_title": "Stray",
+  "full_title": "迷失 Stray",
+  "external_ids": {
+    "douban": "35097630"
+  },
+  "release": {
+    "dates": [
+      "2022-07-19"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / PS4 / 冒险 / 2022-07-19 / 2022-07-19"
+  },
+  "cover": {
+    "path": "/covers/douban-35097630.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33974084.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "7f47f823-947d-54a5-9b1b-131077d90dbe",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35097630",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35097630/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

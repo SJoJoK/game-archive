@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "1cc40147-2a4c-5175-9e77-b33cb88d80d1",
+  "slug": "douban-36093172",
+  "title": "人中之龙7外传 无名之龙 龍が如く7 外伝 名を消した男",
+  "original_title": null,
+  "full_title": "人中之龙7外传 无名之龙 龍が如く7 外伝 名を消した男",
+  "external_ids": {
+    "douban": "36093172"
+  },
+  "release": {
+    "dates": [
+      "2023-11-08"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 冒险 / 动作 / 2023-11-08 / 2023-11-08"
+  },
+  "cover": {
+    "path": "/covers/douban-36093172.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34615667.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1177fb70-153d-50c0-b923-9704db182fe6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-04-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36093172",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36093172/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

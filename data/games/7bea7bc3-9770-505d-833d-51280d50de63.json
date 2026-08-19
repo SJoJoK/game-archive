@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "7bea7bc3-9770-505d-833d-51280d50de63",
+  "slug": "douban-26909062",
+  "title": "影之诗 シャドウバース",
+  "original_title": null,
+  "full_title": "影之诗 シャドウバース",
+  "external_ids": {
+    "douban": "26909062"
+  },
+  "release": {
+    "dates": [
+      "2016-06-17"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "ANDR"
+    ],
+    "genres": [
+      "卡牌"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / ANDR / 卡牌 / 2016-06-17"
+  },
+  "cover": {
+    "path": "/covers/douban-26909062.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29694121.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2ac14955-b34c-5e14-8fda-4c359c03118c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26909062",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26909062/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

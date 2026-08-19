@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "d8b30e16-eeb1-561b-bda8-19c1365dfef6",
+  "slug": "douban-27031325",
+  "title": "女神异闻录2：罪 ペルソナ2 罪",
+  "original_title": null,
+  "full_title": "女神异闻录2：罪 ペルソナ2 罪",
+  "external_ids": {
+    "douban": "27031325"
+  },
+  "release": {
+    "dates": [
+      "1999-06-24"
+    ],
+    "platforms": [
+      "PS1",
+      "PSP"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PS1 / PSP / 角色扮演 / 1999-06-24"
+  },
+  "cover": {
+    "path": "/covers/douban-27031325.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s9090977.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f9fdb2c8-d139-550e-bd39-4456240453cd",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-09-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27031325",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27031325/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

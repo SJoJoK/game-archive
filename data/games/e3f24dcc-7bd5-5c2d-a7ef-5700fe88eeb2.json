@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "e3f24dcc-7bd5-5c2d-a7ef-5700fe88eeb2",
+  "slug": "douban-10757839",
+  "title": "火炬之光2",
+  "original_title": "Torchlight II",
+  "full_title": "火炬之光2 Torchlight II",
+  "external_ids": {
+    "douban": "10757839"
+  },
+  "release": {
+    "dates": [
+      "2012-09-20"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / XONE / 角色扮演 / 动作 / 2012-09-20"
+  },
+  "cover": {
+    "path": "/covers/douban-10757839.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s10199790.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "60cecf90-c8d6-5744-860d-ccae8a5d9440",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10757839",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10757839/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "ead7d4dc-5541-5810-8ca4-953f128ad495",
+  "slug": "douban-27068383",
+  "title": "怪物猎人 世界 モンスターハンター：ワールド",
+  "original_title": null,
+  "full_title": "怪物猎人 世界 モンスターハンター：ワールド",
+  "external_ids": {
+    "douban": "27068383"
+  },
+  "release": {
+    "dates": [
+      "2018-01-26"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2018-01-26 / 2018-01-26"
+  },
+  "cover": {
+    "path": "/covers/douban-27068383.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29552023.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8197ce4e-1a2f-5ed1-992d-dae518ff6041",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27068383",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27068383/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

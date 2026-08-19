@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "dde158b8-e994-5207-8526-476eda6f3698",
+  "slug": "douban-26682759",
+  "title": "巫师3：狂猎 血与酒",
+  "original_title": "The Witcher 3: Wild Hunt - Blood and Wine",
+  "full_title": "巫师3：狂猎 血与酒 The Witcher 3: Wild Hunt - Blood and Wine",
+  "external_ids": {
+    "douban": "26682759"
+  },
+  "release": {
+    "dates": [
+      "2016-05-31"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2016-05-31 / 2016-05-31"
+  },
+  "cover": {
+    "path": "/covers/douban-26682759.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29296639.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8783acbb-8d31-5e50-98df-9e985629565d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-14",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26682759",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26682759/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

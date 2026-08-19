@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "139541f2-c108-5459-aaba-afef9fadf6ed",
+  "slug": "douban-26368518",
+  "title": "泰坦之魂",
+  "original_title": "Titan Souls",
+  "full_title": "泰坦之魂 Titan Souls",
+  "external_ids": {
+    "douban": "26368518"
+  },
+  "release": {
+    "dates": [
+      "2015-04-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS4",
+      "VITA"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS4 / VITA / 冒险 / 动作 / 2015-04-14"
+  },
+  "cover": {
+    "path": "/covers/douban-26368518.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s28050973.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c4aeb410-adcf-5542-b041-434cbacf5416",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26368518",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26368518/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

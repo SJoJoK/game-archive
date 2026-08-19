@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "b9e2834a-3900-5c03-9237-f3e3fff11a5b",
+  "slug": "douban-26653629",
+  "title": "OPUS：地球計畫",
+  "original_title": null,
+  "full_title": "OPUS：地球計畫",
+  "external_ids": {
+    "douban": "26653629"
+  },
+  "release": {
+    "dates": [
+      "2015-10-16"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 冒险 / 2015-10-16"
+  },
+  "cover": {
+    "path": "/covers/douban-26653629.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34721741.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "cb4b82ac-8a9a-5968-b0c0-a7cd7b1ad41a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26653629",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26653629/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "6ea6dc9a-6a33-505f-b7d1-5a0aba4c9ba7",
+  "slug": "douban-35863813",
+  "title": "九日",
+  "original_title": "Nine Sols",
+  "full_title": "九日 Nine Sols",
+  "external_ids": {
+    "douban": "35863813"
+  },
+  "release": {
+    "dates": [
+      "2024-05-29"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2024-05-29 / 2024-05-29"
+  },
+  "cover": {
+    "path": "/covers/douban-35863813.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34653904.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b3288dc4-e243-5833-a732-205f5c47afc0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-07-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35863813",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35863813/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

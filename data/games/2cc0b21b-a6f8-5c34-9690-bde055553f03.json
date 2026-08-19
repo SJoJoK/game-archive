@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "2cc0b21b-a6f8-5c34-9690-bde055553f03",
+  "slug": "douban-35593322",
+  "title": "暗喻幻想：ReFantazio",
+  "original_title": "Metaphor: ReFantazio",
+  "full_title": "暗喻幻想：ReFantazio Metaphor: ReFantazio",
+  "external_ids": {
+    "douban": "35593322"
+  },
+  "release": {
+    "dates": [
+      "2024-10-11"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS 2",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS 2 / PS4 / 角色扮演 / 冒险 / 策略 / 2024-10-11 / 2024-10-11"
+  },
+  "cover": {
+    "path": "/covers/douban-35593322.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34976431.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "cb3684ef-f1f9-5ed2-afba-9016b85ff2cc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-02-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35593322",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35593322/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "cd077a64-c9d6-5ecd-bbc0-c0259b7103f6",
+  "slug": "douban-27159508",
+  "title": "陷阵之志",
+  "original_title": "Into the Breach",
+  "full_title": "陷阵之志 Into the Breach",
+  "external_ids": {
+    "douban": "27159508"
+  },
+  "release": {
+    "dates": [
+      "2018-02-27"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS"
+    ],
+    "genres": [
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / 策略 / 2018-02-27"
+  },
+  "cover": {
+    "path": "/covers/douban-27159508.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s35014897.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "53d31337-6df5-58e0-9e34-b4f9eb936994",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27159508",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27159508/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

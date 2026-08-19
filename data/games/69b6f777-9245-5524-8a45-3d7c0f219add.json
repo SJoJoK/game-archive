@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "69b6f777-9245-5524-8a45-3d7c0f219add",
+  "slug": "douban-35083393",
+  "title": "地狱把妹王",
+  "original_title": "Helltaker",
+  "full_title": "地狱把妹王 Helltaker",
+  "external_ids": {
+    "douban": "35083393"
+  },
+  "release": {
+    "dates": [
+      "2020-05-11"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / 益智 / 冒险 / 2020-05-11"
+  },
+  "cover": {
+    "path": "/covers/douban-35083393.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33942190.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "64c11167-0a48-59a1-ad2a-d33f36665bf8",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35083393",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35083393/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

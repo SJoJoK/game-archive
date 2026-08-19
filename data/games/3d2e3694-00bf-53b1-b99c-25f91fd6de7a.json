@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "3d2e3694-00bf-53b1-b99c-25f91fd6de7a",
+  "slug": "douban-36093174",
+  "title": "如龙8 龍が如く8",
+  "original_title": null,
+  "full_title": "如龙8 龍が如く8",
+  "external_ids": {
+    "douban": "36093174"
+  },
+  "release": {
+    "dates": [
+      "2024-01-26"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 动作 / 2024-01-26 / 2024-01-26"
+  },
+  "cover": {
+    "path": "/covers/douban-36093174.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34724715.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4dcdba0a-d660-531b-9782-382bf7325974",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-07-08",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36093174",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36093174/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

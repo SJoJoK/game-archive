@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "80fc8dab-743b-5e01-b095-1f048dbac610",
+  "slug": "douban-26791492",
+  "title": "席德·梅尔的文明VI",
+  "original_title": "Sid Meier's Civilization VI",
+  "full_title": "席德·梅尔的文明VI Sid Meier's Civilization VI",
+  "external_ids": {
+    "douban": "26791492"
+  },
+  "release": {
+    "dates": [
+      "2016-10-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / 策略 / 2016-10-21 / 2016-10-21"
+  },
+  "cover": {
+    "path": "/covers/douban-26791492.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s28716454.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8939fe6f-4254-5098-838d-db19eec4d3b6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-12-11",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26791492",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26791492/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

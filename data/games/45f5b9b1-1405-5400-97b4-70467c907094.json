@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "45f5b9b1-1405-5400-97b4-70467c907094",
+  "slug": "douban-34429166",
+  "title": "破晓传说 テイルズ オブ アライズ",
+  "original_title": null,
+  "full_title": "破晓传说 テイルズ オブ アライズ",
+  "external_ids": {
+    "douban": "34429166"
+  },
+  "release": {
+    "dates": [
+      "2021-09-09"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 2021-09-09 / 2021-09-09"
+  },
+  "cover": {
+    "path": "/covers/douban-34429166.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s35545377.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ea4bc4ea-27d1-545a-9332-83ed3aa99078",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34429166",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34429166/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

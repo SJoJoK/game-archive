@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "6462416c-d50f-520f-aed2-ba029e5b2ac4",
+  "slug": "douban-36185144",
+  "title": "哈迪斯2",
+  "original_title": "Hades II",
+  "full_title": "哈迪斯2 Hades II",
+  "external_ids": {
+    "douban": "36185144"
+  },
+  "release": {
+    "dates": [
+      "2024-05-07",
+      "2025-09-25"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / NS 2 / 乱斗/清版 / 角色扮演 / 动作 / 2024-05-07 / 2025-09-25"
+  },
+  "cover": {
+    "path": "/covers/douban-36185144.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34373702.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4b398da8-b261-5b5d-bcd1-e9da636833eb",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-10-06",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36185144",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36185144/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

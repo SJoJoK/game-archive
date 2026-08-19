@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "4fd11746-20b1-52b5-978b-02936de5e741",
+  "slug": "douban-30259284",
+  "title": "无主之地3",
+  "original_title": "Borderlands 3",
+  "full_title": "无主之地3 Borderlands 3",
+  "external_ids": {
+    "douban": "30259284"
+  },
+  "release": {
+    "dates": [
+      "2019-09-13"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2019-09-13 / 2019-09-13"
+  },
+  "cover": {
+    "path": "/covers/douban-30259284.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33474204.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a82d108a-c2a2-5656-9e03-5ab47123ca45",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30259284",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30259284/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

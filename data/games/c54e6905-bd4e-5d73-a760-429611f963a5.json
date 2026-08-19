@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "c54e6905-bd4e-5d73-a760-429611f963a5",
+  "slug": "douban-37304983",
+  "title": "怪物火车2",
+  "original_title": "Monster Train 2",
+  "full_title": "怪物火车2 Monster Train 2",
+  "external_ids": {
+    "douban": "37304983"
+  },
+  "release": {
+    "dates": [
+      "2025-05-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / 卡牌 / 策略 / 2025-05-21 / 2025-05-21"
+  },
+  "cover": {
+    "path": "/covers/douban-37304983.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s35158383.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0f877a9b-f048-5df3-9ace-8921d4841bb2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-07-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "37304983",
+        "action": "collect",
+        "url": "https://www.douban.com/game/37304983/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

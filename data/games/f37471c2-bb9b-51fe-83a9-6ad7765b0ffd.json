@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "f37471c2-bb9b-51fe-83a9-6ad7765b0ffd",
+  "slug": "douban-35921439",
+  "title": "死亡搁浅2：冥滩之上",
+  "original_title": "DEATH STRANDING 2: ON THE BEACH",
+  "full_title": "死亡搁浅2：冥滩之上 DEATH STRANDING 2: ON THE BEACH",
+  "external_ids": {
+    "douban": "35921439"
+  },
+  "release": {
+    "dates": [
+      "2025-06-26"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / 射击 / 冒险 / 动作 / 2025-06-26 / 2025-06-26"
+  },
+  "cover": {
+    "path": "/covers/douban-35921439.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34776254.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6354b02d-2279-5fd6-adeb-6d2509d590a6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-08-05",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35921439",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35921439/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

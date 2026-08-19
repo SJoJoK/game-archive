@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "0f85c910-6fa2-582c-b8b2-4584eff52762",
+  "slug": "douban-25788206",
+  "title": "史丹利的寓言",
+  "original_title": "The Stanley Parable",
+  "full_title": "史丹利的寓言 The Stanley Parable",
+  "external_ids": {
+    "douban": "25788206"
+  },
+  "release": {
+    "dates": [
+      "2013-10-17"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "模拟",
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 模拟 / 角色扮演 / 冒险 / 2013-10-17"
+  },
+  "cover": {
+    "path": "/covers/douban-25788206.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29890883.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a2dc4cc8-ce5d-59f6-bcb9-bbfe2a157dd2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-06-06",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25788206",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25788206/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

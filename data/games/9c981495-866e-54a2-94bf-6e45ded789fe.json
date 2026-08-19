@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "9c981495-866e-54a2-94bf-6e45ded789fe",
+  "slug": "douban-34438576",
+  "title": "霓虹深渊",
+  "original_title": "Neon Abyss",
+  "full_title": "霓虹深渊 Neon Abyss",
+  "external_ids": {
+    "douban": "34438576"
+  },
+  "release": {
+    "dates": [
+      "2020-07-14"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "XBOX"
+    ],
+    "genres": [
+      "横版过关",
+      "乱斗",
+      "清版",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / XBOX / 横版过关 / 乱斗/清版 / 射击 / 动作 / 2020-07-14"
+  },
+  "cover": {
+    "path": "/covers/douban-34438576.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34076125.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4ae36b71-a0ea-5d82-a7d9-49a6a664ad70",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34438576",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34438576/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

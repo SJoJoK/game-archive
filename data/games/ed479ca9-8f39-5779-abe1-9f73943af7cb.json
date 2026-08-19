@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "ed479ca9-8f39-5779-abe1-9f73943af7cb",
+  "slug": "douban-26757944",
+  "title": "死栓",
+  "original_title": "DEADBOLT",
+  "full_title": "死栓 DEADBOLT",
+  "external_ids": {
+    "douban": "26757944"
+  },
+  "release": {
+    "dates": [
+      "2016-03-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS"
+    ],
+    "genres": [
+      "横版过关",
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / 横版过关 / 角色扮演 / 动作 / 2016-03-14"
+  },
+  "cover": {
+    "path": "/covers/douban-26757944.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s28561995.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a325bd49-b0a4-5777-826b-1aa886abebaf",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26757944",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26757944/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

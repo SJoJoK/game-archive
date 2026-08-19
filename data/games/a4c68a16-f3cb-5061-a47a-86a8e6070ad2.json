@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "a4c68a16-f3cb-5061-a47a-86a8e6070ad2",
+  "slug": "douban-35493131",
+  "title": "小缇娜的奇幻之地",
+  "original_title": "Tiny Tina's Wonderlands",
+  "full_title": "小缇娜的奇幻之地 Tiny Tina's Wonderlands",
+  "external_ids": {
+    "douban": "35493131"
+  },
+  "release": {
+    "dates": [
+      "2022-03-25"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2022-03-25 / 2022-03-25"
+  },
+  "cover": {
+    "path": "/covers/douban-35493131.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33997437.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b3d2c9a5-fe18-5068-ae8a-98e47f0f2310",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35493131",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35493131/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

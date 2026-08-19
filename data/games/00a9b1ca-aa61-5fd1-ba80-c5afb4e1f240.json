@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "00a9b1ca-aa61-5fd1-ba80-c5afb4e1f240",
+  "slug": "douban-26439051",
+  "title": "女神异闻录4 无敌究极后桥背摔",
+  "original_title": "Persona 4: The Ultimax Ultra Suplex Hold",
+  "full_title": "女神异闻录4 无敌究极后桥背摔 Persona 4: The Ultimax Ultra Suplex Hold",
+  "external_ids": {
+    "douban": "26439051"
+  },
+  "release": {
+    "dates": [
+      "2014-08-28"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "PS3",
+      "X360",
+      "ARC"
+    ],
+    "genres": [
+      "格斗",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / PS3 / X360 / ARC / 格斗 / 冒险 / 2014-08-28"
+  },
+  "cover": {
+    "path": "/covers/douban-26439051.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29681507.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "625d3c3f-9fea-5e17-bdda-8b15673b9556",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26439051",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26439051/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "66423981-bc51-5aad-bfb7-72bdded9918d",
+  "slug": "douban-36918084",
+  "title": "孤山独影",
+  "original_title": "Cairn",
+  "full_title": "孤山独影 Cairn",
+  "external_ids": {
+    "douban": "36918084"
+  },
+  "release": {
+    "dates": [
+      "2026-01-29"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "genres": [
+      "模拟",
+      "冒险",
+      "体育",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / 模拟 / 冒险 / 体育 / 动作 / 2026-01-29 / 2026-01-29"
+  },
+  "cover": {
+    "path": "/covers/douban-36918084.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35584265.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "7929cab5-b119-5e17-8d35-67cd00fe2dc5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-02-11",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36918084",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36918084/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

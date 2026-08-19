@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "ea7e2ba4-755c-57e8-886b-b78f62c50574",
+  "slug": "douban-10755444",
+  "title": "席德·梅尔的文明V",
+  "original_title": "Sid Meier's Civilization V",
+  "full_title": "席德·梅尔的文明V Sid Meier's Civilization V",
+  "external_ids": {
+    "douban": "10755444"
+  },
+  "release": {
+    "dates": [
+      "2010-09-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "模拟",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 模拟 / 策略 / 2010-09-21"
+  },
+  "cover": {
+    "path": "/covers/douban-10755444.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29323132.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b785ac90-e248-54ac-9e1a-6ddd85990579",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10755444",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10755444/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

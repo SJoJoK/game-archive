@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "9a9b92fe-4dd6-53e1-b44c-3e9bd5466af4",
+  "slug": "douban-26426292",
+  "title": "挺进地牢",
+  "original_title": "Enter the Gungeon",
+  "full_title": "挺进地牢 Enter the Gungeon",
+  "external_ids": {
+    "douban": "26426292"
+  },
+  "release": {
+    "dates": [
+      "2016-04-05"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / ANDR / NS / PS4 / XONE / Stadia / 乱斗/清版 / 射击 / 动作 / 2016-04-05"
+  },
+  "cover": {
+    "path": "/covers/douban-26426292.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29967371.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "afa70212-2fee-5528-beae-558f1cf1c5c1",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26426292",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26426292/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

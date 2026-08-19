@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "4b589285-d341-513b-b827-5e241c19c38a",
+  "slug": "douban-30460100",
+  "title": "空洞骑士：丝之歌",
+  "original_title": "Hollow Knight: Silksong",
+  "full_title": "空洞骑士：丝之歌 Hollow Knight: Silksong",
+  "external_ids": {
+    "douban": "30460100"
+  },
+  "release": {
+    "dates": [
+      "2025-09-04"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2025-09-04 / 2025-09-04"
+  },
+  "cover": {
+    "path": "/covers/douban-30460100.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s35250871.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "76b44af6-627b-55f7-aa0a-13f6b9c18e4a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-10-03",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30460100",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30460100/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

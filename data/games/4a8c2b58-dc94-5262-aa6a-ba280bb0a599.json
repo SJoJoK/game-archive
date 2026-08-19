@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "4a8c2b58-dc94-5262-aa6a-ba280bb0a599",
+  "slug": "douban-35810619",
+  "title": "最终幻想7 重生",
+  "original_title": "FINAL FANTASY VII REBIRTH",
+  "full_title": "最终幻想7 重生 FINAL FANTASY VII REBIRTH",
+  "external_ids": {
+    "douban": "35810619"
+  },
+  "release": {
+    "dates": [
+      "2024-02-29"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS 2"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS 2 / 角色扮演 / 冒险 / 动作 / 2024-02-29 / 2024-02-29"
+  },
+  "cover": {
+    "path": "/covers/douban-35810619.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34786150.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b2089ad9-0839-5337-8382-026af2694e0d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-07-10",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35810619",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35810619/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

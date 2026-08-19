@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "36a1c8ce-8673-5d17-a2e6-b021916f6e05",
+  "slug": "douban-35926936",
+  "title": "黎明前20分钟",
+  "original_title": "20 Minutes Till Dawn",
+  "full_title": "黎明前20分钟 20 Minutes Till Dawn",
+  "external_ids": {
+    "douban": "35926936"
+  },
+  "release": {
+    "dates": [
+      "2023-06-08"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "射击",
+      "冒险",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 乱斗/清版 / 射击 / 冒险 / 策略 / 动作 / 2023-06-08"
+  },
+  "cover": {
+    "path": "/covers/douban-35926936.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34253574.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "613d5d0a-2c0a-5ef1-8196-6d335bd6f622",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35926936",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35926936/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "88b382c8-cf13-5b02-aa12-30743643fb08",
+  "slug": "douban-26655017",
+  "title": "寻找天堂",
+  "original_title": "Finding Paradise",
+  "full_title": "寻找天堂 Finding Paradise",
+  "external_ids": {
+    "douban": "26655017"
+  },
+  "release": {
+    "dates": [
+      "2017-12-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / 冒险 / 2017-12-14 / 2017-12-14"
+  },
+  "cover": {
+    "path": "/covers/douban-26655017.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29676121.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8e5cc8a3-2865-550c-8188-e7e21af0ad49",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26655017",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26655017/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

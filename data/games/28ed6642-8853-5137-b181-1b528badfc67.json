@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "28ed6642-8853-5137-b181-1b528badfc67",
+  "slug": "douban-36438621",
+  "title": "女神异闻录5 战略版 ペルソナ5 タクティカ",
+  "original_title": null,
+  "full_title": "女神异闻录5 战略版 ペルソナ5 タクティカ",
+  "external_ids": {
+    "douban": "36438621"
+  },
+  "release": {
+    "dates": [
+      "2023-11-17"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "策略"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 策略 / 2023-11-17 / 2023-11-17"
+  },
+  "cover": {
+    "path": "/covers/douban-36438621.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34557426.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "66cd5dfc-c09f-5b70-b322-c42ca46564ad",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-01-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36438621",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36438621/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

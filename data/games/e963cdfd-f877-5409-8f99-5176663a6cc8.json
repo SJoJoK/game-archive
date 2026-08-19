@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "e963cdfd-f877-5409-8f99-5176663a6cc8",
+  "slug": "douban-27598218",
+  "title": "蔚蓝",
+  "original_title": "Celeste",
+  "full_title": "蔚蓝 Celeste",
+  "external_ids": {
+    "douban": "27598218"
+  },
+  "release": {
+    "dates": [
+      "2018-01-25"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / SD / PS4 / XONE / 横版过关 / 动作 / 2018-01-25 / 2018-01-25"
+  },
+  "cover": {
+    "path": "/covers/douban-27598218.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29676713.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e70f628c-3631-5782-866f-7b172d17f198",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27598218",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27598218/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "fdc70104-876e-58d9-91b5-1a4a1b966d18",
+  "slug": "douban-34430168",
+  "title": "塞尔达传说 王国之泪 ゼルダの伝説 ティアーズ オブ ザ キングダム",
+  "original_title": null,
+  "full_title": "塞尔达传说 王国之泪 ゼルダの伝説 ティアーズ オブ ザ キングダム",
+  "external_ids": {
+    "douban": "34430168"
+  },
+  "release": {
+    "dates": [
+      "2023-05-12"
+    ],
+    "platforms": [
+      "NS",
+      "NS 2"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "NS / NS 2 / 冒险 / 动作 / 2023-05-12 / 2023-05-12"
+  },
+  "cover": {
+    "path": "/covers/douban-34430168.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34308487.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1c95a067-128a-5888-bedb-2a4f3ce0f1d2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34430168",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34430168/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

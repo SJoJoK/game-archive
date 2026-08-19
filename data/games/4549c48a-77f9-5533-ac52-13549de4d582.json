@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "4549c48a-77f9-5533-ac52-13549de4d582",
+  "slug": "douban-27599942",
+  "title": "塞尔达传说 旷野之息 - 英杰们的诗篇 ゼルダの伝説 ブレス オブ ザ ワイルド 英傑たちの詩",
+  "original_title": null,
+  "full_title": "塞尔达传说 旷野之息 - 英杰们的诗篇 ゼルダの伝説 ブレス オブ ザ ワイルド 英傑たちの詩",
+  "external_ids": {
+    "douban": "27599942"
+  },
+  "release": {
+    "dates": [
+      "2017-12-08"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "NS / 冒险 / 动作 / 2017-12-08"
+  },
+  "cover": {
+    "path": "/covers/douban-27599942.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29663617.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1173e30b-3a80-52d0-812e-e6b1ede2554c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27599942",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27599942/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

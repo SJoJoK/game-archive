@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "8f87fdb4-4b1e-5d5f-96d6-8f5ff39c0c8d",
+  "slug": "douban-34428633",
+  "title": "死亡循环",
+  "original_title": "DEATHLOOP",
+  "full_title": "死亡循环 DEATHLOOP",
+  "external_ids": {
+    "douban": "34428633"
+  },
+  "release": {
+    "dates": [
+      "2021-09-14"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX"
+    ],
+    "genres": [
+      "第一人称射击",
+      "益智",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / 第一人称射击 / 益智 / 冒险 / 动作 / 2021-09-14 / 2021-09-14"
+  },
+  "cover": {
+    "path": "/covers/douban-34428633.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33994290.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "48d18183-2f58-588a-baf3-7e4d8def09d6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34428633",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34428633/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

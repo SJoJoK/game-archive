@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "7f9c1d2f-8e5e-597a-aea5-7e95a7264ed3",
+  "slug": "douban-27613262",
+  "title": "诺科",
+  "original_title": "NORCO",
+  "full_title": "诺科 NORCO",
+  "external_ids": {
+    "douban": "27613262"
+  },
+  "release": {
+    "dates": [
+      "2022-03-24"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "文字冒险",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / PS4 / XONE / 横版过关 / 文字冒险 / 角色扮演 / 2022-03-24"
+  },
+  "cover": {
+    "path": "/covers/douban-27613262.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34236105.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "57f1ba56-16e1-5f31-8879-b465ae939994",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-07-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27613262",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27613262/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

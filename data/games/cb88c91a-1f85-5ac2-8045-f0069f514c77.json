@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "cb88c91a-1f85-5ac2-8045-f0069f514c77",
+  "slug": "douban-35205915",
+  "title": "战神：诸神黄昏",
+  "original_title": "God of War: Ragnarok",
+  "full_title": "战神：诸神黄昏 God of War: Ragnarok",
+  "external_ids": {
+    "douban": "35205915"
+  },
+  "release": {
+    "dates": [
+      "2022-11-09"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2022-11-09 / 2022-11-09"
+  },
+  "cover": {
+    "path": "/covers/douban-35205915.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34258197.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c2c4ab02-b944-5046-a0d4-325928eeaaf3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35205915",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35205915/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

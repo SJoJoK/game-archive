@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "cb4572e7-4b11-5fcc-975f-12279d65da91",
+  "slug": "douban-35455575",
+  "title": "审判之逝：湮灭的记忆",
+  "original_title": "LOST JUDGMENT：裁かれざる記憶",
+  "full_title": "审判之逝：湮灭的记忆 LOST JUDGMENT：裁かれざる記憶",
+  "external_ids": {
+    "douban": "35455575"
+  },
+  "release": {
+    "dates": [
+      "2021-09-24"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 冒险 / 动作 / 2021-09-24 / 2021-09-24"
+  },
+  "cover": {
+    "path": "/covers/douban-35455575.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33892495.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "97d17711-8250-56ef-8998-f08d684b038b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-09-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35455575",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35455575/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

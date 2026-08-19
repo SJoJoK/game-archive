@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "1acb7562-088a-5842-ae10-688fd92cb32b",
+  "slug": "douban-26411799",
+  "title": "艾迪芬奇的记忆",
+  "original_title": "What Remains of Edith Finch",
+  "full_title": "艾迪芬奇的记忆 What Remains of Edith Finch",
+  "external_ids": {
+    "douban": "26411799"
+  },
+  "release": {
+    "dates": [
+      "2017-04-25"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 冒险 / 2017-04-25"
+  },
+  "cover": {
+    "path": "/covers/douban-26411799.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29694688.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d4ef974e-2d9d-5486-8e46-4483d661281f",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26411799",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26411799/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

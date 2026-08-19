@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "5ece7c84-c6f4-5bbc-a818-1ef77526a0ed",
+  "slug": "douban-35607227",
+  "title": "怪物猎人 崛起：曙光 モンスターハンターライズ：サンブレイク",
+  "original_title": null,
+  "full_title": "怪物猎人 崛起：曙光 モンスターハンターライズ：サンブレイク",
+  "external_ids": {
+    "douban": "35607227"
+  },
+  "release": {
+    "dates": [
+      "2022-06-30"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2022-06-30 / 2022-06-30"
+  },
+  "cover": {
+    "path": "/covers/douban-35607227.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34151861.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e01a7453-0f20-5e23-8ef2-7e86a74eccb3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-07-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35607227",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35607227/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

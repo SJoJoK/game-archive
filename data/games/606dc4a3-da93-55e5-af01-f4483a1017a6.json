@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "606dc4a3-da93-55e5-af01-f4483a1017a6",
+  "slug": "douban-36919085",
+  "title": "光与影：33号远征队",
+  "original_title": "Clair Obscur: Expedition 33",
+  "full_title": "光与影：33号远征队 Clair Obscur: Expedition 33",
+  "external_ids": {
+    "douban": "36919085"
+  },
+  "release": {
+    "dates": [
+      "2025-04-24"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / 角色扮演 / 冒险 / 动作 / 2025-04-24 / 2025-04-24"
+  },
+  "cover": {
+    "path": "/covers/douban-36919085.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34889944.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9115fc36-5949-5679-8e79-165f987dc249",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-06-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36919085",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36919085/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "6db646be-99c0-5b3e-843b-f08a649f8c09",
+  "slug": "douban-37867160",
+  "title": "吸血鬼爬行者: 屠戮地牢的吸血鬼幸存者",
+  "original_title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+  "full_title": "吸血鬼爬行者: 屠戮地牢的吸血鬼幸存者 Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+  "external_ids": {
+    "douban": "37867160"
+  },
+  "release": {
+    "dates": [
+      "2026-04-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS"
+    ],
+    "genres": [
+      "卡牌",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / 卡牌 / 策略 / 动作 / 2026-04-21"
+  },
+  "cover": {
+    "path": "/covers/douban-37867160.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35318066.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f1e0e84b-2071-5cee-9871-528133890cd6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-05-31",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "37867160",
+        "action": "collect",
+        "url": "https://www.douban.com/game/37867160/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

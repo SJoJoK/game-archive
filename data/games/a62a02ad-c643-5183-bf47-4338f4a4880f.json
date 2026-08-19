@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "a62a02ad-c643-5183-bf47-4338f4a4880f",
+  "slug": "douban-36419852",
+  "title": "海之剑",
+  "original_title": "Sword of the Sea",
+  "full_title": "海之剑 Sword of the Sea",
+  "external_ids": {
+    "douban": "36419852"
+  },
+  "release": {
+    "dates": [
+      "2025-08-20"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / 冒险 / 动作 / 2025-08-20 / 2025-08-20"
+  },
+  "cover": {
+    "path": "/covers/douban-36419852.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s35170658.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fa0314c0-7009-50d1-b06c-0292de21e9e2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-10-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36419852",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36419852/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

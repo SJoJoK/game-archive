@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "91493eb6-5417-50ed-996d-78da877d3f94",
+  "slug": "douban-26345553",
+  "title": "奥日与黑暗森林",
+  "original_title": "Ori and the Blind Forest",
+  "full_title": "奥日与黑暗森林 Ori and the Blind Forest",
+  "external_ids": {
+    "douban": "26345553"
+  },
+  "release": {
+    "dates": [
+      "2015-03-11"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "SD",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / SD / XONE / 横版过关 / 冒险 / 动作 / 2015-03-11 / 2015-03-11"
+  },
+  "cover": {
+    "path": "/covers/douban-26345553.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28050969.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "00a5b8c1-d64f-5fc6-a1ce-93703bb2244c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26345553",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26345553/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

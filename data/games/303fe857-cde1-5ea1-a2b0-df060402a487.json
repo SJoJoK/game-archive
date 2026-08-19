@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "303fe857-cde1-5ea1-a2b0-df060402a487",
+  "slug": "douban-10789673",
+  "title": "蝙蝠侠：阿卡姆疯人院",
+  "original_title": "Batman: Arkham Asylum",
+  "full_title": "蝙蝠侠：阿卡姆疯人院 Batman: Arkham Asylum",
+  "external_ids": {
+    "douban": "10789673"
+  },
+  "release": {
+    "dates": [
+      "2009-09-15"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / PS3 / X360 / 冒险 / 动作 / 2009-09-15"
+  },
+  "cover": {
+    "path": "/covers/douban-10789673.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s10307344.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "dc1fa3a6-3aaf-5c0a-8df7-330c4de53cb6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10789673",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10789673/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

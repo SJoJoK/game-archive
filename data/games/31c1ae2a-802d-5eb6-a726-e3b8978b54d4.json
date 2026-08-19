@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "31c1ae2a-802d-5eb6-a726-e3b8978b54d4",
+  "slug": "douban-26346945",
+  "title": "女神异闻录3 携带版 ペルソナ3 ポータブル",
+  "original_title": null,
+  "full_title": "女神异闻录3 携带版 ペルソナ3 ポータブル",
+  "external_ids": {
+    "douban": "26346945"
+  },
+  "release": {
+    "dates": [
+      "2009-10-30"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "PSP"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / XSX / NS / PS4 / XONE / PSP / 角色扮演 / 2009-10-30"
+  },
+  "cover": {
+    "path": "/covers/douban-26346945.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34943971.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "65a3cec5-d948-580e-a2b7-02544583ff6f",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26346945",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26346945/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

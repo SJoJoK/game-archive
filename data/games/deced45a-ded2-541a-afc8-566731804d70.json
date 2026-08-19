@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "deced45a-ded2-541a-afc8-566731804d70",
+  "slug": "douban-26253018",
+  "title": "以撒的结合：重生",
+  "original_title": "The Binding of Isaac: Rebirth",
+  "full_title": "以撒的结合：重生 The Binding of Isaac: Rebirth",
+  "external_ids": {
+    "douban": "26253018"
+  },
+  "release": {
+    "dates": [
+      "2014-11-04"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE",
+      "WIIU",
+      "VITA",
+      "3DS"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / WIIU / VITA / 3DS / 乱斗/清版 / 射击 / 角色扮演 / 冒险 / 动作 / 2014-11-04"
+  },
+  "cover": {
+    "path": "/covers/douban-26253018.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s28056824.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1dc15b95-2697-5380-a375-d2f679ebe972",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-03-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26253018",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26253018/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

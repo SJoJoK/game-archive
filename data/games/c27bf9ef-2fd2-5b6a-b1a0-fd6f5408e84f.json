@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "c27bf9ef-2fd2-5b6a-b1a0-fd6f5408e84f",
+  "slug": "douban-35513923",
+  "title": "控制：终极合辑",
+  "original_title": "Control: Ultimate Edition",
+  "full_title": "控制：终极合辑 Control: Ultimate Edition",
+  "external_ids": {
+    "douban": "35513923"
+  },
+  "release": {
+    "dates": [
+      "2020-08-27"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / NS 2 / PS4 / XONE / 射击 / 冒险 / 动作 / 2020-08-27"
+  },
+  "cover": {
+    "path": "/covers/douban-35513923.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34132123.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "154681f8-09b3-528a-82b2-aeedb5d9b9b3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35513923",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35513923/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "889180ff-f46e-5100-9ac4-7feb27c581c4",
+  "slug": "douban-35840580",
+  "title": "虚空穹牢",
+  "original_title": "Vault of the Void",
+  "full_title": "虚空穹牢 Vault of the Void",
+  "external_ids": {
+    "douban": "35840580"
+  },
+  "release": {
+    "dates": [
+      "2022-10-04"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 卡牌 / 策略 / 2022-10-04"
+  },
+  "cover": {
+    "path": "/covers/douban-35840580.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s35014899.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "42015184-d2d6-5f3a-80d9-c93da3ea044f",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-10-26",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35840580",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35840580/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

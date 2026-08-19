@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "6d07b104-7afd-55df-bafd-3b39c73628e9",
+  "slug": "douban-30265812",
+  "title": "AI：梦境档案 AI: The Somnium Files",
+  "original_title": null,
+  "full_title": "AI：梦境档案 AI: The Somnium Files",
+  "external_ids": {
+    "douban": "30265812"
+  },
+  "release": {
+    "dates": [
+      "2019-09-19"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "文字冒险",
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 文字冒险 / 益智 / 冒险 / 2019-09-19 / 2019-09-19"
+  },
+  "cover": {
+    "path": "/covers/douban-30265812.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33448462.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "dae381a2-fdd6-5070-8853-a0e0995a95bc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-09-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30265812",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30265812/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

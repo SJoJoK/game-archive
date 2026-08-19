@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "cd249b92-da83-55d8-9008-c457b5834b48",
+  "slug": "douban-30141084",
+  "title": "天外世界",
+  "original_title": "The Outer Worlds",
+  "full_title": "天外世界 The Outer Worlds",
+  "external_ids": {
+    "douban": "30141084"
+  },
+  "release": {
+    "dates": [
+      "2019-10-25"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2019-10-25"
+  },
+  "cover": {
+    "path": "/covers/douban-30141084.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33311168.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "855958cc-2e89-57f0-b042-5c0ac4747e49",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-05-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30141084",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30141084/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

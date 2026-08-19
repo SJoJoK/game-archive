@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "e9b0208d-ac3e-5aad-b9d2-37d84e650e4f",
+  "slug": "douban-35055474",
+  "title": "糖豆人: 终极淘汰赛",
+  "original_title": "Fall Guys: Ultimate Knockout",
+  "full_title": "糖豆人: 终极淘汰赛 Fall Guys: Ultimate Knockout",
+  "external_ids": {
+    "douban": "35055474"
+  },
+  "release": {
+    "dates": [
+      "2020-12-31",
+      "2020-08-04"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "大型多人在线",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 大型多人在线 / 动作 / 2020-12-31 / 2020-08-04"
+  },
+  "cover": {
+    "path": "/covers/douban-35055474.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33707016.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "32a51a6b-95eb-5107-a676-163865470569",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35055474",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35055474/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

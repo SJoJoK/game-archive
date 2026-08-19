@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "47614db4-feb5-5ddb-8709-df88a3d051b3",
+  "slug": "douban-26935092",
+  "title": "极乐迪斯科",
+  "original_title": "Disco Elysium",
+  "full_title": "极乐迪斯科 Disco Elysium",
+  "external_ids": {
+    "douban": "26935092"
+  },
+  "release": {
+    "dates": [
+      "2019-10-15"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / ANDR / PS5 / XSX / NS / PS4 / XONE / Stadia / 角色扮演 / 2019-10-15 / 2019-10-15"
+  },
+  "cover": {
+    "path": "/covers/douban-26935092.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33888320.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "19ce8b2b-43bf-5b06-b7b1-460e74c3d689",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26935092",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26935092/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

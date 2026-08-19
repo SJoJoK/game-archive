@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "e6b2ee0d-2ac0-5ec2-bea1-6eb661475a27",
+  "slug": "douban-36573520",
+  "title": "喵喵的结合",
+  "original_title": "Mewgenics",
+  "full_title": "喵喵的结合 Mewgenics",
+  "external_ids": {
+    "douban": "36573520"
+  },
+  "release": {
+    "dates": [
+      "2026-02-10"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "角色扮演",
+      "策略"
+    ],
+    "raw_descriptor": "PC / 角色扮演 / 策略 / 2026-02-10 / 2026-02-10"
+  },
+  "cover": {
+    "path": "/covers/douban-36573520.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s35409731.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "cad46eac-8f1d-5850-b52a-e4c0703865d7",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-03-22",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36573520",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36573520/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

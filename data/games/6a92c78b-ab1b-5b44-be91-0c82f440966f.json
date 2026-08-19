@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "6a92c78b-ab1b-5b44-be91-0c82f440966f",
+  "slug": "douban-30173586",
+  "title": "超级兔子人",
+  "original_title": "Super Bunny Man",
+  "full_title": "超级兔子人 Super Bunny Man",
+  "external_ids": {
+    "douban": "30173586"
+  },
+  "release": {
+    "dates": [
+      "2017-09-01"
+    ],
+    "platforms": [
+      "PC",
+      "ANDR"
+    ],
+    "genres": [
+      "动作"
+    ],
+    "raw_descriptor": "PC / ANDR / 动作 / 2017-09-01"
+  },
+  "cover": {
+    "path": "/covers/douban-30173586.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34724716.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "597bf4ac-bab8-56ef-9858-ed828872dd49",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-01-09",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30173586",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30173586/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

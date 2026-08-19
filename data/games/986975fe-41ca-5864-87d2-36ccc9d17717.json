@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "986975fe-41ca-5864-87d2-36ccc9d17717",
+  "slug": "douban-26372468",
+  "title": "直到黎明",
+  "original_title": "Until Dawn 2015",
+  "full_title": "直到黎明 Until Dawn 2015",
+  "external_ids": {
+    "douban": "26372468"
+  },
+  "release": {
+    "dates": [
+      "2015-08-25"
+    ],
+    "platforms": [
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PS5 / PS4 / 冒险 / 2015-08-25 / 2015-08-25"
+  },
+  "cover": {
+    "path": "/covers/douban-26372468.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s28286841.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d22d6af3-b137-5795-b246-151a1db0f455",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26372468",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26372468/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

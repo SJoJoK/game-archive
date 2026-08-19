@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "03be4c62-9ac7-5d0c-874b-ffd8a14f19a2",
+  "slug": "douban-26737942",
+  "title": "燥热",
+  "original_title": "SUPERHOT",
+  "full_title": "燥热 SUPERHOT",
+  "external_ids": {
+    "douban": "26737942"
+  },
+  "release": {
+    "dates": [
+      "2016-02-25"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "第一人称射击",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / XONE / Stadia / 第一人称射击 / 策略 / 动作 / 2016-02-25"
+  },
+  "cover": {
+    "path": "/covers/douban-26737942.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s32264590.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e6b67c1e-f24d-5aa5-9ab0-6174698b3a7d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-10-26",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26737942",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26737942/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

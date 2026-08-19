@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "bd540727-4c58-548e-a431-f6eaf4118731",
+  "slug": "douban-35098252",
+  "title": "四海兄弟：最终版",
+  "original_title": "Mafia: Definitive Edition",
+  "full_title": "四海兄弟：最终版 Mafia: Definitive Edition",
+  "external_ids": {
+    "douban": "35098252"
+  },
+  "release": {
+    "dates": [
+      "2020-09-25"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 射击 / 冒险 / 动作 / 2020-09-25 / 2020-09-25"
+  },
+  "cover": {
+    "path": "/covers/douban-35098252.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33720795.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c6a080fa-5573-581e-8ebb-b7d3c484784f",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35098252",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35098252/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

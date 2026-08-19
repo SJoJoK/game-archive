@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "40088a6f-9375-553c-877e-fadb8df9728c",
+  "slug": "douban-26425676",
+  "title": "毁灭战士",
+  "original_title": "DOOM",
+  "full_title": "毁灭战士 DOOM",
+  "external_ids": {
+    "douban": "26425676"
+  },
+  "release": {
+    "dates": [
+      "2016-05-13"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "第一人称射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / Stadia / 第一人称射击 / 动作 / 2016-05-13 / 2016-05-13"
+  },
+  "cover": {
+    "path": "/covers/douban-26425676.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s28718771.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "920e64ae-7da2-5262-a826-10f9fdc0aa2d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26425676",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26425676/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

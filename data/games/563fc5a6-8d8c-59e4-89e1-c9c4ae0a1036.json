@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "563fc5a6-8d8c-59e4-89e1-c9c4ae0a1036",
+  "slug": "douban-25931998",
+  "title": "赛博朋克",
+  "original_title": "2077 Cyberpunk 2077",
+  "full_title": "赛博朋克 2077 Cyberpunk 2077",
+  "external_ids": {
+    "douban": "25931998"
+  },
+  "release": {
+    "dates": [
+      "2020-12-10"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS 2",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS 2 / SD / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2020-12-10 / 2020-12-10"
+  },
+  "cover": {
+    "path": "/covers/douban-25931998.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34334930.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "057e4fc7-0913-5168-9784-643f693f93fe",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-06-05",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25931998",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25931998/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

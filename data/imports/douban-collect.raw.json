@@ -1,0 +1,1748 @@
+{
+  "schema": 1,
+  "source": {
+    "provider": "douban",
+    "action": "collect",
+    "visible_total": 217
+  },
+  "extracted_at": "2026-08-19T14:28:37.570Z",
+  "page_count": 15,
+  "entries": [
+    {
+      "douban_id": "35863813",
+      "title": "九日 Nine Sols",
+      "url": "https://www.douban.com/game/35863813/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34653904.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2024-05-29 / 2024-05-29",
+      "marked_on": "2026-07-27"
+    },
+    {
+      "douban_id": "36093174",
+      "title": "如龙8 龍が如く8",
+      "url": "https://www.douban.com/game/36093174/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34724715.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 动作 / 2024-01-26 / 2024-01-26",
+      "marked_on": "2026-07-08"
+    },
+    {
+      "douban_id": "37867160",
+      "title": "吸血鬼爬行者: 屠戮地牢的吸血鬼幸存者 Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+      "url": "https://www.douban.com/game/37867160/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35318066.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / 卡牌 / 策略 / 动作 / 2026-04-21",
+      "marked_on": "2026-05-31"
+    },
+    {
+      "douban_id": "36487483",
+      "title": "飙酷车神：轰鸣盛典 The Crew Motorfest",
+      "url": "https://www.douban.com/game/36487483/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34594247.jpg",
+      "descriptor": "PC / PS5 / XSX / NS 2 / PS4 / XONE / 竞速 / 2023-09-14 / 2023-09-14",
+      "marked_on": "2026-05-12"
+    },
+    {
+      "douban_id": "35151783",
+      "title": "漫威蜘蛛侠2 Marvel's Spider-Man 2",
+      "url": "https://www.douban.com/game/35151783/",
+      "cover_url": "https://img3.doubanio.com/lpic/s35240733.jpg",
+      "descriptor": "PC / PS5 / 冒险 / 动作 / 2023-10-20 / 2023-10-20",
+      "marked_on": "2026-03-30"
+    },
+    {
+      "douban_id": "36573520",
+      "title": "喵喵的结合 Mewgenics",
+      "url": "https://www.douban.com/game/36573520/",
+      "cover_url": "https://img2.doubanio.com/lpic/s35409731.jpg",
+      "descriptor": "PC / 角色扮演 / 策略 / 2026-02-10 / 2026-02-10",
+      "marked_on": "2026-03-22"
+    },
+    {
+      "douban_id": "36918084",
+      "title": "孤山独影 Cairn",
+      "url": "https://www.douban.com/game/36918084/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35584265.jpg",
+      "descriptor": "PC / PS5 / 模拟 / 冒险 / 体育 / 动作 / 2026-01-29 / 2026-01-29",
+      "marked_on": "2026-02-11"
+    },
+    {
+      "douban_id": "36437468",
+      "title": "波斯王子：失落的王冠 Prince of Persia: The Lost Crown",
+      "url": "https://www.douban.com/game/36437468/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34557012.jpg",
+      "descriptor": "PC / IPHN / ANDR / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2024-01-18 / 2024-01-18",
+      "marked_on": "2026-01-11"
+    },
+    {
+      "douban_id": "35284125",
+      "title": "漫威蜘蛛侠 复刻版 Marvel's Spider-Man Remastered",
+      "url": "https://www.douban.com/game/35284125/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34850064.jpg",
+      "descriptor": "PC / PS5 / 冒险 / 动作 / 2020-11-12 / 2020-11-12",
+      "marked_on": "2025-12-13"
+    },
+    {
+      "douban_id": "36419852",
+      "title": "海之剑 Sword of the Sea",
+      "url": "https://www.douban.com/game/36419852/",
+      "cover_url": "https://img1.doubanio.com/lpic/s35170658.jpg",
+      "descriptor": "PC / PS5 / 冒险 / 动作 / 2025-08-20 / 2025-08-20",
+      "marked_on": "2025-10-15"
+    },
+    {
+      "douban_id": "36185144",
+      "title": "哈迪斯2 Hades II",
+      "url": "https://www.douban.com/game/36185144/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34373702.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / NS 2 / 乱斗/清版 / 角色扮演 / 动作 / 2024-05-07 / 2025-09-25",
+      "marked_on": "2025-10-06"
+    },
+    {
+      "douban_id": "30460100",
+      "title": "空洞骑士：丝之歌 Hollow Knight: Silksong",
+      "url": "https://www.douban.com/game/30460100/",
+      "cover_url": "https://img2.doubanio.com/lpic/s35250871.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2025-09-04 / 2025-09-04",
+      "marked_on": "2025-10-03"
+    },
+    {
+      "douban_id": "34783182",
+      "title": "暗影火炬城 F.I.S.T.: Forged In Shadow Torch",
+      "url": "https://www.douban.com/game/34783182/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33448873.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / 横版过关 / 冒险 / 动作 / 2021-09-07 / 2021-09-07",
+      "marked_on": "2025-08-30"
+    },
+    {
+      "douban_id": "35921439",
+      "title": "死亡搁浅2：冥滩之上 DEATH STRANDING 2: ON THE BEACH",
+      "url": "https://www.douban.com/game/35921439/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34776254.jpg",
+      "descriptor": "PC / PS5 / 射击 / 冒险 / 动作 / 2025-06-26 / 2025-06-26",
+      "marked_on": "2025-08-05"
+    },
+    {
+      "douban_id": "37304983",
+      "title": "怪物火车2 Monster Train 2",
+      "url": "https://www.douban.com/game/37304983/",
+      "cover_url": "https://img3.doubanio.com/lpic/s35158383.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / 卡牌 / 策略 / 2025-05-21 / 2025-05-21",
+      "marked_on": "2025-07-17"
+    },
+    {
+      "douban_id": "26708094",
+      "title": "小马岛 Pony Island",
+      "url": "https://www.douban.com/game/26708094/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33585284.jpg",
+      "descriptor": "PC / MAC / LIN / 横版过关 / 文字冒险 / 益智 / 角色扮演 / 冒险 / 策略 / 2016-01-05",
+      "marked_on": "2025-06-28"
+    },
+    {
+      "douban_id": "36389734",
+      "title": "宇宙之轮姐妹会 The Cosmic Wheel Sisterhood",
+      "url": "https://www.douban.com/game/36389734/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34515842.jpg",
+      "descriptor": "PC / NS / 冒险 / 2023-08-16 / 2023-08-16",
+      "marked_on": "2025-06-26"
+    },
+    {
+      "douban_id": "36919085",
+      "title": "光与影：33号远征队 Clair Obscur: Expedition 33",
+      "url": "https://www.douban.com/game/36919085/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34889944.jpg",
+      "descriptor": "PC / PS5 / XSX / 角色扮演 / 冒险 / 动作 / 2025-04-24 / 2025-04-24",
+      "marked_on": "2025-06-17"
+    },
+    {
+      "douban_id": "26927660",
+      "title": "神秘海域：失落的遗产 Uncharted: The Lost Legacy",
+      "url": "https://www.douban.com/game/26927660/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29475445.jpg",
+      "descriptor": "PC / PS5 / PS4 / 射击 / 冒险 / 动作 / 2017-08-22 / 2017-08-22",
+      "marked_on": "2025-05-26"
+    },
+    {
+      "douban_id": "25905436",
+      "title": "神秘海域4：盗贼末路 Uncharted 4: A Thief's End",
+      "url": "https://www.douban.com/game/25905436/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29294297.jpg",
+      "descriptor": "PC / PS5 / PS4 / 射击 / 冒险 / 动作 / 2016-05-10 / 2016-05-10",
+      "marked_on": "2025-05-10"
+    },
+    {
+      "douban_id": "36093172",
+      "title": "人中之龙7外传 无名之龙 龍が如く7 外伝 名を消した男",
+      "url": "https://www.douban.com/game/36093172/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34615667.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 冒险 / 动作 / 2023-11-08 / 2023-11-08",
+      "marked_on": "2025-04-27"
+    },
+    {
+      "douban_id": "26253018",
+      "title": "以撒的结合：重生 The Binding of Isaac: Rebirth",
+      "url": "https://www.douban.com/game/26253018/",
+      "cover_url": "https://img9.doubanio.com/lpic/s28056824.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / WIIU / VITA / 3DS / 乱斗/清版 / 射击 / 角色扮演 / 冒险 / 动作 / 2014-11-04",
+      "marked_on": "2025-03-15"
+    },
+    {
+      "douban_id": "36910870",
+      "title": "宇宙机器人 Astro Bot",
+      "url": "https://www.douban.com/game/36910870/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34945796.jpg",
+      "descriptor": "PS5 / 冒险 / 动作 / 2024-09-06 / 2024-09-06",
+      "marked_on": "2025-03-13"
+    },
+    {
+      "douban_id": "35593322",
+      "title": "暗喻幻想：ReFantazio Metaphor: ReFantazio",
+      "url": "https://www.douban.com/game/35593322/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34976431.jpg",
+      "descriptor": "PC / PS5 / XSX / NS 2 / PS4 / 角色扮演 / 冒险 / 策略 / 2024-10-11 / 2024-10-11",
+      "marked_on": "2025-02-28"
+    },
+    {
+      "douban_id": "30173586",
+      "title": "超级兔子人 Super Bunny Man",
+      "url": "https://www.douban.com/game/30173586/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34724716.jpg",
+      "descriptor": "PC / ANDR / 动作 / 2017-09-01",
+      "marked_on": "2025-01-09"
+    },
+    {
+      "douban_id": "26791492",
+      "title": "席德·梅尔的文明VI Sid Meier's Civilization VI",
+      "url": "https://www.douban.com/game/26791492/",
+      "cover_url": "https://img9.doubanio.com/lpic/s28716454.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / 策略 / 2016-10-21 / 2016-10-21",
+      "marked_on": "2024-12-11"
+    },
+    {
+      "douban_id": "30316282",
+      "title": "格莉斯的旅程 Gris",
+      "url": "https://www.douban.com/game/30316282/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29948088.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-12-13 / 2018-12-13",
+      "marked_on": "2024-10-24"
+    },
+    {
+      "douban_id": "34261532",
+      "title": "博德之门3 Baldur's Gate 3",
+      "url": "https://www.douban.com/game/34261532/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34612454.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / SD / 角色扮演 / 冒险 / 策略 / 2020-10-07 / 2023-08-03",
+      "marked_on": "2024-10-21"
+    },
+    {
+      "douban_id": "35577232",
+      "title": "咩咩启示录 Cult of the Lamb",
+      "url": "https://www.douban.com/game/35577232/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34249760.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / PS5 / XSX / NS / PS4 / XONE / 乱斗/清版 / 模拟 / 角色扮演 / 动作 / 2022-08-11 / 2022-08-11",
+      "marked_on": "2024-08-31"
+    },
+    {
+      "douban_id": "35184766",
+      "title": "黑神话：悟空 Black Myth: Wukong",
+      "url": "https://www.douban.com/game/35184766/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34809882.jpg",
+      "descriptor": "PC / PS5 / XSX / 角色扮演 / 冒险 / 动作 / 2024-08-20 / 2024-08-20",
+      "marked_on": "2024-08-27"
+    },
+    {
+      "douban_id": "26996370",
+      "title": "超阈限空间 Superliminal",
+      "url": "https://www.douban.com/game/26996370/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33521391.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / NS 2 / PS4 / XONE / 益智 / 策略 / 2019-11-12 / 2019-11-12",
+      "marked_on": "2024-08-20"
+    },
+    {
+      "douban_id": "35513825",
+      "title": "AI：梦境档案 涅槃肇始 AI: The Somnium Files - nirvanA Initiative",
+      "url": "https://www.douban.com/game/35513825/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34251529.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 文字冒险 / 益智 / 冒险 / 2022-06-23 / 2022-06-24",
+      "marked_on": "2024-08-20"
+    },
+    {
+      "douban_id": "33398281",
+      "title": "剑星 스텔라 블레이드",
+      "url": "https://www.douban.com/game/33398281/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34852597.jpg",
+      "descriptor": "PC / PS5 / NS 2 / 角色扮演 / 冒险 / 动作 / 2024-04-26 / 2024-04-26",
+      "marked_on": "2024-08-13"
+    },
+    {
+      "douban_id": "35900755",
+      "title": "动物井 ANIMAL WELL",
+      "url": "https://www.douban.com/game/35900755/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34860458.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / SD / 横版过关 / 益智 / 冒险 / 动作 / 2024-05-09 / 2024-05-09",
+      "marked_on": "2024-07-15"
+    },
+    {
+      "douban_id": "36073654",
+      "title": "渔帆暗涌 DREDGE",
+      "url": "https://www.douban.com/game/36073654/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35044396.jpg",
+      "descriptor": "PC / ANDR / PS5 / XSX / NS / SD / PS4 / XONE / 模拟 / 冒险 / 2023-03-31 / 2023-03-31",
+      "marked_on": "2024-07-12"
+    },
+    {
+      "douban_id": "36288253",
+      "title": "艾尔登法环 黄金树幽影 ELDEN RING Shadow of the Erdtree",
+      "url": "https://www.douban.com/game/36288253/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34791269.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2024-06-21 / 2024-06-21",
+      "marked_on": "2024-07-10"
+    },
+    {
+      "douban_id": "35810619",
+      "title": "最终幻想7 重生 FINAL FANTASY VII REBIRTH",
+      "url": "https://www.douban.com/game/35810619/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34786150.jpg",
+      "descriptor": "PC / PS5 / XSX / NS 2 / 角色扮演 / 冒险 / 动作 / 2024-02-29 / 2024-02-29",
+      "marked_on": "2024-07-10"
+    },
+    {
+      "douban_id": "36759560",
+      "title": "小丑牌 Balatro",
+      "url": "https://www.douban.com/game/36759560/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34817157.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 卡牌 / 策略 / 2024-02-20 / 2024-02-20",
+      "marked_on": "2024-05-19"
+    },
+    {
+      "douban_id": "35378094",
+      "title": "师父 Sifu",
+      "url": "https://www.douban.com/game/35378094/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35253255.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 冒险 / 动作 / 2022-02-08",
+      "marked_on": "2024-03-17"
+    },
+    {
+      "douban_id": "10755521",
+      "title": "旺达与巨像 Shadow of the Colossus",
+      "url": "https://www.douban.com/game/10755521/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29323882.jpg",
+      "descriptor": "PS3 / PS2 / 动作冒险 / 2005-10-18",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35493131",
+      "title": "小缇娜的奇幻之地 Tiny Tina's Wonderlands",
+      "url": "https://www.douban.com/game/35493131/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33997437.jpg",
+      "descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2022-03-25 / 2022-03-25",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35098252",
+      "title": "四海兄弟：最终版 Mafia: Definitive Edition",
+      "url": "https://www.douban.com/game/35098252/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33720795.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 射击 / 冒险 / 动作 / 2020-09-25 / 2020-09-25",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35926936",
+      "title": "黎明前20分钟 20 Minutes Till Dawn",
+      "url": "https://www.douban.com/game/35926936/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34253574.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 乱斗/清版 / 射击 / 冒险 / 策略 / 动作 / 2023-06-08",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35904780",
+      "title": "10分钟到黎明 10 Minutes Till Dawn",
+      "url": "https://www.douban.com/game/35904780/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34231951.jpg",
+      "descriptor": "PC / 射击 / 2022-05-12",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35732926",
+      "title": "吸血鬼幸存者 Vampire Survivors",
+      "url": "https://www.douban.com/game/35732926/",
+      "cover_url": "https://img3.doubanio.com/lpic/s35014893.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 射击 / 角色扮演 / 2022-10-21",
+      "marked_on": "2024-02-23"
+    },
+    {
+      "douban_id": "35441939",
+      "title": "三伏",
+      "url": "https://www.douban.com/game/35441939/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33978412.jpg",
+      "descriptor": "PC / 横版过关 / 益智 / 冒险 / 2023-07-28 / 2023-07-28",
+      "marked_on": "2024-02-14"
+    },
+    {
+      "douban_id": "26682759",
+      "title": "巫师3：狂猎 血与酒 The Witcher 3: Wild Hunt - Blood and Wine",
+      "url": "https://www.douban.com/game/26682759/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29296639.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2016-05-31 / 2016-05-31",
+      "marked_on": "2024-02-14"
+    },
+    {
+      "douban_id": "14334019",
+      "title": "极限脱出ADV 善人死亡 極限脱出ADV 善人シボウデス",
+      "url": "https://www.douban.com/game/14334019/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28261050.jpg",
+      "descriptor": "PC / PS4 / XONE / VITA / 3DS / 文字冒险 / 益智 / 冒险 / 2012-02-16",
+      "marked_on": "2024-01-27"
+    },
+    {
+      "douban_id": "26339702",
+      "title": "极限脱出 9小时9个人9之门 極限脱出 9時間9人9の扉",
+      "url": "https://www.douban.com/game/26339702/",
+      "cover_url": "https://img2.doubanio.com/lpic/s27079211.jpg",
+      "descriptor": "PC / IPHN / IPAD / PS4 / XONE / VITA / DS / 文字冒险 / 冒险 / 2009-12-10",
+      "marked_on": "2024-01-15"
+    },
+    {
+      "douban_id": "36438621",
+      "title": "女神异闻录5 战略版 ペルソナ5 タクティカ",
+      "url": "https://www.douban.com/game/36438621/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34557426.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 策略 / 2023-11-17 / 2023-11-17",
+      "marked_on": "2024-01-15"
+    },
+    {
+      "douban_id": "36560984",
+      "title": "破晓传说 黎明新程 テイルズ オブ アライズ - Beyond the Dawn",
+      "url": "https://www.douban.com/game/36560984/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35552666.jpg",
+      "descriptor": "NS 2 / 角色扮演 / 2023-11-09 / 2023-11-09",
+      "marked_on": "2024-01-15"
+    },
+    {
+      "douban_id": "35073827",
+      "title": "星之海 Sea of Stars",
+      "url": "https://www.douban.com/game/35073827/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34412365.jpg",
+      "descriptor": "PC / IPHN / ANDR / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 2023-08-29 / 2023-08-29",
+      "marked_on": "2023-11-11"
+    },
+    {
+      "douban_id": "35493857",
+      "title": "死亡搁浅：导演剪辑版 DEATH STRANDING DIRECTOR'S CUT",
+      "url": "https://www.douban.com/game/35493857/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34355266.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / PS5 / XSX / 射击 / 冒险 / 动作 / 2021-09-24 / 2021-09-24",
+      "marked_on": "2023-10-25"
+    },
+    {
+      "douban_id": "26421855",
+      "title": "女神异闻录2：罚 ペルソナ2 罰",
+      "url": "https://www.douban.com/game/26421855/",
+      "cover_url": "https://img9.doubanio.com/lpic/s9090976.jpg",
+      "descriptor": "PS1 / PSP / 角色扮演 / 2000-06-09",
+      "marked_on": "2023-10-02"
+    },
+    {
+      "douban_id": "36087617",
+      "title": "赛博朋克 2077：往日之影 Cyberpunk 2077: Phantom Liberty",
+      "url": "https://www.douban.com/game/36087617/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34656585.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS 2 / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2023-09-26 / 2023-09-26",
+      "marked_on": "2023-10-02"
+    },
+    {
+      "douban_id": "27031325",
+      "title": "女神异闻录2：罪 ペルソナ2 罪",
+      "url": "https://www.douban.com/game/27031325/",
+      "cover_url": "https://img3.doubanio.com/lpic/s9090977.jpg",
+      "descriptor": "PS1 / PSP / 角色扮演 / 1999-06-24",
+      "marked_on": "2023-09-17"
+    },
+    {
+      "douban_id": "35455575",
+      "title": "审判之逝：湮灭的记忆 LOST JUDGMENT：裁かれざる記憶",
+      "url": "https://www.douban.com/game/35455575/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33892495.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 冒险 / 动作 / 2021-09-24 / 2021-09-24",
+      "marked_on": "2023-09-17"
+    },
+    {
+      "douban_id": "35097625",
+      "title": "地平线 西之绝境 Horizon Forbidden West",
+      "url": "https://www.douban.com/game/35097625/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34388037.jpg",
+      "descriptor": "PC / PS5 / PS4 / 射击 / 角色扮演 / 冒险 / 动作 / 2022-02-18 / 2022-02-18",
+      "marked_on": "2023-09-07"
+    },
+    {
+      "douban_id": "35513278",
+      "title": "对马岛之魂：导演剪辑版 Ghost of Tsushima: Director’s Cut",
+      "url": "https://www.douban.com/game/35513278/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33963884.jpg",
+      "descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2021-08-20 / 2021-08-20",
+      "marked_on": "2023-08-06"
+    },
+    {
+      "douban_id": "30396705",
+      "title": "再见狂野之心 Sayonara Wild Hearts",
+      "url": "https://www.douban.com/game/30396705/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33550485.jpg",
+      "descriptor": "PC / IPHN / IPAD / PS5 / NS / PS4 / XONE / 横版过关 / 音乐/旋律 / 射击 / 动作 / 2019-09-19 / 2019-09-19",
+      "marked_on": "2023-08-06"
+    },
+    {
+      "douban_id": "26948561",
+      "title": "我的朋友佩德罗 My Friend Pedro",
+      "url": "https://www.douban.com/game/26948561/",
+      "cover_url": "https://img1.doubanio.com/lpic/s35013478.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 横版过关 / 射击 / 动作 / 2019-06-21",
+      "marked_on": "2023-08-06"
+    },
+    {
+      "douban_id": "27162657",
+      "title": "人狼村之谜 レイジングループ",
+      "url": "https://www.douban.com/game/27162657/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29681161.jpg",
+      "descriptor": "PC / IPHN / ANDR / NS / PS4 / VITA / 文字冒险 / 2015-12-03",
+      "marked_on": "2023-07-17"
+    },
+    {
+      "douban_id": "27613262",
+      "title": "诺科 NORCO",
+      "url": "https://www.douban.com/game/27613262/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34236105.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / PS4 / XONE / 横版过关 / 文字冒险 / 角色扮演 / 2022-03-24",
+      "marked_on": "2023-07-12"
+    },
+    {
+      "douban_id": "34453181",
+      "title": "古诺希亚 GNOSIA",
+      "url": "https://www.douban.com/game/34453181/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34049185.jpg",
+      "descriptor": "PC / PS5 / NS / VITA / 冒险 / 2019-06-20",
+      "marked_on": "2023-07-12"
+    },
+    {
+      "douban_id": "27663467",
+      "title": "美妙世界：最终混音 すばらしきこのせかい -Final Remix-",
+      "url": "https://www.douban.com/game/27663467/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29840738.jpg",
+      "descriptor": "NS / 角色扮演 / 动作 / 2018-09-27 / 2018-09-27",
+      "marked_on": "2023-07-12"
+    },
+    {
+      "douban_id": "26372528",
+      "title": "见证者 The Witness",
+      "url": "https://www.douban.com/game/26372528/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28054750.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS4 / XONE / 益智 / 2016-01-26 / 2016-01-26",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35778629",
+      "title": "灵魂骇客2 ソウルハッカーズ2",
+      "url": "https://www.douban.com/game/35778629/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34339503.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 2022-08-25 / 2022-08-25",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35073153",
+      "title": "怪物火车 Monster Train",
+      "url": "https://www.douban.com/game/35073153/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33665592.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS5 / NS / XONE / 卡牌 / 策略 / 2020-05-21 / 2020-05-22",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35097630",
+      "title": "迷失 Stray",
+      "url": "https://www.douban.com/game/35097630/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33974084.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / PS4 / 冒险 / 2022-07-19 / 2022-07-19",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35932929",
+      "title": "最终幻想7 核心危机 重聚 CRISIS CORE –FINAL FANTASY VII– REUNION",
+      "url": "https://www.douban.com/game/35932929/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34310021.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2022-12-13 / 2022-12-13",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "34430168",
+      "title": "塞尔达传说 王国之泪 ゼルダの伝説 ティアーズ オブ ザ キングダム",
+      "url": "https://www.douban.com/game/34430168/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34308487.jpg",
+      "descriptor": "NS / NS 2 / 冒险 / 动作 / 2023-05-12 / 2023-05-12",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "34261689",
+      "title": "艾尔登法环 Elden Ring",
+      "url": "https://www.douban.com/game/34261689/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34054585.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2022-02-25 / 2022-02-25",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "27111025",
+      "title": "仁王2",
+      "url": "https://www.douban.com/game/27111025/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34518952.jpg",
+      "descriptor": "PC / PS5 / PS4 / 角色扮演 / 动作 / 2020-03-12 / 2020-03-12",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35097626",
+      "title": "漫威蜘蛛侠：迈尔斯·墨拉莱斯 Marvel's Spider-Man: Miles Morales",
+      "url": "https://www.douban.com/game/35097626/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33751799.jpg",
+      "descriptor": "PC / PS5 / PS4 / 冒险 / 动作 / 2020-11-12 / 2020-11-12",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "35205915",
+      "title": "战神：诸神黄昏 God of War: Ragnarok",
+      "url": "https://www.douban.com/game/35205915/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34258197.jpg",
+      "descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2022-11-09 / 2022-11-09",
+      "marked_on": "2023-06-24"
+    },
+    {
+      "douban_id": "26954563",
+      "title": "异度神剑2 ゼノブレイド 2",
+      "url": "https://www.douban.com/game/26954563/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29543792.jpg",
+      "descriptor": "NS / 角色扮演 / 2017-12-01 / 2017-12-01",
+      "marked_on": "2023-02-12"
+    },
+    {
+      "douban_id": "26737942",
+      "title": "燥热 SUPERHOT",
+      "url": "https://www.douban.com/game/26737942/",
+      "cover_url": "https://img1.doubanio.com/lpic/s32264590.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / Stadia / 第一人称射击 / 策略 / 动作 / 2016-02-25",
+      "marked_on": "2022-10-26"
+    },
+    {
+      "douban_id": "35840580",
+      "title": "虚空穹牢 Vault of the Void",
+      "url": "https://www.douban.com/game/35840580/",
+      "cover_url": "https://img1.doubanio.com/lpic/s35014899.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 卡牌 / 策略 / 2022-10-04",
+      "marked_on": "2022-10-26"
+    },
+    {
+      "douban_id": "30265812",
+      "title": "AI：梦境档案 AI: The Somnium Files",
+      "url": "https://www.douban.com/game/30265812/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33448462.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 文字冒险 / 益智 / 冒险 / 2019-09-19 / 2019-09-19",
+      "marked_on": "2022-09-12"
+    },
+    {
+      "douban_id": "27125990",
+      "title": "火焰之纹章 风花雪月 ファイアーエムブレム 風花雪月",
+      "url": "https://www.douban.com/game/27125990/",
+      "cover_url": "https://img1.doubanio.com/lpic/s30021690.jpg",
+      "descriptor": "NS / 角色扮演 / 策略 / 2019-07-26 / 2019-07-26",
+      "marked_on": "2022-09-12"
+    },
+    {
+      "douban_id": "11528014",
+      "title": "428 被封锁的涩谷 428 封鎖された渋谷で",
+      "url": "https://www.douban.com/game/11528014/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29751200.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS4 / PS3 / Wii / PSP / 文字冒险 / 2008-12-04",
+      "marked_on": "2022-08-18"
+    },
+    {
+      "douban_id": "35365479",
+      "title": "霓虹白客 Neon White",
+      "url": "https://www.douban.com/game/35365479/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34253573.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / 乱斗/清版 / 第一人称射击 / 动作 / 2022-06-17 / 2022-06-17",
+      "marked_on": "2022-08-09"
+    },
+    {
+      "douban_id": "26705341",
+      "title": "狂战传说 テイルズ オブ ベルセリア",
+      "url": "https://www.douban.com/game/26705341/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34124773.jpg",
+      "descriptor": "PC / PS4 / PS3 / 角色扮演 / 2016-08-18 / 2016-08-18",
+      "marked_on": "2022-07-27"
+    },
+    {
+      "douban_id": "35607227",
+      "title": "怪物猎人 崛起：曙光 モンスターハンターライズ：サンブレイク",
+      "url": "https://www.douban.com/game/35607227/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34151861.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2022-06-30 / 2022-06-30",
+      "marked_on": "2022-07-27"
+    },
+    {
+      "douban_id": "30401284",
+      "title": "怪物猎人 世界：冰原 モンスターハンターワールド：アイスボーン",
+      "url": "https://www.douban.com/game/30401284/",
+      "cover_url": "https://img9.doubanio.com/lpic/s32316146.jpg",
+      "descriptor": "PC / PS4 / XONE / 角色扮演 / 动作 / 2019-09-06 / 2019-09-06",
+      "marked_on": "2022-07-27"
+    },
+    {
+      "douban_id": "35019213",
+      "title": "进化2 Evolve Stage 2",
+      "url": "https://www.douban.com/game/35019213/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33611041.jpg",
+      "descriptor": "PC / 大型多人在线 / 射击 / 2015-02-11",
+      "marked_on": "2022-06-22"
+    },
+    {
+      "douban_id": "25788206",
+      "title": "史丹利的寓言 The Stanley Parable",
+      "url": "https://www.douban.com/game/25788206/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29890883.jpg",
+      "descriptor": "PC / MAC / LIN / 模拟 / 角色扮演 / 冒险 / 2013-10-17",
+      "marked_on": "2022-06-06"
+    },
+    {
+      "douban_id": "25931998",
+      "title": "赛博朋克 2077 Cyberpunk 2077",
+      "url": "https://www.douban.com/game/25931998/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34334930.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS 2 / SD / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2020-12-10 / 2020-12-10",
+      "marked_on": "2022-06-05"
+    },
+    {
+      "douban_id": "30141084",
+      "title": "天外世界 The Outer Worlds",
+      "url": "https://www.douban.com/game/30141084/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33311168.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2019-10-25",
+      "marked_on": "2022-05-27"
+    },
+    {
+      "douban_id": "10787599",
+      "title": "侠盗猎车手：罪恶都市 Grand Theft Auto: Vice City",
+      "url": "https://www.douban.com/game/10787599/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29460736.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / PS3 / PS2 / 竞速 / 角色扮演 / 动作冒险 / 2002-10-29",
+      "marked_on": "2022-05-24"
+    },
+    {
+      "douban_id": "10749596",
+      "title": "虐杀原形 Prototype",
+      "url": "https://www.douban.com/game/10749596/",
+      "cover_url": "https://img3.doubanio.com/lpic/s9112432.jpg",
+      "descriptor": "PC / XSX / XONE / PS3 / X360 / 冒险 / 动作 / 2009-06-09",
+      "marked_on": "2022-05-24"
+    },
+    {
+      "douban_id": "26339586",
+      "title": "幽灵诡计 ゴーストトリック",
+      "url": "https://www.douban.com/game/26339586/",
+      "cover_url": "https://img1.doubanio.com/lpic/s9127259.jpg",
+      "descriptor": "PC / IPHN / IPAD / NS / PS4 / DS / 文字冒险 / 冒险 / 2010-06-19",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "20394347",
+      "title": "地球冒险3 MOTHER3",
+      "url": "https://www.douban.com/game/20394347/",
+      "cover_url": "https://img1.doubanio.com/lpic/s24430299.jpg",
+      "descriptor": "GBA / 角色扮演 / 2006-04-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27179486",
+      "title": "真女神转生5 真·女神転生V",
+      "url": "https://www.douban.com/game/27179486/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33923352.jpg",
+      "descriptor": "NS / 角色扮演 / 2021-11-11 / 2021-11-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27016363",
+      "title": "风来之国 Eastward",
+      "url": "https://www.douban.com/game/27016363/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33969133.jpg",
+      "descriptor": "PC / MAC / NS / 益智 / 角色扮演 / 冒险 / 2021-09-16 / 2021-09-16",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35043884",
+      "title": "幽灵行者 Ghostrunner",
+      "url": "https://www.douban.com/game/35043884/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33749247.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 乱斗/清版 / 动作 / 2020-10-28 / 2020-10-28",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30325263",
+      "title": "集合啦！动物森友会 あつまれ どうぶつの森",
+      "url": "https://www.douban.com/game/30325263/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33554421.jpg",
+      "descriptor": "NS / NS 2 / 模拟 / 2020-03-20 / 2020-03-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35496235",
+      "title": "银河战士 生存恐惧 メトロイド ドレッド",
+      "url": "https://www.douban.com/game/35496235/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33923351.jpg",
+      "descriptor": "NS / 横版过关 / 射击 / 冒险 / 动作 / 2021-10-08 / 2021-10-08",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26817171",
+      "title": "塞尔达传说 旷野之息 ゼルダの伝説 ブレス オブ ザ ワイルド",
+      "url": "https://www.douban.com/game/26817171/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29308930.jpg",
+      "descriptor": "NS / NS 2 / WIIU / 冒险 / 动作 / 2017-03-03 / 2017-03-03",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27599942",
+      "title": "塞尔达传说 旷野之息 - 英杰们的诗篇 ゼルダの伝説 ブレス オブ ザ ワイルド 英傑たちの詩",
+      "url": "https://www.douban.com/game/27599942/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29663617.jpg",
+      "descriptor": "NS / 冒险 / 动作 / 2017-12-08",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10729919",
+      "title": "魔兽世界 World of Warcraft",
+      "url": "https://www.douban.com/game/10729919/",
+      "cover_url": "https://img3.doubanio.com/lpic/s10414022.jpg",
+      "descriptor": "PC / MAC / 大型多人在线 / 角色扮演 / 2004-11-23",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10758454",
+      "title": "暗黑破坏神2：毁灭之王 Diablo II: Lord of Destruction",
+      "url": "https://www.douban.com/game/10758454/",
+      "cover_url": "https://img1.doubanio.com/lpic/s25809809.jpg",
+      "descriptor": "PC / MAC / 角色扮演 / 动作 / 2001-06-29",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26257372",
+      "title": "守望先锋 Overwatch",
+      "url": "https://www.douban.com/game/26257372/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28691319.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 第一人称射击 / 大型多人在线 / 动作 / 2016-05-24 / 2016-05-24",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27135766",
+      "title": "万智牌：竞技场 Magic：The Gathering Arena",
+      "url": "https://www.douban.com/game/27135766/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29754512.jpg",
+      "descriptor": "PC / MAC / IPHN / ANDR / 卡牌 / 策略 / 2018-01-01 / 2018-09-27",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35061783",
+      "title": "尘埃5 DiRT 5",
+      "url": "https://www.douban.com/game/35061783/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35552495.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / Stadia / 模拟 / 竞速 / 2020-11-06 / 2020-11-06",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "34429166",
+      "title": "破晓传说 テイルズ オブ アライズ",
+      "url": "https://www.douban.com/game/34429166/",
+      "cover_url": "https://img3.doubanio.com/lpic/s35545377.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 2021-09-09 / 2021-09-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35396211",
+      "title": "最终幻想7 重启 间奏 FINAL FANTASY VII REMAKE INTERGRADE",
+      "url": "https://www.douban.com/game/35396211/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33923357.jpg",
+      "descriptor": "PC / PS5 / XSX / NS 2 / 角色扮演 / 冒险 / 动作 / 2021-06-10 / 2021-06-10",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26425696",
+      "title": "最终幻想7 重启 FINAL FANTASY VII REMAKE",
+      "url": "https://www.douban.com/game/26425696/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33489676.jpg",
+      "descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2020-04-10 / 2020-04-10",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "34428633",
+      "title": "死亡循环 DEATHLOOP",
+      "url": "https://www.douban.com/game/34428633/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33994290.jpg",
+      "descriptor": "PC / PS5 / XSX / 第一人称射击 / 益智 / 冒险 / 动作 / 2021-09-14 / 2021-09-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26372468",
+      "title": "直到黎明 Until Dawn 2015",
+      "url": "https://www.douban.com/game/26372468/",
+      "cover_url": "https://img2.doubanio.com/lpic/s28286841.jpg",
+      "descriptor": "PS5 / PS4 / 冒险 / 2015-08-25 / 2015-08-25",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30322917",
+      "title": "审判之眼：死神的遗言 JUDGE EYES: 死神の遺言",
+      "url": "https://www.douban.com/game/30322917/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29889282.jpg",
+      "descriptor": "PC / PS4 / XONE / 乱斗/清版 / 格斗 / 冒险 / 动作 / 2018-12-13 / 2018-12-13",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26817284",
+      "title": "战神 God of War",
+      "url": "https://www.douban.com/game/26817284/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29521388.jpg",
+      "descriptor": "PC / PS4 / 角色扮演 / 冒险 / 动作 / 2018-04-20 / 2018-04-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35097831",
+      "title": "宇宙机器人无线控制器使用指南 Astro's Playroom",
+      "url": "https://www.douban.com/game/35097831/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33912727.jpg",
+      "descriptor": "PS5 / 益智 / 冒险 / 动作 / 2020-11-12 / 2020-11-12",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26615836",
+      "title": "十三机兵防卫圈 十三機兵防衛圏",
+      "url": "https://www.douban.com/game/26615836/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33450386.jpg",
+      "descriptor": "PS5 / NS / NS 2 / PS4 / 文字冒险 / 策略 / 2019-11-28",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10794117",
+      "title": "最后生还者 The Last of Us",
+      "url": "https://www.douban.com/game/10794117/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28313317.jpg",
+      "descriptor": "PS4 / PS3 / 射击 / 冒险 / 动作 / 2013-06-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26426285",
+      "title": "幽浮2 XCOM 2",
+      "url": "https://www.douban.com/game/26426285/",
+      "cover_url": "https://img9.doubanio.com/lpic/s28409166.jpg",
+      "descriptor": "PC / MAC / LIN / PS4 / XONE / 角色扮演 / 策略 / 2016-02-05 / 2016-02-05",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10755444",
+      "title": "席德·梅尔的文明V Sid Meier's Civilization V",
+      "url": "https://www.douban.com/game/10755444/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29323132.jpg",
+      "descriptor": "PC / MAC / LIN / 模拟 / 策略 / 2010-09-21",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26411799",
+      "title": "艾迪芬奇的记忆 What Remains of Edith Finch",
+      "url": "https://www.douban.com/game/26411799/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29694688.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 冒险 / 2017-04-25",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26847236",
+      "title": "瓦尔哈拉：赛博朋克酒保行动 VA-11 Hall-A: Cyberpunk Bartender Action",
+      "url": "https://www.douban.com/game/26847236/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29872522.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / VITA / 文字冒险 / 模拟 / 2016-06-21",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10739872",
+      "title": "去月球 To the Moon",
+      "url": "https://www.douban.com/game/10739872/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29479183.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / NS / SD / 冒险 / 2011-11-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26366741",
+      "title": "命运石之门 STEINS;GATE",
+      "url": "https://www.douban.com/game/26366741/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29496080.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / NS / PS3 / X360 / VITA / PSP / 文字冒险 / 2009-10-15 / 2009-10-15",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27619920",
+      "title": "红弦俱乐部 The Red Strings Club",
+      "url": "https://www.douban.com/game/27619920/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29655865.jpg",
+      "descriptor": "PC / MAC / LIN / NS / 冒险 / 2018-01-22",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25890885",
+      "title": "逆转裁判123 成步堂精选集 逆転裁判123 成歩堂セレクション",
+      "url": "https://www.douban.com/game/25890885/",
+      "cover_url": "https://img9.doubanio.com/lpic/s30002744.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / NS / PS4 / XONE / 3DS / 文字冒险 / 2014-12-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26653629",
+      "title": "OPUS：地球計畫",
+      "url": "https://www.douban.com/game/26653629/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34721741.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / 冒险 / 2015-10-16",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35493853",
+      "title": "OPUS：龙脉常歌 OPUS：龍脈常歌",
+      "url": "https://www.douban.com/game/35493853/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34249766.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / XSX / NS / XONE / 益智 / 冒险 / 2021-09-01 / 2021-09-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30485336",
+      "title": "影子工厂 Impostor Factory",
+      "url": "https://www.douban.com/game/30485336/",
+      "cover_url": "https://img1.doubanio.com/lpic/s30022189.jpg",
+      "descriptor": "PC / MAC / 冒险 / 2021-09-30 / 2021-10-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26308123",
+      "title": "看火人 Firewatch",
+      "url": "https://www.douban.com/game/26308123/",
+      "cover_url": "https://img9.doubanio.com/lpic/s27989874.jpg",
+      "descriptor": "PC / MAC / LIN / XSX / NS / PS4 / XONE / 冒险 / 2016-02-10 / 2016-02-10",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26655017",
+      "title": "寻找天堂 Finding Paradise",
+      "url": "https://www.douban.com/game/26655017/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29676121.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / 冒险 / 2017-12-14 / 2017-12-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30374234",
+      "title": "云朋克 Cloudpunk",
+      "url": "https://www.douban.com/game/30374234/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34388324.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 角色扮演 / 冒险 / 2020-04-24 / 2020-04-24",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35493859",
+      "title": "枝江往事",
+      "url": "https://www.douban.com/game/35493859/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33920370.jpg",
+      "descriptor": "PC / 文字冒险 / 2021-06-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35340157",
+      "title": "文字游戏 文字遊戲",
+      "url": "https://www.douban.com/game/35340157/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33812925.jpg",
+      "descriptor": "PC / MAC / LIN / NS / 冒险 / 动作 / 2022-01-21 / 2022-01-21",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35359740",
+      "title": "第五件遗留物",
+      "url": "https://www.douban.com/game/35359740/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34041320.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / 文字冒险 / 2021-02-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26652745",
+      "title": "底特律：化身为人 Detroit: Become Human",
+      "url": "https://www.douban.com/game/26652745/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29705432.jpg",
+      "descriptor": "PC / PS5 / PS4 / 冒险 / 动作 / 2018-05-25 / 2018-05-25",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25854060",
+      "title": "合金装备V：原爆点 METAL GEAR SOLID V: GROUND ZEROES",
+      "url": "https://www.douban.com/game/25854060/",
+      "cover_url": "https://img1.doubanio.com/lpic/s27247020.jpg",
+      "descriptor": "PC / XSX / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2014-12-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26290272",
+      "title": "合金装备V：幻痛 METAL GEAR SOLID V: THE PHANTOM PAIN",
+      "url": "https://www.douban.com/game/26290272/",
+      "cover_url": "https://img9.doubanio.com/lpic/s28045405.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2015-09-01 / 2015-09-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25751037",
+      "title": "杀手：赦免 Hitman: Absolution",
+      "url": "https://www.douban.com/game/25751037/",
+      "cover_url": "https://img1.doubanio.com/lpic/s27101188.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2012-11-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27068848",
+      "title": "耻辱：界外魔之死 Dishonored: Death of the Outsider",
+      "url": "https://www.douban.com/game/27068848/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29474775.jpg",
+      "descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 冒险 / 动作 / 2017-09-15 / 2017-09-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "19975600",
+      "title": "耻辱 Dishonored",
+      "url": "https://www.douban.com/game/19975600/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29376093.jpg",
+      "descriptor": "PC / XSX / PS4 / XONE / PS3 / X360 / 第一人称射击 / 冒险 / 动作 / 2012-10-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26425690",
+      "title": "耻辱2 Dishonored 2",
+      "url": "https://www.douban.com/game/26425690/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29296633.jpg",
+      "descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 冒险 / 动作 / 2016-11-11 / 2016-11-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26757944",
+      "title": "死栓 DEADBOLT",
+      "url": "https://www.douban.com/game/26757944/",
+      "cover_url": "https://img9.doubanio.com/lpic/s28561995.jpg",
+      "descriptor": "PC / MAC / LIN / NS / 横版过关 / 角色扮演 / 动作 / 2016-03-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "21937773",
+      "title": "欧洲卡车模拟2 Euro Truck Simulator 2",
+      "url": "https://www.douban.com/game/21937773/",
+      "cover_url": "https://img9.doubanio.com/lpic/s35253275.jpg",
+      "descriptor": "PC / MAC / LIN / 模拟 / 竞速 / 2012-10-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27619942",
+      "title": "密教模拟器 Cultist Simulator",
+      "url": "https://www.douban.com/game/27619942/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29797734.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / PS4 / XONE / 模拟 / 角色扮演 / 2018-05-31",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26425676",
+      "title": "毁灭战士 DOOM",
+      "url": "https://www.douban.com/game/26425676/",
+      "cover_url": "https://img2.doubanio.com/lpic/s28718771.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / Stadia / 第一人称射击 / 动作 / 2016-05-13 / 2016-05-13",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27071872",
+      "title": "毁灭战士：永恒 DOOM Eternal",
+      "url": "https://www.douban.com/game/27071872/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33965364.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 第一人称射击 / 动作 / 2020-03-20 / 2020-03-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30259284",
+      "title": "无主之地3 Borderlands 3",
+      "url": "https://www.douban.com/game/30259284/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33474204.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2019-09-13 / 2019-09-13",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10735285",
+      "title": "无主之地2 Borderlands 2",
+      "url": "https://www.douban.com/game/10735285/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28475473.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / PS3 / X360 / VITA / 角色扮演 / 第一人称射击 / 2012-09-18 / 2012-09-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26630738",
+      "title": "传说之下 Undertale",
+      "url": "https://www.douban.com/game/26630738/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28305328.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / 角色扮演 / 2013-05-02 / 2015-09-15",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10757839",
+      "title": "火炬之光2 Torchlight II",
+      "url": "https://www.douban.com/game/10757839/",
+      "cover_url": "https://img1.doubanio.com/lpic/s10199790.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / 角色扮演 / 动作 / 2012-09-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "21726040",
+      "title": "古墓丽影 Tomb Raider",
+      "url": "https://www.douban.com/game/21726040/",
+      "cover_url": "https://img2.doubanio.com/lpic/s25805601.jpg",
+      "descriptor": "PC / MAC / LIN / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2013-03-05",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26816459",
+      "title": "掠食 Prey",
+      "url": "https://www.douban.com/game/26816459/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29294478.jpg",
+      "descriptor": "PC / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2017-05-05 / 2017-05-05",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26359506",
+      "title": "丽萨：痛苦之旅 LISA: The Painful",
+      "url": "https://www.douban.com/game/26359506/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29890888.jpg",
+      "descriptor": "PC / MAC / LIN / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 角色扮演 / 2014-12-15 / 2014-12-15",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10735290",
+      "title": "上古卷轴5：天际 The Elder Scrolls V: Skyrim",
+      "url": "https://www.douban.com/game/10735290/",
+      "cover_url": "https://img9.doubanio.com/lpic/s10347405.jpg",
+      "descriptor": "PC / NS / PS3 / X360 / 角色扮演 / 冒险 / 动作 / 2011-11-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26295661",
+      "title": "消逝的光芒 Dying Light",
+      "url": "https://www.douban.com/game/26295661/",
+      "cover_url": "https://img9.doubanio.com/lpic/s27978325.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / 第一人称射击 / 角色扮演 / 动作 / 2015-01-27",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26732291",
+      "title": "神界：原罪2 Divinity: Original Sin II",
+      "url": "https://www.douban.com/game/26732291/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29603142.jpg",
+      "descriptor": "PC / MAC / IPAD / PS5 / NS / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 2017-09-14 / 2017-09-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26935092",
+      "title": "极乐迪斯科 Disco Elysium",
+      "url": "https://www.douban.com/game/26935092/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33888320.jpg",
+      "descriptor": "PC / MAC / ANDR / PS5 / XSX / NS / PS4 / XONE / Stadia / 角色扮演 / 2019-10-15 / 2019-10-15",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10745249",
+      "title": "堡垒 Bastion",
+      "url": "https://www.douban.com/game/10745249/",
+      "cover_url": "https://img9.doubanio.com/lpic/s25791475.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / NS / PS4 / XONE / X360 / VITA / 角色扮演 / 动作 / 2011-07-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26697497",
+      "title": "博德之门2：增强版 Baldur's Gate II: Enhanced Edition",
+      "url": "https://www.douban.com/game/26697497/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29708016.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / 角色扮演 / 2013-11-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "20499450",
+      "title": "生化奇兵：无限 BioShock: Infinite",
+      "url": "https://www.douban.com/game/20499450/",
+      "cover_url": "https://img3.doubanio.com/lpic/s26018737.jpg",
+      "descriptor": "PC / MAC / LIN / PS5 / XSX / NS / SD / PS4 / XONE / PS3 / X360 / 第一人称射击 / 冒险 / 动作 / 2013-03-26",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35513923",
+      "title": "控制：终极合辑 Control: Ultimate Edition",
+      "url": "https://www.douban.com/game/35513923/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34132123.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / NS 2 / PS4 / XONE / 射击 / 冒险 / 动作 / 2020-08-27",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27028686",
+      "title": "古剑奇谭三：梦付千秋星垂野",
+      "url": "https://www.douban.com/game/27028686/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29943880.jpg",
+      "descriptor": "PC / 角色扮演 / 冒险 / 2018-11-23 / 2018-11-23",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26752936",
+      "title": "失落城堡 Lost Castle",
+      "url": "https://www.douban.com/game/26752936/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28537197.jpg",
+      "descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / PS4 / 角色扮演 / 冒险 / 动作 / 2016-09-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27159508",
+      "title": "陷阵之志 Into the Breach",
+      "url": "https://www.douban.com/game/27159508/",
+      "cover_url": "https://img3.doubanio.com/lpic/s35014897.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / 策略 / 2018-02-27",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30397999",
+      "title": "哈迪斯 Hades",
+      "url": "https://www.douban.com/game/30397999/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33535419.jpg",
+      "descriptor": "PC / IPHN / IPAD / PS5 / XSX / NS / SD / PS4 / XONE / 乱斗/清版 / 角色扮演 / 动作 / 2019-12-11 / 2020-09-17",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "20471637",
+      "title": "超越光速 FTL: Faster Than Light",
+      "url": "https://www.douban.com/game/20471637/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33444638.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / 策略 / 2012-09-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26983425",
+      "title": "死亡细胞 Dead Cells",
+      "url": "https://www.douban.com/game/26983425/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29495525.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-08-07 / 2018-08-07",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26426292",
+      "title": "挺进地牢 Enter the Gungeon",
+      "url": "https://www.douban.com/game/26426292/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29967371.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / ANDR / NS / PS4 / XONE / Stadia / 乱斗/清版 / 射击 / 动作 / 2016-04-05",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30374897",
+      "title": "雨中冒险2 Risk of Rain 2",
+      "url": "https://www.douban.com/game/30374897/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33664869.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / Stadia / 射击 / 角色扮演 / 动作 / 2020-08-11 / 2020-08-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25982602",
+      "title": "雨中冒险 Risk of Rain",
+      "url": "https://www.douban.com/game/25982602/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33444815.jpg",
+      "descriptor": "PC / MAC / LIN / NS / PS4 / XONE / VITA / 横版过关 / 射击 / 2013-11-08",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35010119",
+      "title": "伊甸之路 One Step From Eden",
+      "url": "https://www.douban.com/game/35010119/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33605467.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 动作 / 2020-03-26",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35554516",
+      "title": "暖雪 Warm Snow",
+      "url": "https://www.douban.com/game/35554516/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34395580.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 乱斗/清版 / 角色扮演 / 动作 / 2022-01-19 / 2022-01-19",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "34438576",
+      "title": "霓虹深渊 Neon Abyss",
+      "url": "https://www.douban.com/game/34438576/",
+      "cover_url": "https://img9.doubanio.com/lpic/s34076125.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / XBOX / 横版过关 / 乱斗/清版 / 射击 / 动作 / 2020-07-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "23079363",
+      "title": "反恐精英：全球攻势 Counter-Strike: Global Offensive",
+      "url": "https://www.douban.com/game/23079363/",
+      "cover_url": "https://img2.doubanio.com/lpic/s27286701.jpg",
+      "descriptor": "PC / MAC / LIN / PS3 / X360 / 第一人称射击 / 大型多人在线 / 2012-08-21",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10751337",
+      "title": "刀塔2 Dota 2",
+      "url": "https://www.douban.com/game/10751337/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29861180.jpg",
+      "descriptor": "PC / MAC / LIN / 大型多人在线 / 即时战略 / 角色扮演 / 2013-07-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26365568",
+      "title": "杀戮空间2 Killing Floor 2",
+      "url": "https://www.douban.com/game/26365568/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29740049.jpg",
+      "descriptor": "PC / PS4 / 第一人称射击 / 动作 / 2015-04-21 / 2015-04-22",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10734178",
+      "title": "军团要塞2 Team Fortress 2",
+      "url": "https://www.douban.com/game/10734178/",
+      "cover_url": "https://img3.doubanio.com/lpic/s27292522.jpg",
+      "descriptor": "PC / MAC / LIN / PS3 / X360 / 第一人称射击 / 大型多人在线 / 2007-10-09",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25933562",
+      "title": "彩虹六号：围攻 Tom Clancy's Rainbow Six Siege",
+      "url": "https://www.douban.com/game/25933562/",
+      "cover_url": "https://img1.doubanio.com/lpic/s29438180.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 第一人称射击 / 策略 / 动作 / 2015-12-01 / 2015-12-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10739949",
+      "title": "时空幻境 Braid",
+      "url": "https://www.douban.com/game/10739949/",
+      "cover_url": "https://img9.doubanio.com/lpic/s10387874.jpg",
+      "descriptor": "PC / MAC / LIN / PS5 / XSX / NS / PS4 / XONE / PS3 / X360 / 益智 / 横版过关 / 2008-08-06",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35083393",
+      "title": "地狱把妹王 Helltaker",
+      "url": "https://www.douban.com/game/35083393/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33942190.jpg",
+      "descriptor": "PC / 益智 / 冒险 / 2020-05-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10734307",
+      "title": "传送门2 Portal 2",
+      "url": "https://www.douban.com/game/10734307/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29830262.jpg",
+      "descriptor": "PC / MAC / LIN / NS / NS 2 / SD / PS3 / X360 / 第一人称射击 / 益智 / 2011-04-19",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26434279",
+      "title": "奥伯拉丁的回归 Return of the Obra Dinn",
+      "url": "https://www.douban.com/game/26434279/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33444818.jpg",
+      "descriptor": "PC / MAC / NS / PS4 / XONE / 益智 / 模拟 / 冒险 / 2018-10-18 / 2018-10-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26973112",
+      "title": "空洞骑士 Hollow Knight",
+      "url": "https://www.douban.com/game/26973112/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29860731.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2017-02-24 / 2017-02-25",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30314301",
+      "title": "信使 The Messenger",
+      "url": "https://www.douban.com/game/30314301/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29857736.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-08-30",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35162136",
+      "title": "奥利亚 Olija",
+      "url": "https://www.douban.com/game/35162136/",
+      "cover_url": "https://img3.doubanio.com/lpic/s34130947.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / 横版过关 / 角色扮演 / 冒险 / 2021-01-28 / 2021-01-28",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27067402",
+      "title": "精灵与萤火意志 Ori and the Will of the Wisps",
+      "url": "https://www.douban.com/game/27067402/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33591314.jpg",
+      "descriptor": "PC / XSX / NS / SD / XONE / 横版过关 / 冒险 / 动作 / 2020-03-11 / 2020-03-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26345553",
+      "title": "奥日与黑暗森林 Ori and the Blind Forest",
+      "url": "https://www.douban.com/game/26345553/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28050969.jpg",
+      "descriptor": "PC / NS / SD / XONE / 横版过关 / 冒险 / 动作 / 2015-03-11 / 2015-03-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35055474",
+      "title": "糖豆人: 终极淘汰赛 Fall Guys: Ultimate Knockout",
+      "url": "https://www.douban.com/game/35055474/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33707016.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 大型多人在线 / 动作 / 2020-12-31 / 2020-08-04",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27080356",
+      "title": "为了吾王 For The King",
+      "url": "https://www.douban.com/game/27080356/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29496685.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 2017-02-28",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26413481",
+      "title": "赤痕：夜之仪式 Bloodstained: Ritual of the Night",
+      "url": "https://www.douban.com/game/26413481/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33295900.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / NS / PS4 / XONE / 横版过关 / 角色扮演 / 冒险 / 动作 / 2019-06-18 / 2019-06-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26779853",
+      "title": "Refunct",
+      "url": "https://www.douban.com/game/26779853/",
+      "cover_url": "https://img1.doubanio.com/lpic/s28662809.jpg",
+      "descriptor": "PC / 冒险 / 动作 / 2015-10-16",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25718417",
+      "title": "雷曼：传奇 Rayman Legends",
+      "url": "https://www.douban.com/game/25718417/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28708987.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / WIIU / PS3 / X360 / VITA / Stadia / 横版过关 / 动作 / 2013-08-29",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27598218",
+      "title": "蔚蓝 Celeste",
+      "url": "https://www.douban.com/game/27598218/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29676713.jpg",
+      "descriptor": "PC / MAC / LIN / NS / SD / PS4 / XONE / 横版过关 / 动作 / 2018-01-25 / 2018-01-25",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26359508",
+      "title": "山 Mountain",
+      "url": "https://www.douban.com/game/26359508/",
+      "cover_url": "https://img2.doubanio.com/lpic/s28041561.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / 音乐/旋律 / 角色扮演 / 2014-07-01",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26889700",
+      "title": "不义联盟2 Injustice 2",
+      "url": "https://www.douban.com/game/26889700/",
+      "cover_url": "https://img9.doubanio.com/lpic/s29580385.jpg",
+      "descriptor": "PC / IPHN / IPAD / ANDR / PS4 / XONE / 格斗 / 2017-05-16 / 2017-05-16",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35098364",
+      "title": "烟火",
+      "url": "https://www.douban.com/game/35098364/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33831199.jpg",
+      "descriptor": "PC / 横版过关 / 益智 / 冒险 / 2021-02-04 / 2021-02-04",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "33375088",
+      "title": "女神异闻录5 皇家版 ペルソナ5 ザ・ロイヤル",
+      "url": "https://www.douban.com/game/33375088/",
+      "cover_url": "https://img1.doubanio.com/lpic/s34574808.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / SD / PS4 / XONE / 角色扮演 / 2019-10-31 / 2019-10-31",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "20388837",
+      "title": "女神异闻录4 黄金版 ペルソナ4 ザ·ゴールデン",
+      "url": "https://www.douban.com/game/20388837/",
+      "cover_url": "https://img1.doubanio.com/lpic/s24418180.jpg",
+      "descriptor": "PC / XSX / NS / PS4 / XONE / VITA / 角色扮演 / 2012-06-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26346945",
+      "title": "女神异闻录3 携带版 ペルソナ3 ポータブル",
+      "url": "https://www.douban.com/game/26346945/",
+      "cover_url": "https://img2.doubanio.com/lpic/s34943971.jpg",
+      "descriptor": "PC / XSX / NS / PS4 / XONE / PSP / 角色扮演 / 2009-10-30",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "33425912",
+      "title": "女神异闻录5 乱战 魅影攻手 ペルソナ5 スクランブル ザ・ファントムストライカーズ",
+      "url": "https://www.douban.com/game/33425912/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33672800.jpg",
+      "descriptor": "PC / NS / PS4 / 乱斗/清版 / 角色扮演 / 动作 / 2020-02-20 / 2020-02-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26439051",
+      "title": "女神异闻录4 无敌究极后桥背摔 Persona 4: The Ultimax Ultra Suplex Hold",
+      "url": "https://www.douban.com/game/26439051/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29681507.jpg",
+      "descriptor": "PC / NS / PS4 / PS3 / X360 / ARC / 格斗 / 冒险 / 2014-08-28",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26909062",
+      "title": "影之诗 シャドウバース",
+      "url": "https://www.douban.com/game/26909062/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29694121.jpg",
+      "descriptor": "PC / MAC / IPHN / ANDR / 卡牌 / 2016-06-17",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27596589",
+      "title": "杀戮尖塔 Slay the Spire",
+      "url": "https://www.douban.com/game/27596589/",
+      "cover_url": "https://img2.doubanio.com/lpic/s29848431.jpg",
+      "descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / SD / PS4 / XONE / 卡牌 / 角色扮演 / 策略 / 2019-01-23",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35012407",
+      "title": "邪恶冥刻 Inscryption",
+      "url": "https://www.douban.com/game/35012407/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33703009.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / NS / SD / PS4 / XONE / 卡牌 / 策略 / 2021-10-19",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26832910",
+      "title": "地精公司 Gremlins, Inc.",
+      "url": "https://www.douban.com/game/26832910/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33888321.jpg",
+      "descriptor": "PC / MAC / LIN / 卡牌 / 策略 / 2016-03-11",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27068355",
+      "title": "欺诈之地 Griftlands",
+      "url": "https://www.douban.com/game/27068355/",
+      "cover_url": "https://img9.doubanio.com/lpic/s33940085.jpg",
+      "descriptor": "PC / MAC / NS / PS4 / XONE / 横版过关 / 卡牌 / 角色扮演 / 冒险 / 策略 / 2021-06-02 / 2021-06-02",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26368518",
+      "title": "泰坦之魂 Titan Souls",
+      "url": "https://www.douban.com/game/26368518/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28050973.jpg",
+      "descriptor": "PC / MAC / PS4 / VITA / 冒险 / 动作 / 2015-04-14",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "26784847",
+      "title": "堕灭暴徒 Ruiner",
+      "url": "https://www.douban.com/game/26784847/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29551233.jpg",
+      "descriptor": "PC / LIN / NS / PS4 / XONE / 乱斗/清版 / 射击 / 动作 / 2017-09-26 / 2017-09-26",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "27068383",
+      "title": "怪物猎人 世界 モンスターハンター：ワールド",
+      "url": "https://www.douban.com/game/27068383/",
+      "cover_url": "https://img3.doubanio.com/lpic/s29552023.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2018-01-26 / 2018-01-26",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35206695",
+      "title": "怪物猎人 崛起 モンスターハンターライズ",
+      "url": "https://www.douban.com/game/35206695/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33729050.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2021-03-26 / 2021-03-26",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "30434274",
+      "title": "武士零 Katana ZERO",
+      "url": "https://www.douban.com/game/30434274/",
+      "cover_url": "https://img3.doubanio.com/lpic/s33518692.jpg",
+      "descriptor": "PC / MAC / NS / SD / XONE / 横版过关 / 乱斗/清版 / 动作 / 2019-04-18 / 2019-04-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "21355730",
+      "title": "巫师3：狂猎 The Witcher 3: Wild Hunt",
+      "url": "https://www.douban.com/game/21355730/",
+      "cover_url": "https://img2.doubanio.com/lpic/s28081091.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2015-05-19 / 2015-05-19",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10750212",
+      "title": "猎天使魔女 Bayonetta",
+      "url": "https://www.douban.com/game/10750212/",
+      "cover_url": "https://img1.doubanio.com/lpic/s9116668.jpg",
+      "descriptor": "PC / NS / PS4 / XONE / WIIU / PS3 / X360 / 冒险 / 动作 / 2009-10-29",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "35417407",
+      "title": "死亡之门 Death's Door",
+      "url": "https://www.douban.com/game/35417407/",
+      "cover_url": "https://img1.doubanio.com/lpic/s33890369.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2021-07-20 / 2021-07-20",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "21339785",
+      "title": "迈阿密热线 Hotline Miami",
+      "url": "https://www.douban.com/game/21339785/",
+      "cover_url": "https://img3.doubanio.com/lpic/s28051342.jpg",
+      "descriptor": "PC / MAC / NS / SD / PS4 / PS3 / VITA / Stadia / 乱斗/清版 / 射击 / 动作 / 2012-10-23",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10789673",
+      "title": "蝙蝠侠：阿卡姆疯人院 Batman: Arkham Asylum",
+      "url": "https://www.douban.com/game/10789673/",
+      "cover_url": "https://img9.doubanio.com/lpic/s10307344.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / PS3 / X360 / 冒险 / 动作 / 2009-09-15",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "10744991",
+      "title": "蝙蝠侠：阿卡姆之城 Batman: Arkham City",
+      "url": "https://www.douban.com/game/10744991/",
+      "cover_url": "https://img1.doubanio.com/lpic/s26710010.jpg",
+      "descriptor": "PC / MAC / PS5 / XSX / PS4 / XONE / WIIU / PS3 / X360 / 冒险 / 动作 / 2011-10-18",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "25844992",
+      "title": "蝙蝠侠：阿卡姆骑士 Batman: Arkham Knight",
+      "url": "https://www.douban.com/game/25844992/",
+      "cover_url": "https://img1.doubanio.com/lpic/s27236750.jpg",
+      "descriptor": "PC / PS5 / XSX / PS4 / XONE / 射击 / 冒险 / 动作 / 2015-06-23 / 2015-06-23",
+      "marked_on": "2022-04-28"
+    },
+    {
+      "douban_id": "34262274",
+      "title": "上古之魂 Eldest Souls",
+      "url": "https://www.douban.com/game/34262274/",
+      "cover_url": "https://img2.doubanio.com/lpic/s33596791.jpg",
+      "descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2021-07-29",
+      "marked_on": "2022-04-28"
+    }
+  ]
+}

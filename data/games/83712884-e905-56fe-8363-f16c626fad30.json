@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "83712884-e905-56fe-8363-f16c626fad30",
+  "slug": "douban-36073654",
+  "title": "渔帆暗涌",
+  "original_title": "DREDGE",
+  "full_title": "渔帆暗涌 DREDGE",
+  "external_ids": {
+    "douban": "36073654"
+  },
+  "release": {
+    "dates": [
+      "2023-03-31"
+    ],
+    "platforms": [
+      "PC",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "模拟",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / ANDR / PS5 / XSX / NS / SD / PS4 / XONE / 模拟 / 冒险 / 2023-03-31 / 2023-03-31"
+  },
+  "cover": {
+    "path": "/covers/douban-36073654.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35044396.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9fef7013-bcc2-5776-9e63-a170f59bf17b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-07-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36073654",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36073654/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

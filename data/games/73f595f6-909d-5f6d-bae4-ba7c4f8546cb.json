@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "73f595f6-909d-5f6d-bae4-ba7c4f8546cb",
+  "slug": "douban-26847236",
+  "title": "瓦尔哈拉：赛博朋克酒保行动",
+  "original_title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+  "full_title": "瓦尔哈拉：赛博朋克酒保行动 VA-11 Hall-A: Cyberpunk Bartender Action",
+  "external_ids": {
+    "douban": "26847236"
+  },
+  "release": {
+    "dates": [
+      "2016-06-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "VITA"
+    ],
+    "genres": [
+      "文字冒险",
+      "模拟"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / VITA / 文字冒险 / 模拟 / 2016-06-21"
+  },
+  "cover": {
+    "path": "/covers/douban-26847236.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29872522.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4562ab4c-a002-5be5-8f69-f98855eef8dc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26847236",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26847236/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

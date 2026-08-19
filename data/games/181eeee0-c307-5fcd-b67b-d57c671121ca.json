@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "181eeee0-c307-5fcd-b67b-d57c671121ca",
+  "slug": "douban-10755521",
+  "title": "旺达与巨像",
+  "original_title": "Shadow of the Colossus",
+  "full_title": "旺达与巨像 Shadow of the Colossus",
+  "external_ids": {
+    "douban": "10755521"
+  },
+  "release": {
+    "dates": [
+      "2005-10-18"
+    ],
+    "platforms": [
+      "PS3",
+      "PS2"
+    ],
+    "genres": [
+      "动作冒险"
+    ],
+    "raw_descriptor": "PS3 / PS2 / 动作冒险 / 2005-10-18"
+  },
+  "cover": {
+    "path": "/covers/douban-10755521.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29323882.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "5ad88d87-6682-55e3-8b40-c9b72c3fb3e5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10755521",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10755521/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

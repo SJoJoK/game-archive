@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "82f62c34-0dad-54c1-b3c0-3d06dbd9c0f4",
+  "slug": "douban-30316282",
+  "title": "格莉斯的旅程",
+  "original_title": "Gris",
+  "full_title": "格莉斯的旅程 Gris",
+  "external_ids": {
+    "douban": "30316282"
+  },
+  "release": {
+    "dates": [
+      "2018-12-13"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-12-13 / 2018-12-13"
+  },
+  "cover": {
+    "path": "/covers/douban-30316282.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29948088.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "aac85d69-6670-5b6f-8579-83996bec50a1",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-10-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30316282",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30316282/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

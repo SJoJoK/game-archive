@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "6432f348-f75b-5cab-9b0e-598a047c506b",
+  "slug": "douban-26359508",
+  "title": "山",
+  "original_title": "Mountain",
+  "full_title": "山 Mountain",
+  "external_ids": {
+    "douban": "26359508"
+  },
+  "release": {
+    "dates": [
+      "2014-07-01"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR"
+    ],
+    "genres": [
+      "音乐",
+      "旋律",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / 音乐/旋律 / 角色扮演 / 2014-07-01"
+  },
+  "cover": {
+    "path": "/covers/douban-26359508.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s28041561.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "813f5d59-6a95-5029-982c-895e4d899e55",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26359508",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26359508/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

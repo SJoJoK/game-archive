@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "f7845965-4dcd-5d1f-9cc1-60973ffbf61a",
+  "slug": "douban-36288253",
+  "title": "艾尔登法环 黄金树幽影",
+  "original_title": "ELDEN RING Shadow of the Erdtree",
+  "full_title": "艾尔登法环 黄金树幽影 ELDEN RING Shadow of the Erdtree",
+  "external_ids": {
+    "douban": "36288253"
+  },
+  "release": {
+    "dates": [
+      "2024-06-21"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2024-06-21 / 2024-06-21"
+  },
+  "cover": {
+    "path": "/covers/douban-36288253.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34791269.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8af0a0d0-70db-5bd7-b4c9-2224c45fb3f0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-07-10",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36288253",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36288253/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

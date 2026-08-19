@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "c72a666c-cfda-5a3b-a51a-62cb9aa60828",
+  "slug": "douban-26705341",
+  "title": "狂战传说 テイルズ オブ ベルセリア",
+  "original_title": null,
+  "full_title": "狂战传说 テイルズ オブ ベルセリア",
+  "external_ids": {
+    "douban": "26705341"
+  },
+  "release": {
+    "dates": [
+      "2016-08-18"
+    ],
+    "platforms": [
+      "PC",
+      "PS4",
+      "PS3"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / PS4 / PS3 / 角色扮演 / 2016-08-18 / 2016-08-18"
+  },
+  "cover": {
+    "path": "/covers/douban-26705341.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34124773.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "957a350d-dd98-56df-8bc2-29e7ff78f596",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-07-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26705341",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26705341/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

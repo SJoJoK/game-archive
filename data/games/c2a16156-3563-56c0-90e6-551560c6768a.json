@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "c2a16156-3563-56c0-90e6-551560c6768a",
+  "slug": "douban-26817171",
+  "title": "塞尔达传说 旷野之息 ゼルダの伝説 ブレス オブ ザ ワイルド",
+  "original_title": null,
+  "full_title": "塞尔达传说 旷野之息 ゼルダの伝説 ブレス オブ ザ ワイルド",
+  "external_ids": {
+    "douban": "26817171"
+  },
+  "release": {
+    "dates": [
+      "2017-03-03"
+    ],
+    "platforms": [
+      "NS",
+      "NS 2",
+      "WIIU"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "NS / NS 2 / WIIU / 冒险 / 动作 / 2017-03-03 / 2017-03-03"
+  },
+  "cover": {
+    "path": "/covers/douban-26817171.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29308930.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "366e3a12-ad8b-5d92-ad35-9c6af81b8eef",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26817171",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26817171/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

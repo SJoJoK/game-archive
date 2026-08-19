@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "2e414785-ceb7-5420-ad38-6a2fd5d110e7",
+  "slug": "douban-25854060",
+  "title": "合金装备V：原爆点",
+  "original_title": "METAL GEAR SOLID V: GROUND ZEROES",
+  "full_title": "合金装备V：原爆点 METAL GEAR SOLID V: GROUND ZEROES",
+  "external_ids": {
+    "douban": "25854060"
+  },
+  "release": {
+    "dates": [
+      "2014-12-18"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2014-12-18"
+  },
+  "cover": {
+    "path": "/covers/douban-25854060.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s27247020.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "74b8cdfc-666d-568c-b7f6-cfec1a0e4700",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25854060",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25854060/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

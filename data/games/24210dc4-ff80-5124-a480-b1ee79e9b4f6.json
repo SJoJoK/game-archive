@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "24210dc4-ff80-5124-a480-b1ee79e9b4f6",
+  "slug": "douban-35359740",
+  "title": "第五件遗留物",
+  "original_title": null,
+  "full_title": "第五件遗留物",
+  "external_ids": {
+    "douban": "35359740"
+  },
+  "release": {
+    "dates": [
+      "2021-02-09"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / 文字冒险 / 2021-02-09"
+  },
+  "cover": {
+    "path": "/covers/douban-35359740.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34041320.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b2bbecce-c4e2-52ff-9efc-1bbe120ac346",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35359740",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35359740/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

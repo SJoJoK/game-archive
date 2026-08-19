@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "478850bf-95b9-5fa3-ab71-c78847c48702",
+  "slug": "douban-14334019",
+  "title": "极限脱出ADV 善人死亡 極限脱出ADV 善人シボウデス",
+  "original_title": null,
+  "full_title": "极限脱出ADV 善人死亡 極限脱出ADV 善人シボウデス",
+  "external_ids": {
+    "douban": "14334019"
+  },
+  "release": {
+    "dates": [
+      "2012-02-16"
+    ],
+    "platforms": [
+      "PC",
+      "PS4",
+      "XONE",
+      "VITA",
+      "3DS"
+    ],
+    "genres": [
+      "文字冒险",
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / PS4 / XONE / VITA / 3DS / 文字冒险 / 益智 / 冒险 / 2012-02-16"
+  },
+  "cover": {
+    "path": "/covers/douban-14334019.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28261050.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "bb418950-2e83-5af3-8945-51dc579a4bdf",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-01-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "14334019",
+        "action": "collect",
+        "url": "https://www.douban.com/game/14334019/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

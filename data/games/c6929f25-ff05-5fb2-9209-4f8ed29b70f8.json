@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "c6929f25-ff05-5fb2-9209-4f8ed29b70f8",
+  "slug": "douban-27068848",
+  "title": "耻辱：界外魔之死",
+  "original_title": "Dishonored: Death of the Outsider",
+  "full_title": "耻辱：界外魔之死 Dishonored: Death of the Outsider",
+  "external_ids": {
+    "douban": "27068848"
+  },
+  "release": {
+    "dates": [
+      "2017-09-15",
+      "2017-09-14"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 冒险 / 动作 / 2017-09-15 / 2017-09-14"
+  },
+  "cover": {
+    "path": "/covers/douban-27068848.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29474775.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b4e83269-6a13-5e51-9bef-32ca5dd20b61",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27068848",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27068848/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

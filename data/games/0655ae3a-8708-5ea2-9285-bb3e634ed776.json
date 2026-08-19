@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "0655ae3a-8708-5ea2-9285-bb3e634ed776",
+  "slug": "douban-27619920",
+  "title": "红弦俱乐部",
+  "original_title": "The Red Strings Club",
+  "full_title": "红弦俱乐部 The Red Strings Club",
+  "external_ids": {
+    "douban": "27619920"
+  },
+  "release": {
+    "dates": [
+      "2018-01-22"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / 冒险 / 2018-01-22"
+  },
+  "cover": {
+    "path": "/covers/douban-27619920.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29655865.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "29837194-be8b-5e99-ab6b-61457805099d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27619920",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27619920/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

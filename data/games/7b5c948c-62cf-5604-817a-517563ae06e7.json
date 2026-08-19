@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "7b5c948c-62cf-5604-817a-517563ae06e7",
+  "slug": "douban-35493853",
+  "title": "OPUS：龙脉常歌 OPUS：龍脈常歌",
+  "original_title": null,
+  "full_title": "OPUS：龙脉常歌 OPUS：龍脈常歌",
+  "external_ids": {
+    "douban": "35493853"
+  },
+  "release": {
+    "dates": [
+      "2021-09-01"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "XSX",
+      "NS",
+      "XONE"
+    ],
+    "genres": [
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / XSX / NS / XONE / 益智 / 冒险 / 2021-09-01 / 2021-09-01"
+  },
+  "cover": {
+    "path": "/covers/douban-35493853.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34249766.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fd5850b9-7d6e-5798-9bfc-180de92109be",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35493853",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35493853/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

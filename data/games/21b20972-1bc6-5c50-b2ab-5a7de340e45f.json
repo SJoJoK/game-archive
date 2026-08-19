@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "21b20972-1bc6-5c50-b2ab-5a7de340e45f",
+  "slug": "douban-35493857",
+  "title": "死亡搁浅：导演剪辑版",
+  "original_title": "DEATH STRANDING DIRECTOR'S CUT",
+  "full_title": "死亡搁浅：导演剪辑版 DEATH STRANDING DIRECTOR'S CUT",
+  "external_ids": {
+    "douban": "35493857"
+  },
+  "release": {
+    "dates": [
+      "2021-09-24"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "PS5",
+      "XSX"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / PS5 / XSX / 射击 / 冒险 / 动作 / 2021-09-24 / 2021-09-24"
+  },
+  "cover": {
+    "path": "/covers/douban-35493857.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34355266.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0bf3dbba-62bd-580e-9fee-b2049b7ab352",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-10-25",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35493857",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35493857/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

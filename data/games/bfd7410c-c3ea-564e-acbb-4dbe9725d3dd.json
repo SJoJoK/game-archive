@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "bfd7410c-c3ea-564e-acbb-4dbe9725d3dd",
+  "slug": "douban-35778629",
+  "title": "灵魂骇客2 ソウルハッカーズ2",
+  "original_title": null,
+  "full_title": "灵魂骇客2 ソウルハッカーズ2",
+  "external_ids": {
+    "douban": "35778629"
+  },
+  "release": {
+    "dates": [
+      "2022-08-25"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 角色扮演 / 2022-08-25 / 2022-08-25"
+  },
+  "cover": {
+    "path": "/covers/douban-35778629.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34339503.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f0258aa4-064c-5040-aa83-124163739191",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35778629",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35778629/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

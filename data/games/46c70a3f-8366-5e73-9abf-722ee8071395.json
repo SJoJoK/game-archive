@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "46c70a3f-8366-5e73-9abf-722ee8071395",
+  "slug": "douban-35012407",
+  "title": "邪恶冥刻",
+  "original_title": "Inscryption",
+  "full_title": "邪恶冥刻 Inscryption",
+  "external_ids": {
+    "douban": "35012407"
+  },
+  "release": {
+    "dates": [
+      "2021-10-19"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS / SD / PS4 / XONE / 卡牌 / 策略 / 2021-10-19"
+  },
+  "cover": {
+    "path": "/covers/douban-35012407.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33703009.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "20111830-9e00-594d-b284-faa7a87428c9",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35012407",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35012407/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "a4016fdf-3c6e-551e-85b6-76518698bd86",
+  "slug": "douban-27619942",
+  "title": "密教模拟器",
+  "original_title": "Cultist Simulator",
+  "full_title": "密教模拟器 Cultist Simulator",
+  "external_ids": {
+    "douban": "27619942"
+  },
+  "release": {
+    "dates": [
+      "2018-05-31"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "模拟",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / PS4 / XONE / 模拟 / 角色扮演 / 2018-05-31"
+  },
+  "cover": {
+    "path": "/covers/douban-27619942.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29797734.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a4c96354-d9ce-594e-a8d0-d577df6e5327",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27619942",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27619942/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

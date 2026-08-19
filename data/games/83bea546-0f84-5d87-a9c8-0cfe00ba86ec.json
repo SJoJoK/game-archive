@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "83bea546-0f84-5d87-a9c8-0cfe00ba86ec",
+  "slug": "douban-26434279",
+  "title": "奥伯拉丁的回归",
+  "original_title": "Return of the Obra Dinn",
+  "full_title": "奥伯拉丁的回归 Return of the Obra Dinn",
+  "external_ids": {
+    "douban": "26434279"
+  },
+  "release": {
+    "dates": [
+      "2018-10-18"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "益智",
+      "模拟",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / NS / PS4 / XONE / 益智 / 模拟 / 冒险 / 2018-10-18 / 2018-10-18"
+  },
+  "cover": {
+    "path": "/covers/douban-26434279.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33444818.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "bd025bfa-e031-53aa-b074-c058fc25ccfc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26434279",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26434279/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

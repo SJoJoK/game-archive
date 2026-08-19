@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "06a74315-d9fe-5ec9-bbd1-0d18f948dc3f",
+  "slug": "douban-26359506",
+  "title": "丽萨：痛苦之旅",
+  "original_title": "LISA: The Painful",
+  "full_title": "丽萨：痛苦之旅 LISA: The Painful",
+  "external_ids": {
+    "douban": "26359506"
+  },
+  "release": {
+    "dates": [
+      "2014-12-15"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 角色扮演 / 2014-12-15 / 2014-12-15"
+  },
+  "cover": {
+    "path": "/covers/douban-26359506.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29890888.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "942047bf-8232-5aec-87ae-0e5fa2573941",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26359506",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26359506/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

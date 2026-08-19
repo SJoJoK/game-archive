@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "d2e8115a-5699-51f1-937b-4860245dbc00",
+  "slug": "douban-26257372",
+  "title": "守望先锋",
+  "original_title": "Overwatch",
+  "full_title": "守望先锋 Overwatch",
+  "external_ids": {
+    "douban": "26257372"
+  },
+  "release": {
+    "dates": [
+      "2016-05-24"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "大型多人在线",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 第一人称射击 / 大型多人在线 / 动作 / 2016-05-24 / 2016-05-24"
+  },
+  "cover": {
+    "path": "/covers/douban-26257372.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28691319.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "023959b0-0a3c-5a61-ba67-ced60c65e3e3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26257372",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26257372/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

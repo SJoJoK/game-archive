@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "15c03ff1-f931-5d7e-b254-495a205b8f2d",
+  "slug": "douban-26425690",
+  "title": "耻辱2",
+  "original_title": "Dishonored 2",
+  "full_title": "耻辱2 Dishonored 2",
+  "external_ids": {
+    "douban": "26425690"
+  },
+  "release": {
+    "dates": [
+      "2016-11-11"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / PS4 / XONE / 第一人称射击 / 冒险 / 动作 / 2016-11-11 / 2016-11-11"
+  },
+  "cover": {
+    "path": "/covers/douban-26425690.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29296633.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "946b0377-e798-5de0-bfbc-ac117dc9acc2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26425690",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26425690/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

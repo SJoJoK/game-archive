@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "d5896004-889f-533c-9440-4c66b8edd8cb",
+  "slug": "douban-10744991",
+  "title": "蝙蝠侠：阿卡姆之城",
+  "original_title": "Batman: Arkham City",
+  "full_title": "蝙蝠侠：阿卡姆之城 Batman: Arkham City",
+  "external_ids": {
+    "douban": "10744991"
+  },
+  "release": {
+    "dates": [
+      "2011-10-18"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE",
+      "WIIU",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / PS4 / XONE / WIIU / PS3 / X360 / 冒险 / 动作 / 2011-10-18"
+  },
+  "cover": {
+    "path": "/covers/douban-10744991.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s26710010.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "5bed5e54-2e95-5949-994a-af36f8d99ca2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10744991",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10744991/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

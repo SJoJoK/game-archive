@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "e14d733e-7a20-5082-a772-0af207988872",
+  "slug": "douban-10751337",
+  "title": "刀塔2",
+  "original_title": "Dota 2",
+  "full_title": "刀塔2 Dota 2",
+  "external_ids": {
+    "douban": "10751337"
+  },
+  "release": {
+    "dates": [
+      "2013-07-09"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "大型多人在线",
+      "即时战略",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 大型多人在线 / 即时战略 / 角色扮演 / 2013-07-09"
+  },
+  "cover": {
+    "path": "/covers/douban-10751337.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29861180.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "330b267e-ee45-5427-9208-31fa0e71cff0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10751337",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10751337/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "8c59652f-e321-5597-a52c-aa0dd3ffcd0c",
+  "slug": "douban-23079363",
+  "title": "反恐精英：全球攻势",
+  "original_title": "Counter-Strike: Global Offensive",
+  "full_title": "反恐精英：全球攻势 Counter-Strike: Global Offensive",
+  "external_ids": {
+    "douban": "23079363"
+  },
+  "release": {
+    "dates": [
+      "2012-08-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "第一人称射击",
+      "大型多人在线"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS3 / X360 / 第一人称射击 / 大型多人在线 / 2012-08-21"
+  },
+  "cover": {
+    "path": "/covers/douban-23079363.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s27286701.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fe3b4351-eb95-52ca-917e-9eaaed6fcc7e",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "23079363",
+        "action": "collect",
+        "url": "https://www.douban.com/game/23079363/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "cda92438-675a-5491-885f-2e8e7a47f461",
+  "slug": "douban-25933562",
+  "title": "彩虹六号：围攻",
+  "original_title": "Tom Clancy's Rainbow Six Siege",
+  "full_title": "彩虹六号：围攻 Tom Clancy's Rainbow Six Siege",
+  "external_ids": {
+    "douban": "25933562"
+  },
+  "release": {
+    "dates": [
+      "2015-12-01"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 第一人称射击 / 策略 / 动作 / 2015-12-01 / 2015-12-01"
+  },
+  "cover": {
+    "path": "/covers/douban-25933562.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29438180.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "db793320-1482-535c-ae1f-a31b824e4543",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25933562",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25933562/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

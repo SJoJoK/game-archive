@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "d64ed1c0-e65f-5499-a1a1-9586ae300e22",
+  "slug": "douban-21339785",
+  "title": "迈阿密热线",
+  "original_title": "Hotline Miami",
+  "full_title": "迈阿密热线 Hotline Miami",
+  "external_ids": {
+    "douban": "21339785"
+  },
+  "release": {
+    "dates": [
+      "2012-10-23"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "NS",
+      "SD",
+      "PS4",
+      "PS3",
+      "VITA",
+      "Stadia"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / NS / SD / PS4 / PS3 / VITA / Stadia / 乱斗/清版 / 射击 / 动作 / 2012-10-23"
+  },
+  "cover": {
+    "path": "/covers/douban-21339785.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s28051342.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0165641b-34d7-575b-8c54-c868f67a79f9",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "21339785",
+        "action": "collect",
+        "url": "https://www.douban.com/game/21339785/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

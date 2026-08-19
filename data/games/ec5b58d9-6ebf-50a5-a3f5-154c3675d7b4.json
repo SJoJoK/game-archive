@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "ec5b58d9-6ebf-50a5-a3f5-154c3675d7b4",
+  "slug": "douban-26889700",
+  "title": "不义联盟2",
+  "original_title": "Injustice 2",
+  "full_title": "不义联盟2 Injustice 2",
+  "external_ids": {
+    "douban": "26889700"
+  },
+  "release": {
+    "dates": [
+      "2017-05-16"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "格斗"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS4 / XONE / 格斗 / 2017-05-16 / 2017-05-16"
+  },
+  "cover": {
+    "path": "/covers/douban-26889700.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29580385.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6a8e7c7e-a713-52f5-a6e4-a34cd5538001",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26889700",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26889700/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

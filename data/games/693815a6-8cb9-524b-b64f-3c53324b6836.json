@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "693815a6-8cb9-524b-b64f-3c53324b6836",
+  "slug": "douban-30374234",
+  "title": "云朋克",
+  "original_title": "Cloudpunk",
+  "full_title": "云朋克 Cloudpunk",
+  "external_ids": {
+    "douban": "30374234"
+  },
+  "release": {
+    "dates": [
+      "2020-04-24"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 角色扮演 / 冒险 / 2020-04-24 / 2020-04-24"
+  },
+  "cover": {
+    "path": "/covers/douban-30374234.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34388324.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "47d36c17-2c7f-5902-bb4a-f86dd9f3c9bc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30374234",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30374234/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

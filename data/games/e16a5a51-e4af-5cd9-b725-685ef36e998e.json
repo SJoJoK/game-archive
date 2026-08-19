@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "e16a5a51-e4af-5cd9-b725-685ef36e998e",
+  "slug": "douban-25890885",
+  "title": "逆转裁判123 成步堂精选集 逆転裁判123 成歩堂セレクション",
+  "original_title": null,
+  "full_title": "逆转裁判123 成步堂精选集 逆転裁判123 成歩堂セレクション",
+  "external_ids": {
+    "douban": "25890885"
+  },
+  "release": {
+    "dates": [
+      "2014-12-09"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE",
+      "3DS"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / NS / PS4 / XONE / 3DS / 文字冒险 / 2014-12-09"
+  },
+  "cover": {
+    "path": "/covers/douban-25890885.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s30002744.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "3e8c76c1-04f4-587d-b87c-65e5131217dc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25890885",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25890885/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "37aa574a-60b2-53ac-b9bf-2ee1dc580669",
+  "slug": "douban-35904780",
+  "title": "10分钟到黎明 10 Minutes Till Dawn",
+  "original_title": null,
+  "full_title": "10分钟到黎明 10 Minutes Till Dawn",
+  "external_ids": {
+    "douban": "35904780"
+  },
+  "release": {
+    "dates": [
+      "2022-05-12"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "射击"
+    ],
+    "raw_descriptor": "PC / 射击 / 2022-05-12"
+  },
+  "cover": {
+    "path": "/covers/douban-35904780.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s34231951.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "862721d4-8baa-5cda-b537-0213dc672f9c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35904780",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35904780/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

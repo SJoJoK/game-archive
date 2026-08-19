@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "4b335a42-a84c-5d2d-932c-2a741a8be00f",
+  "slug": "douban-35097626",
+  "title": "漫威蜘蛛侠：迈尔斯·墨拉莱斯",
+  "original_title": "Marvel's Spider-Man: Miles Morales",
+  "full_title": "漫威蜘蛛侠：迈尔斯·墨拉莱斯 Marvel's Spider-Man: Miles Morales",
+  "external_ids": {
+    "douban": "35097626"
+  },
+  "release": {
+    "dates": [
+      "2020-11-12"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 冒险 / 动作 / 2020-11-12 / 2020-11-12"
+  },
+  "cover": {
+    "path": "/covers/douban-35097626.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33751799.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9d089cf7-2e20-53bc-9269-e8326fca86e5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35097626",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35097626/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

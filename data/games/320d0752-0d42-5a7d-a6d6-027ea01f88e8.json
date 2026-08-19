@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "320d0752-0d42-5a7d-a6d6-027ea01f88e8",
+  "slug": "douban-26832910",
+  "title": "地精公司",
+  "original_title": "Gremlins, Inc.",
+  "full_title": "地精公司 Gremlins, Inc.",
+  "external_ids": {
+    "douban": "26832910"
+  },
+  "release": {
+    "dates": [
+      "2016-03-11"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 卡牌 / 策略 / 2016-03-11"
+  },
+  "cover": {
+    "path": "/covers/douban-26832910.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33888321.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0428db2e-515b-57b2-8f56-02dd25cddfdd",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26832910",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26832910/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

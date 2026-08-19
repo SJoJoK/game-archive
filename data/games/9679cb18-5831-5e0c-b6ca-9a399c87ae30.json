@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "9679cb18-5831-5e0c-b6ca-9a399c87ae30",
+  "slug": "douban-10729919",
+  "title": "魔兽世界",
+  "original_title": "World of Warcraft",
+  "full_title": "魔兽世界 World of Warcraft",
+  "external_ids": {
+    "douban": "10729919"
+  },
+  "release": {
+    "dates": [
+      "2004-11-23"
+    ],
+    "platforms": [
+      "PC",
+      "MAC"
+    ],
+    "genres": [
+      "大型多人在线",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / 大型多人在线 / 角色扮演 / 2004-11-23"
+  },
+  "cover": {
+    "path": "/covers/douban-10729919.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s10414022.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "23d32690-8ce2-5f83-8c1a-f3b9d4854aab",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10729919",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10729919/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

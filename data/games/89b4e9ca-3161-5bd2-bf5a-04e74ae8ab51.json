@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "89b4e9ca-3161-5bd2-bf5a-04e74ae8ab51",
+  "slug": "douban-21355730",
+  "title": "巫师3：狂猎",
+  "original_title": "The Witcher 3: Wild Hunt",
+  "full_title": "巫师3：狂猎 The Witcher 3: Wild Hunt",
+  "external_ids": {
+    "douban": "21355730"
+  },
+  "release": {
+    "dates": [
+      "2015-05-19"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2015-05-19 / 2015-05-19"
+  },
+  "cover": {
+    "path": "/covers/douban-21355730.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s28081091.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b6d9f232-68be-5249-880d-6f0eacf119ef",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "21355730",
+        "action": "collect",
+        "url": "https://www.douban.com/game/21355730/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

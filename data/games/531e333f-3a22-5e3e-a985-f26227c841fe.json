@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "531e333f-3a22-5e3e-a985-f26227c841fe",
+  "slug": "douban-27028686",
+  "title": "古剑奇谭三：梦付千秋星垂野",
+  "original_title": null,
+  "full_title": "古剑奇谭三：梦付千秋星垂野",
+  "external_ids": {
+    "douban": "27028686"
+  },
+  "release": {
+    "dates": [
+      "2018-11-23"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / 角色扮演 / 冒险 / 2018-11-23 / 2018-11-23"
+  },
+  "cover": {
+    "path": "/covers/douban-27028686.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29943880.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f4a2deff-e143-52c8-88d2-b87cb94a07a3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27028686",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27028686/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

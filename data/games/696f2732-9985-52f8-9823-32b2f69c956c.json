@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "696f2732-9985-52f8-9823-32b2f69c956c",
+  "slug": "douban-25718417",
+  "title": "雷曼：传奇",
+  "original_title": "Rayman Legends",
+  "full_title": "雷曼：传奇 Rayman Legends",
+  "external_ids": {
+    "douban": "25718417"
+  },
+  "release": {
+    "dates": [
+      "2013-08-29"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE",
+      "WIIU",
+      "PS3",
+      "X360",
+      "VITA",
+      "Stadia"
+    ],
+    "genres": [
+      "横版过关",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / WIIU / PS3 / X360 / VITA / Stadia / 横版过关 / 动作 / 2013-08-29"
+  },
+  "cover": {
+    "path": "/covers/douban-25718417.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s28708987.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b7d1e6e0-0a14-568a-a9a3-8abe319c02b5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25718417",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25718417/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

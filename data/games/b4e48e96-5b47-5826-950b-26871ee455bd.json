@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "b4e48e96-5b47-5826-950b-26871ee455bd",
+  "slug": "douban-35162136",
+  "title": "奥利亚",
+  "original_title": "Olija",
+  "full_title": "奥利亚 Olija",
+  "external_ids": {
+    "douban": "35162136"
+  },
+  "release": {
+    "dates": [
+      "2021-01-28"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 横版过关 / 角色扮演 / 冒险 / 2021-01-28 / 2021-01-28"
+  },
+  "cover": {
+    "path": "/covers/douban-35162136.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34130947.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0a30316d-f66c-57f3-af80-35912fafe0de",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35162136",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35162136/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

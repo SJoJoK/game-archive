@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "8a3d71f9-8621-5e56-b663-42badd9a6e9b",
+  "slug": "douban-10745249",
+  "title": "堡垒",
+  "original_title": "Bastion",
+  "full_title": "堡垒 Bastion",
+  "external_ids": {
+    "douban": "10745249"
+  },
+  "release": {
+    "dates": [
+      "2011-07-20"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "NS",
+      "PS4",
+      "XONE",
+      "X360",
+      "VITA"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / NS / PS4 / XONE / X360 / VITA / 角色扮演 / 动作 / 2011-07-20"
+  },
+  "cover": {
+    "path": "/covers/douban-10745249.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s25791475.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "83c208c1-cc7e-512c-a530-449fdbd3a69b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10745249",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10745249/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

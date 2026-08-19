@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "588583e4-e89a-5855-9e3c-5d4f7d01fd77",
+  "slug": "douban-26948561",
+  "title": "我的朋友佩德罗",
+  "original_title": "My Friend Pedro",
+  "full_title": "我的朋友佩德罗 My Friend Pedro",
+  "external_ids": {
+    "douban": "26948561"
+  },
+  "release": {
+    "dates": [
+      "2019-06-21"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 横版过关 / 射击 / 动作 / 2019-06-21"
+  },
+  "cover": {
+    "path": "/covers/douban-26948561.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s35013478.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0049b688-bbd6-55b8-9dd1-7cc4d1cac9b3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-08-06",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26948561",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26948561/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

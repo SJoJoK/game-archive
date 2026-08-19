@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "6818dcf5-027b-52ed-b259-1821d0a6ad9f",
+  "slug": "douban-11528014",
+  "title": "428 被封锁的涩谷 428 封鎖された渋谷で",
+  "original_title": null,
+  "full_title": "428 被封锁的涩谷 428 封鎖された渋谷で",
+  "external_ids": {
+    "douban": "11528014"
+  },
+  "release": {
+    "dates": [
+      "2008-12-04"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS4",
+      "PS3",
+      "Wii",
+      "PSP"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS4 / PS3 / Wii / PSP / 文字冒险 / 2008-12-04"
+  },
+  "cover": {
+    "path": "/covers/douban-11528014.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29751200.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ccf524e6-1760-5f7f-ade0-62d5854e477d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-08-18",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "11528014",
+        "action": "collect",
+        "url": "https://www.douban.com/game/11528014/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

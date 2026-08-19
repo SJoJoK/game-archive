@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "d5edfc6c-7076-5eee-a19a-33fc14cbc98f",
+  "slug": "douban-10735290",
+  "title": "上古卷轴5：天际",
+  "original_title": "The Elder Scrolls V: Skyrim",
+  "full_title": "上古卷轴5：天际 The Elder Scrolls V: Skyrim",
+  "external_ids": {
+    "douban": "10735290"
+  },
+  "release": {
+    "dates": [
+      "2011-11-11"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS3 / X360 / 角色扮演 / 冒险 / 动作 / 2011-11-11"
+  },
+  "cover": {
+    "path": "/covers/douban-10735290.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s10347405.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e4ffd6cf-4db9-5aa7-b0f4-5a37b7575d9c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10735290",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10735290/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "70d60abc-2dd7-53e3-ace9-1a11351b80d8",
+  "slug": "douban-35019213",
+  "title": "进化2",
+  "original_title": "Evolve Stage 2",
+  "full_title": "进化2 Evolve Stage 2",
+  "external_ids": {
+    "douban": "35019213"
+  },
+  "release": {
+    "dates": [
+      "2015-02-11"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "大型多人在线",
+      "射击"
+    ],
+    "raw_descriptor": "PC / 大型多人在线 / 射击 / 2015-02-11"
+  },
+  "cover": {
+    "path": "/covers/douban-35019213.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33611041.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "897c0e9f-f242-51b9-8c01-97111c2ab9f5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-06-22",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35019213",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35019213/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

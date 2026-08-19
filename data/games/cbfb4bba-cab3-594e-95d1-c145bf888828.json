@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "cbfb4bba-cab3-594e-95d1-c145bf888828",
+  "slug": "douban-10739949",
+  "title": "时空幻境",
+  "original_title": "Braid",
+  "full_title": "时空幻境 Braid",
+  "external_ids": {
+    "douban": "10739949"
+  },
+  "release": {
+    "dates": [
+      "2008-08-06"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "益智",
+      "横版过关"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS5 / XSX / NS / PS4 / XONE / PS3 / X360 / 益智 / 横版过关 / 2008-08-06"
+  },
+  "cover": {
+    "path": "/covers/douban-10739949.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s10387874.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "5b87518e-fd02-5ef4-b8a5-722161747166",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10739949",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10739949/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

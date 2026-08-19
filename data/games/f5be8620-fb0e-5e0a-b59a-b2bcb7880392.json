@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "f5be8620-fb0e-5e0a-b59a-b2bcb7880392",
+  "slug": "douban-25982602",
+  "title": "雨中冒险",
+  "original_title": "Risk of Rain",
+  "full_title": "雨中冒险 Risk of Rain",
+  "external_ids": {
+    "douban": "25982602"
+  },
+  "release": {
+    "dates": [
+      "2013-11-08"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE",
+      "VITA"
+    ],
+    "genres": [
+      "横版过关",
+      "射击"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / XONE / VITA / 横版过关 / 射击 / 2013-11-08"
+  },
+  "cover": {
+    "path": "/covers/douban-25982602.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33444815.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9ed41d66-68e4-582c-b916-211d5708fd29",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25982602",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25982602/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

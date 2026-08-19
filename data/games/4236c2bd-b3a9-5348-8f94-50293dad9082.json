@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "4236c2bd-b3a9-5348-8f94-50293dad9082",
+  "slug": "douban-19975600",
+  "title": "耻辱",
+  "original_title": "Dishonored",
+  "full_title": "耻辱 Dishonored",
+  "external_ids": {
+    "douban": "19975600"
+  },
+  "release": {
+    "dates": [
+      "2012-10-09"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "第一人称射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / PS4 / XONE / PS3 / X360 / 第一人称射击 / 冒险 / 动作 / 2012-10-09"
+  },
+  "cover": {
+    "path": "/covers/douban-19975600.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29376093.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d773fe30-1716-5958-a086-5b6911adb4da",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "19975600",
+        "action": "collect",
+        "url": "https://www.douban.com/game/19975600/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

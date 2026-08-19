@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "453ab51e-3e47-5b28-8536-795aa707b277",
+  "slug": "douban-27179486",
+  "title": "真女神转生5 真·女神転生V",
+  "original_title": null,
+  "full_title": "真女神转生5 真·女神転生V",
+  "external_ids": {
+    "douban": "27179486"
+  },
+  "release": {
+    "dates": [
+      "2021-11-11"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "NS / 角色扮演 / 2021-11-11 / 2021-11-11"
+  },
+  "cover": {
+    "path": "/covers/douban-27179486.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33923352.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0b557abf-7a45-5a5b-bc7d-7aeffbb91908",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27179486",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27179486/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

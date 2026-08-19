@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "7b0c0286-74b7-5fab-8116-5e8a807dd35d",
+  "slug": "douban-26996370",
+  "title": "超阈限空间",
+  "original_title": "Superliminal",
+  "full_title": "超阈限空间 Superliminal",
+  "external_ids": {
+    "douban": "26996370"
+  },
+  "release": {
+    "dates": [
+      "2019-11-12"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "NS 2",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "益智",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / NS 2 / PS4 / XONE / 益智 / 策略 / 2019-11-12 / 2019-11-12"
+  },
+  "cover": {
+    "path": "/covers/douban-26996370.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33521391.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d40022f1-ec4a-5595-8bbe-ca0150d2c533",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-08-20",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26996370",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26996370/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "5705eda3-3f97-5e2f-94e9-63f6bdab879d",
+  "slug": "douban-26708094",
+  "title": "小马岛",
+  "original_title": "Pony Island",
+  "full_title": "小马岛 Pony Island",
+  "external_ids": {
+    "douban": "26708094"
+  },
+  "release": {
+    "dates": [
+      "2016-01-05"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "横版过关",
+      "文字冒险",
+      "益智",
+      "角色扮演",
+      "冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 横版过关 / 文字冒险 / 益智 / 角色扮演 / 冒险 / 策略 / 2016-01-05"
+  },
+  "cover": {
+    "path": "/covers/douban-26708094.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33585284.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fa7aba12-794b-55d2-be02-527c9f8f44ae",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-06-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26708094",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26708094/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

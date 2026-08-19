@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "18f96b79-d5a0-5b11-9c45-519a1095b118",
+  "slug": "douban-35493859",
+  "title": "枝江往事",
+  "original_title": null,
+  "full_title": "枝江往事",
+  "external_ids": {
+    "douban": "35493859"
+  },
+  "release": {
+    "dates": [
+      "2021-06-11"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / 文字冒险 / 2021-06-11"
+  },
+  "cover": {
+    "path": "/covers/douban-35493859.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33920370.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c451cb47-f471-5931-8366-946dcd3e2ee0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35493859",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35493859/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

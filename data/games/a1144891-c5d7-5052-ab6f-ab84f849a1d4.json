@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "a1144891-c5d7-5052-ab6f-ab84f849a1d4",
+  "slug": "douban-26927660",
+  "title": "神秘海域：失落的遗产",
+  "original_title": "Uncharted: The Lost Legacy",
+  "full_title": "神秘海域：失落的遗产 Uncharted: The Lost Legacy",
+  "external_ids": {
+    "douban": "26927660"
+  },
+  "release": {
+    "dates": [
+      "2017-08-22"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 射击 / 冒险 / 动作 / 2017-08-22 / 2017-08-22"
+  },
+  "cover": {
+    "path": "/covers/douban-26927660.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29475445.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d1ed560b-5b57-5216-93d7-cb4e69eed089",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-05-26",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26927660",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26927660/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

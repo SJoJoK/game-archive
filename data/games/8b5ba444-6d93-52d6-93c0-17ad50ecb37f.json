@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "8b5ba444-6d93-52d6-93c0-17ad50ecb37f",
+  "slug": "douban-20388837",
+  "title": "女神异闻录4 黄金版 ペルソナ4 ザ·ゴールデン",
+  "original_title": null,
+  "full_title": "女神异闻录4 黄金版 ペルソナ4 ザ·ゴールデン",
+  "external_ids": {
+    "douban": "20388837"
+  },
+  "release": {
+    "dates": [
+      "2012-06-14"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "VITA"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / XSX / NS / PS4 / XONE / VITA / 角色扮演 / 2012-06-14"
+  },
+  "cover": {
+    "path": "/covers/douban-20388837.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s24418180.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fdaf6e17-5712-534e-838c-db919a04a091",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "20388837",
+        "action": "collect",
+        "url": "https://www.douban.com/game/20388837/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

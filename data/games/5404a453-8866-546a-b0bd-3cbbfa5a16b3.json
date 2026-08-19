@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "5404a453-8866-546a-b0bd-3cbbfa5a16b3",
+  "slug": "douban-26973112",
+  "title": "空洞骑士",
+  "original_title": "Hollow Knight",
+  "full_title": "空洞骑士 Hollow Knight",
+  "external_ids": {
+    "douban": "26973112"
+  },
+  "release": {
+    "dates": [
+      "2017-02-24",
+      "2017-02-25"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2017-02-24 / 2017-02-25"
+  },
+  "cover": {
+    "path": "/covers/douban-26973112.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29860731.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "bc8e95f6-0b36-52aa-9495-627684ef2b59",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26973112",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26973112/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

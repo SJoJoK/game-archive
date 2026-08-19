@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "a5c37ff6-22c4-507f-928c-ad488fe2fa77",
+  "slug": "douban-35073827",
+  "title": "星之海",
+  "original_title": "Sea of Stars",
+  "full_title": "星之海 Sea of Stars",
+  "external_ids": {
+    "douban": "35073827"
+  },
+  "release": {
+    "dates": [
+      "2023-08-29"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / ANDR / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 2023-08-29 / 2023-08-29"
+  },
+  "cover": {
+    "path": "/covers/douban-35073827.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34412365.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9ca88108-00df-5a1d-953d-b405f7bdc36c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-11-11",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35073827",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35073827/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

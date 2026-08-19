@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "2b755129-b773-5d24-af9e-bf894c3c25d9",
+  "slug": "douban-26630738",
+  "title": "传说之下",
+  "original_title": "Undertale",
+  "full_title": "传说之下 Undertale",
+  "external_ids": {
+    "douban": "26630738"
+  },
+  "release": {
+    "dates": [
+      "2013-05-02",
+      "2015-09-15"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / 角色扮演 / 2013-05-02 / 2015-09-15"
+  },
+  "cover": {
+    "path": "/covers/douban-26630738.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28305328.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "54334d04-8c21-5cee-b249-71c8943bb6a4",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26630738",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26630738/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

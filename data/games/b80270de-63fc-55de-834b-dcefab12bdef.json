@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "b80270de-63fc-55de-834b-dcefab12bdef",
+  "slug": "douban-25905436",
+  "title": "神秘海域4：盗贼末路",
+  "original_title": "Uncharted 4: A Thief's End",
+  "full_title": "神秘海域4：盗贼末路 Uncharted 4: A Thief's End",
+  "external_ids": {
+    "douban": "25905436"
+  },
+  "release": {
+    "dates": [
+      "2016-05-10"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 射击 / 冒险 / 动作 / 2016-05-10 / 2016-05-10"
+  },
+  "cover": {
+    "path": "/covers/douban-25905436.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29294297.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ae401fa1-b4df-58ca-a791-57e58f16797f",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-05-10",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25905436",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25905436/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "266b01e8-c73c-589c-8d57-9eae7176bac8",
+  "slug": "douban-34262274",
+  "title": "上古之魂",
+  "original_title": "Eldest Souls",
+  "full_title": "上古之魂 Eldest Souls",
+  "external_ids": {
+    "douban": "34262274"
+  },
+  "release": {
+    "dates": [
+      "2021-07-29"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 角色扮演 / 冒险 / 动作 / 2021-07-29"
+  },
+  "cover": {
+    "path": "/covers/douban-34262274.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33596791.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "726d26c2-8105-5fc3-a46f-2297f6933cb2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34262274",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34262274/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

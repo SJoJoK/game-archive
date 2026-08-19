@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "c63be199-79f4-55df-89f8-5d7135bcb0ea",
+  "slug": "douban-25844992",
+  "title": "蝙蝠侠：阿卡姆骑士",
+  "original_title": "Batman: Arkham Knight",
+  "full_title": "蝙蝠侠：阿卡姆骑士 Batman: Arkham Knight",
+  "external_ids": {
+    "douban": "25844992"
+  },
+  "release": {
+    "dates": [
+      "2015-06-23"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / 射击 / 冒险 / 动作 / 2015-06-23 / 2015-06-23"
+  },
+  "cover": {
+    "path": "/covers/douban-25844992.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s27236750.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e685d177-dc19-53a5-91c6-29d74b0162ab",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25844992",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25844992/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

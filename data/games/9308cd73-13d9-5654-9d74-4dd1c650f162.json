@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "9308cd73-13d9-5654-9d74-4dd1c650f162",
+  "slug": "douban-10749596",
+  "title": "虐杀原形",
+  "original_title": "Prototype",
+  "full_title": "虐杀原形 Prototype",
+  "external_ids": {
+    "douban": "10749596"
+  },
+  "release": {
+    "dates": [
+      "2009-06-09"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / XONE / PS3 / X360 / 冒险 / 动作 / 2009-06-09"
+  },
+  "cover": {
+    "path": "/covers/douban-10749596.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s9112432.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "af781a03-c37a-5c8d-b7ae-410239b5a2e4",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-05-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10749596",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10749596/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

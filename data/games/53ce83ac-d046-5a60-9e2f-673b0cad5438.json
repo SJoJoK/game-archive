@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "53ce83ac-d046-5a60-9e2f-673b0cad5438",
+  "slug": "douban-20394347",
+  "title": "地球冒险3",
+  "original_title": "MOTHER3",
+  "full_title": "地球冒险3 MOTHER3",
+  "external_ids": {
+    "douban": "20394347"
+  },
+  "release": {
+    "dates": [
+      "2006-04-20"
+    ],
+    "platforms": [
+      "GBA"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "GBA / 角色扮演 / 2006-04-20"
+  },
+  "cover": {
+    "path": "/covers/douban-20394347.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s24430299.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "91fe86fe-d0cb-5c8d-a03a-06259c0b87f8",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "20394347",
+        "action": "collect",
+        "url": "https://www.douban.com/game/20394347/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

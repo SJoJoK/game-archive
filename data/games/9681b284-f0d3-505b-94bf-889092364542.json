@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "9681b284-f0d3-505b-94bf-889092364542",
+  "slug": "douban-35010119",
+  "title": "伊甸之路",
+  "original_title": "One Step From Eden",
+  "full_title": "伊甸之路 One Step From Eden",
+  "external_ids": {
+    "douban": "35010119"
+  },
+  "release": {
+    "dates": [
+      "2020-03-26"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "策略",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / PS4 / XONE / 角色扮演 / 冒险 / 策略 / 动作 / 2020-03-26"
+  },
+  "cover": {
+    "path": "/covers/douban-35010119.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33605467.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ca08b1f4-672f-5751-b642-bdc1d964bc5a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35010119",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35010119/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

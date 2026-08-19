@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "f41ecab4-1ac7-5860-bab0-a899f08243a6",
+  "slug": "douban-20499450",
+  "title": "生化奇兵：无限",
+  "original_title": "BioShock: Infinite",
+  "full_title": "生化奇兵：无限 BioShock: Infinite",
+  "external_ids": {
+    "douban": "20499450"
+  },
+  "release": {
+    "dates": [
+      "2013-03-26"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS5",
+      "XSX",
+      "NS",
+      "SD",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "第一人称射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS5 / XSX / NS / SD / PS4 / XONE / PS3 / X360 / 第一人称射击 / 冒险 / 动作 / 2013-03-26"
+  },
+  "cover": {
+    "path": "/covers/douban-20499450.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s26018737.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2777b730-6a87-50ae-ab85-2b04c66bb1d0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "20499450",
+        "action": "collect",
+        "url": "https://www.douban.com/game/20499450/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

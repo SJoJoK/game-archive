@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "da505bab-e5d1-5dcd-984d-8019b85db60a",
+  "slug": "douban-35900755",
+  "title": "动物井",
+  "original_title": "ANIMAL WELL",
+  "full_title": "动物井 ANIMAL WELL",
+  "external_ids": {
+    "douban": "35900755"
+  },
+  "release": {
+    "dates": [
+      "2024-05-09"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "SD"
+    ],
+    "genres": [
+      "横版过关",
+      "益智",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / SD / 横版过关 / 益智 / 冒险 / 动作 / 2024-05-09 / 2024-05-09"
+  },
+  "cover": {
+    "path": "/covers/douban-35900755.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34860458.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e4ad7861-8346-5474-8398-c4560f0ad572",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-07-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35900755",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35900755/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "4e604381-6e01-579d-9c64-da1fe16f05d5",
+  "slug": "douban-26954563",
+  "title": "异度神剑2 ゼノブレイド 2",
+  "original_title": null,
+  "full_title": "异度神剑2 ゼノブレイド 2",
+  "external_ids": {
+    "douban": "26954563"
+  },
+  "release": {
+    "dates": [
+      "2017-12-01"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "NS / 角色扮演 / 2017-12-01 / 2017-12-01"
+  },
+  "cover": {
+    "path": "/covers/douban-26954563.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29543792.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "0834c953-b92f-5e60-b258-90b6b4674623",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-02-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26954563",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26954563/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

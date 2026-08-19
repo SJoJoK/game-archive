@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "b3e85b9a-5ecb-5b59-b84d-200d9e28f3e0",
+  "slug": "douban-26425696",
+  "title": "最终幻想7 重启",
+  "original_title": "FINAL FANTASY VII REMAKE",
+  "full_title": "最终幻想7 重启 FINAL FANTASY VII REMAKE",
+  "external_ids": {
+    "douban": "26425696"
+  },
+  "release": {
+    "dates": [
+      "2020-04-10"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2020-04-10 / 2020-04-10"
+  },
+  "cover": {
+    "path": "/covers/douban-26425696.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33489676.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fc723230-3343-588e-9fd8-6cd7c7719f39",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26425696",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26425696/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

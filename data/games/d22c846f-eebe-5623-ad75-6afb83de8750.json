@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "d22c846f-eebe-5623-ad75-6afb83de8750",
+  "slug": "douban-10739872",
+  "title": "去月球",
+  "original_title": "To the Moon",
+  "full_title": "去月球 To the Moon",
+  "external_ids": {
+    "douban": "10739872"
+  },
+  "release": {
+    "dates": [
+      "2011-11-01"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "SD"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / NS / SD / 冒险 / 2011-11-01"
+  },
+  "cover": {
+    "path": "/covers/douban-10739872.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29479183.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "fd7a7547-c49c-56f8-8b5b-c5c9864d6eb1",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10739872",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10739872/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "b2b46d44-4e9f-5d61-b0ae-f3ef5ecfc436",
+  "slug": "douban-26372528",
+  "title": "见证者",
+  "original_title": "The Witness",
+  "full_title": "见证者 The Witness",
+  "external_ids": {
+    "douban": "26372528"
+  },
+  "release": {
+    "dates": [
+      "2016-01-26"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "益智"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS4 / XONE / 益智 / 2016-01-26 / 2016-01-26"
+  },
+  "cover": {
+    "path": "/covers/douban-26372528.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28054750.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a2385149-5daa-505b-8a09-f47fd8203688",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26372528",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26372528/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

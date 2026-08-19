@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "6de4324f-ba66-516a-8d9f-c6fa05807813",
+  "slug": "douban-27125990",
+  "title": "火焰之纹章 风花雪月 ファイアーエムブレム 風花雪月",
+  "original_title": null,
+  "full_title": "火焰之纹章 风花雪月 ファイアーエムブレム 風花雪月",
+  "external_ids": {
+    "douban": "27125990"
+  },
+  "release": {
+    "dates": [
+      "2019-07-26"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "角色扮演",
+      "策略"
+    ],
+    "raw_descriptor": "NS / 角色扮演 / 策略 / 2019-07-26 / 2019-07-26"
+  },
+  "cover": {
+    "path": "/covers/douban-27125990.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s30021690.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4cd807d0-b5ad-5a4c-9c95-e356e7d6a144",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-09-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27125990",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27125990/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

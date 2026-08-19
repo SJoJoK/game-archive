@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "b2abdfc6-6de1-5391-a8e6-abe991bc5524",
+  "slug": "douban-35206695",
+  "title": "怪物猎人 崛起 モンスターハンターライズ",
+  "original_title": null,
+  "full_title": "怪物猎人 崛起 モンスターハンターライズ",
+  "external_ids": {
+    "douban": "35206695"
+  },
+  "release": {
+    "dates": [
+      "2021-03-26"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2021-03-26 / 2021-03-26"
+  },
+  "cover": {
+    "path": "/covers/douban-35206695.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33729050.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "535ac013-5814-5833-b12c-36d5b09f463e",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35206695",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35206695/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "d3b8ef04-e45c-5a4e-9d9c-406daad7ced8",
+  "slug": "douban-35097831",
+  "title": "宇宙机器人无线控制器使用指南",
+  "original_title": "Astro's Playroom",
+  "full_title": "宇宙机器人无线控制器使用指南 Astro's Playroom",
+  "external_ids": {
+    "douban": "35097831"
+  },
+  "release": {
+    "dates": [
+      "2020-11-12"
+    ],
+    "platforms": [
+      "PS5"
+    ],
+    "genres": [
+      "益智",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PS5 / 益智 / 冒险 / 动作 / 2020-11-12 / 2020-11-12"
+  },
+  "cover": {
+    "path": "/covers/douban-35097831.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33912727.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9d19706f-8964-53d9-b1b1-1dd423124f9b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35097831",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35097831/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

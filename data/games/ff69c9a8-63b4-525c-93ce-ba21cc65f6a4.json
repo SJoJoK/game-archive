@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "ff69c9a8-63b4-525c-93ce-ba21cc65f6a4",
+  "slug": "douban-26421855",
+  "title": "女神异闻录2：罚 ペルソナ2 罰",
+  "original_title": null,
+  "full_title": "女神异闻录2：罚 ペルソナ2 罰",
+  "external_ids": {
+    "douban": "26421855"
+  },
+  "release": {
+    "dates": [
+      "2000-06-09"
+    ],
+    "platforms": [
+      "PS1",
+      "PSP"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PS1 / PSP / 角色扮演 / 2000-06-09"
+  },
+  "cover": {
+    "path": "/covers/douban-26421855.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s9090976.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "384b5b3c-597e-5ba7-99f8-24ee55ee2362",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-10-02",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26421855",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26421855/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

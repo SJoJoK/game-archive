@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "e87301a4-1b8d-5fbe-9edc-b2072834b8b7",
+  "slug": "douban-35097625",
+  "title": "地平线 西之绝境",
+  "original_title": "Horizon Forbidden West",
+  "full_title": "地平线 西之绝境 Horizon Forbidden West",
+  "external_ids": {
+    "douban": "35097625"
+  },
+  "release": {
+    "dates": [
+      "2022-02-18"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 射击 / 角色扮演 / 冒险 / 动作 / 2022-02-18 / 2022-02-18"
+  },
+  "cover": {
+    "path": "/covers/douban-35097625.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34388037.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2f8f45d3-a0f2-5c27-96ce-8fe71473dd95",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-09-07",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35097625",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35097625/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

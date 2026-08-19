@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "186ad0d4-74cf-56bb-aab8-8e16ee239fba",
+  "slug": "douban-35073153",
+  "title": "怪物火车",
+  "original_title": "Monster Train",
+  "full_title": "怪物火车 Monster Train",
+  "external_ids": {
+    "douban": "35073153"
+  },
+  "release": {
+    "dates": [
+      "2020-05-21",
+      "2020-05-22"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "NS",
+      "XONE"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS5 / NS / XONE / 卡牌 / 策略 / 2020-05-21 / 2020-05-22"
+  },
+  "cover": {
+    "path": "/covers/douban-35073153.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33665592.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6daabfca-da27-5f6b-85c5-619694aeabec",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35073153",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35073153/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

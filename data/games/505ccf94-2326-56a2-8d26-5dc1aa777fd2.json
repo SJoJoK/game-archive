@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "505ccf94-2326-56a2-8d26-5dc1aa777fd2",
+  "slug": "douban-35513278",
+  "title": "对马岛之魂：导演剪辑版",
+  "original_title": "Ghost of Tsushima: Director’s Cut",
+  "full_title": "对马岛之魂：导演剪辑版 Ghost of Tsushima: Director’s Cut",
+  "external_ids": {
+    "douban": "35513278"
+  },
+  "release": {
+    "dates": [
+      "2021-08-20"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 角色扮演 / 冒险 / 动作 / 2021-08-20 / 2021-08-20"
+  },
+  "cover": {
+    "path": "/covers/douban-35513278.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33963884.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "24cba12c-0550-59e0-bab1-2309cd774cc3",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-08-06",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35513278",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35513278/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

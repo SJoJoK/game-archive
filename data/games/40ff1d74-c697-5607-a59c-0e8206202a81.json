@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "40ff1d74-c697-5607-a59c-0e8206202a81",
+  "slug": "douban-21726040",
+  "title": "古墓丽影",
+  "original_title": "Tomb Raider",
+  "full_title": "古墓丽影 Tomb Raider",
+  "external_ids": {
+    "douban": "21726040"
+  },
+  "release": {
+    "dates": [
+      "2013-03-05"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2013-03-05"
+  },
+  "cover": {
+    "path": "/covers/douban-21726040.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s25805601.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2411d5bb-8785-5b19-ba9d-9c81f6ac59cc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "21726040",
+        "action": "collect",
+        "url": "https://www.douban.com/game/21726040/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

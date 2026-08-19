@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "cc72c17d-8b5e-58ef-b140-f0359b2ee921",
+  "slug": "douban-10734307",
+  "title": "传送门2",
+  "original_title": "Portal 2",
+  "full_title": "传送门2 Portal 2",
+  "external_ids": {
+    "douban": "10734307"
+  },
+  "release": {
+    "dates": [
+      "2011-04-19"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "NS 2",
+      "SD",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "第一人称射击",
+      "益智"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / NS 2 / SD / PS3 / X360 / 第一人称射击 / 益智 / 2011-04-19"
+  },
+  "cover": {
+    "path": "/covers/douban-10734307.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29830262.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d37ff487-d40c-5d5f-a2f7-d6e98ea990a2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10734307",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10734307/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

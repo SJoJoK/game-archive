@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "4114cfb7-7e45-5eff-9ba2-93fc7e43048c",
+  "slug": "douban-30325263",
+  "title": "集合啦！动物森友会 あつまれ どうぶつの森",
+  "original_title": null,
+  "full_title": "集合啦！动物森友会 あつまれ どうぶつの森",
+  "external_ids": {
+    "douban": "30325263"
+  },
+  "release": {
+    "dates": [
+      "2020-03-20"
+    ],
+    "platforms": [
+      "NS",
+      "NS 2"
+    ],
+    "genres": [
+      "模拟"
+    ],
+    "raw_descriptor": "NS / NS 2 / 模拟 / 2020-03-20 / 2020-03-20"
+  },
+  "cover": {
+    "path": "/covers/douban-30325263.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33554421.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "3643f9c5-18e1-55b1-96f7-6efddf3b8128",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30325263",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30325263/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

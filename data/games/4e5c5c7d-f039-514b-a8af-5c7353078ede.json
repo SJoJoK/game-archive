@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "4e5c5c7d-f039-514b-a8af-5c7353078ede",
+  "slug": "douban-26339702",
+  "title": "极限脱出 9小时9个人9之门 極限脱出 9時間9人9の扉",
+  "original_title": null,
+  "full_title": "极限脱出 9小时9个人9之门 極限脱出 9時間9人9の扉",
+  "external_ids": {
+    "douban": "26339702"
+  },
+  "release": {
+    "dates": [
+      "2009-12-10"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "PS4",
+      "XONE",
+      "VITA",
+      "DS"
+    ],
+    "genres": [
+      "文字冒险",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / PS4 / XONE / VITA / DS / 文字冒险 / 冒险 / 2009-12-10"
+  },
+  "cover": {
+    "path": "/covers/douban-26339702.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s27079211.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "5bd51165-acf7-5311-8f58-fb5ef3b711fc",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-01-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26339702",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26339702/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "9fc8d7a1-7232-5678-9eb5-a314250d0676",
+  "slug": "douban-35417407",
+  "title": "死亡之门",
+  "original_title": "Death's Door",
+  "full_title": "死亡之门 Death's Door",
+  "external_ids": {
+    "douban": "35417407"
+  },
+  "release": {
+    "dates": [
+      "2021-07-20"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 冒险 / 动作 / 2021-07-20 / 2021-07-20"
+  },
+  "cover": {
+    "path": "/covers/douban-35417407.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33890369.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "7f3f3f89-b01e-51ba-b56a-dfb373a5198a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35417407",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35417407/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "7273cf94-8fb9-5fae-8d40-9621a26bf46a",
+  "slug": "douban-27068355",
+  "title": "欺诈之地",
+  "original_title": "Griftlands",
+  "full_title": "欺诈之地 Griftlands",
+  "external_ids": {
+    "douban": "27068355"
+  },
+  "release": {
+    "dates": [
+      "2021-06-02"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "卡牌",
+      "角色扮演",
+      "冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / NS / PS4 / XONE / 横版过关 / 卡牌 / 角色扮演 / 冒险 / 策略 / 2021-06-02 / 2021-06-02"
+  },
+  "cover": {
+    "path": "/covers/douban-27068355.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33940085.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b2112833-1312-5747-b483-317c63d9050c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27068355",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27068355/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

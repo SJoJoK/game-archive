@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "f4b32f1d-ec40-5fc4-8958-1e26f24b30ae",
+  "slug": "douban-35378094",
+  "title": "师父",
+  "original_title": "Sifu",
+  "full_title": "师父 Sifu",
+  "external_ids": {
+    "douban": "35378094"
+  },
+  "release": {
+    "dates": [
+      "2022-02-08"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 冒险 / 动作 / 2022-02-08"
+  },
+  "cover": {
+    "path": "/covers/douban-35378094.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35253255.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "aeada480-28d7-5ded-acc9-007369ef3ed5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-03-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35378094",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35378094/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

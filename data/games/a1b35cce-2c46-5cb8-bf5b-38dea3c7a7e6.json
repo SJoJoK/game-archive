@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "a1b35cce-2c46-5cb8-bf5b-38dea3c7a7e6",
+  "slug": "douban-10787599",
+  "title": "侠盗猎车手：罪恶都市",
+  "original_title": "Grand Theft Auto: Vice City",
+  "full_title": "侠盗猎车手：罪恶都市 Grand Theft Auto: Vice City",
+  "external_ids": {
+    "douban": "10787599"
+  },
+  "release": {
+    "dates": [
+      "2002-10-29"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE",
+      "PS3",
+      "PS2"
+    ],
+    "genres": [
+      "竞速",
+      "角色扮演",
+      "动作冒险"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / PS3 / PS2 / 竞速 / 角色扮演 / 动作冒险 / 2002-10-29"
+  },
+  "cover": {
+    "path": "/covers/douban-10787599.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29460736.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "36c34512-6105-599f-a78d-9bf1b35ab890",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-05-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10787599",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10787599/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

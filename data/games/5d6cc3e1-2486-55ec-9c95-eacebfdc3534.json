@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "5d6cc3e1-2486-55ec-9c95-eacebfdc3534",
+  "slug": "douban-10750212",
+  "title": "猎天使魔女",
+  "original_title": "Bayonetta",
+  "full_title": "猎天使魔女 Bayonetta",
+  "external_ids": {
+    "douban": "10750212"
+  },
+  "release": {
+    "dates": [
+      "2009-10-29"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE",
+      "WIIU",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / WIIU / PS3 / X360 / 冒险 / 动作 / 2009-10-29"
+  },
+  "cover": {
+    "path": "/covers/douban-10750212.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s9116668.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "5bf8f870-fe21-50bc-ac7e-793173949e81",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10750212",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10750212/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "a6af4a40-0687-5bd1-9363-83eddfbe8dd4",
+  "slug": "douban-30396705",
+  "title": "再见狂野之心",
+  "original_title": "Sayonara Wild Hearts",
+  "full_title": "再见狂野之心 Sayonara Wild Hearts",
+  "external_ids": {
+    "douban": "30396705"
+  },
+  "release": {
+    "dates": [
+      "2019-09-19"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "PS5",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "音乐",
+      "旋律",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / PS5 / NS / PS4 / XONE / 横版过关 / 音乐/旋律 / 射击 / 动作 / 2019-09-19 / 2019-09-19"
+  },
+  "cover": {
+    "path": "/covers/douban-30396705.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33550485.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "182594e8-20a4-5127-8d2d-1fdc3417f128",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-08-06",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30396705",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30396705/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

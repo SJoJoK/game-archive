@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "fd23e1d9-db9d-5682-87bd-d41a0b9ed454",
+  "slug": "douban-36560984",
+  "title": "破晓传说 黎明新程 テイルズ オブ アライズ -",
+  "original_title": "Beyond the Dawn",
+  "full_title": "破晓传说 黎明新程 テイルズ オブ アライズ - Beyond the Dawn",
+  "external_ids": {
+    "douban": "36560984"
+  },
+  "release": {
+    "dates": [
+      "2023-11-09"
+    ],
+    "platforms": [
+      "NS 2"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "NS 2 / 角色扮演 / 2023-11-09 / 2023-11-09"
+  },
+  "cover": {
+    "path": "/covers/douban-36560984.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35552666.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2be6fea7-16b3-59b8-b2da-572619b52f1a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-01-15",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36560984",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36560984/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

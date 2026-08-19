@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "57eb607c-128b-558c-8af6-3943d6f580e5",
+  "slug": "douban-30322917",
+  "title": "审判之眼：死神的遗言",
+  "original_title": "JUDGE EYES: 死神の遺言",
+  "full_title": "审判之眼：死神的遗言 JUDGE EYES: 死神の遺言",
+  "external_ids": {
+    "douban": "30322917"
+  },
+  "release": {
+    "dates": [
+      "2018-12-13"
+    ],
+    "platforms": [
+      "PC",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "格斗",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS4 / XONE / 乱斗/清版 / 格斗 / 冒险 / 动作 / 2018-12-13 / 2018-12-13"
+  },
+  "cover": {
+    "path": "/covers/douban-30322917.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29889282.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e0885119-f4b7-5b64-9c5b-4d2a650a4314",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30322917",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30322917/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

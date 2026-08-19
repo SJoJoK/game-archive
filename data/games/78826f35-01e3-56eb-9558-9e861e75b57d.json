@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "78826f35-01e3-56eb-9558-9e861e75b57d",
+  "slug": "douban-27067402",
+  "title": "精灵与萤火意志",
+  "original_title": "Ori and the Will of the Wisps",
+  "full_title": "精灵与萤火意志 Ori and the Will of the Wisps",
+  "external_ids": {
+    "douban": "27067402"
+  },
+  "release": {
+    "dates": [
+      "2020-03-11"
+    ],
+    "platforms": [
+      "PC",
+      "XSX",
+      "NS",
+      "SD",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / XSX / NS / SD / XONE / 横版过关 / 冒险 / 动作 / 2020-03-11 / 2020-03-11"
+  },
+  "cover": {
+    "path": "/covers/douban-27067402.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33591314.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ac26ca40-9ce0-550b-9af2-86b682d50d95",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27067402",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27067402/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "1ac7a3d0-1176-5a6b-8ac9-aaf6b399e62c",
+  "slug": "douban-30314301",
+  "title": "信使",
+  "original_title": "The Messenger",
+  "full_title": "信使 The Messenger",
+  "external_ids": {
+    "douban": "30314301"
+  },
+  "release": {
+    "dates": [
+      "2018-08-30"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-08-30"
+  },
+  "cover": {
+    "path": "/covers/douban-30314301.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29857736.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "cedf11b0-6c51-5ec4-af77-28e84c9ea9be",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30314301",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30314301/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

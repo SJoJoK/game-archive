@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "ee9da5a7-13b1-5a26-95b2-5540130e9fd4",
+  "slug": "douban-26426285",
+  "title": "幽浮2",
+  "original_title": "XCOM 2",
+  "full_title": "幽浮2 XCOM 2",
+  "external_ids": {
+    "douban": "26426285"
+  },
+  "release": {
+    "dates": [
+      "2016-02-05"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS4 / XONE / 角色扮演 / 策略 / 2016-02-05 / 2016-02-05"
+  },
+  "cover": {
+    "path": "/covers/douban-26426285.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s28409166.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f2af1103-cdee-5ff4-a7f0-3617228a4c83",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26426285",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26426285/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

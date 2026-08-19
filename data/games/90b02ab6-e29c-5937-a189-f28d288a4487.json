@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "90b02ab6-e29c-5937-a189-f28d288a4487",
+  "slug": "douban-36759560",
+  "title": "小丑牌",
+  "original_title": "Balatro",
+  "full_title": "小丑牌 Balatro",
+  "external_ids": {
+    "douban": "36759560"
+  },
+  "release": {
+    "dates": [
+      "2024-02-20"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 卡牌 / 策略 / 2024-02-20 / 2024-02-20"
+  },
+  "cover": {
+    "path": "/covers/douban-36759560.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34817157.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1b724fe5-58ab-52dc-9f5d-1a5e3ac98c82",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-05-19",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36759560",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36759560/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

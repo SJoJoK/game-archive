@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "bcf66e1c-87b5-503c-a841-ba98ccd9fc2a",
+  "slug": "douban-30401284",
+  "title": "怪物猎人 世界：冰原 モンスターハンターワールド：アイスボーン",
+  "original_title": null,
+  "full_title": "怪物猎人 世界：冰原 モンスターハンターワールド：アイスボーン",
+  "external_ids": {
+    "douban": "30401284"
+  },
+  "release": {
+    "dates": [
+      "2019-09-06"
+    ],
+    "platforms": [
+      "PC",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS4 / XONE / 角色扮演 / 动作 / 2019-09-06 / 2019-09-06"
+  },
+  "cover": {
+    "path": "/covers/douban-30401284.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s32316146.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "000373ee-1017-5df7-b792-59174bdadafa",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-07-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30401284",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30401284/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

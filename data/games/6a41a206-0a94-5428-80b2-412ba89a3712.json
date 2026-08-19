@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "6a41a206-0a94-5428-80b2-412ba89a3712",
+  "slug": "douban-26752936",
+  "title": "失落城堡",
+  "original_title": "Lost Castle",
+  "full_title": "失落城堡 Lost Castle",
+  "external_ids": {
+    "douban": "26752936"
+  },
+  "release": {
+    "dates": [
+      "2016-09-01"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / NS / PS4 / 角色扮演 / 冒险 / 动作 / 2016-09-01"
+  },
+  "cover": {
+    "path": "/covers/douban-26752936.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s28537197.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ce0b95cf-5d47-51fd-9ca6-be03e2071b82",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26752936",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26752936/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

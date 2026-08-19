@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "b122f7cd-3186-59fe-a9c9-398660abc333",
+  "slug": "douban-35732926",
+  "title": "吸血鬼幸存者",
+  "original_title": "Vampire Survivors",
+  "full_title": "吸血鬼幸存者 Vampire Survivors",
+  "external_ids": {
+    "douban": "35732926"
+  },
+  "release": {
+    "dates": [
+      "2022-10-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "射击",
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 射击 / 角色扮演 / 2022-10-21"
+  },
+  "cover": {
+    "path": "/covers/douban-35732926.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s35014893.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ddc080e1-e08f-5eaa-8139-5fd3a3150c29",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-23",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35732926",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35732926/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "af53a69c-d2f3-5fdb-b320-f2c4e14e2617",
+  "slug": "douban-30485336",
+  "title": "影子工厂",
+  "original_title": "Impostor Factory",
+  "full_title": "影子工厂 Impostor Factory",
+  "external_ids": {
+    "douban": "30485336"
+  },
+  "release": {
+    "dates": [
+      "2021-09-30",
+      "2021-10-01"
+    ],
+    "platforms": [
+      "PC",
+      "MAC"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / 冒险 / 2021-09-30 / 2021-10-01"
+  },
+  "cover": {
+    "path": "/covers/douban-30485336.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s30022189.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ea13caa2-6bcc-5c66-b8f6-2e3183ac66b6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30485336",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30485336/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

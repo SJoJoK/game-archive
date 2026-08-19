@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "8d4c070e-f093-5501-9c8e-b166212a3866",
+  "slug": "douban-21937773",
+  "title": "欧洲卡车模拟2",
+  "original_title": "Euro Truck Simulator 2",
+  "full_title": "欧洲卡车模拟2 Euro Truck Simulator 2",
+  "external_ids": {
+    "douban": "21937773"
+  },
+  "release": {
+    "dates": [
+      "2012-10-18"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN"
+    ],
+    "genres": [
+      "模拟",
+      "竞速"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / 模拟 / 竞速 / 2012-10-18"
+  },
+  "cover": {
+    "path": "/covers/douban-21937773.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35253275.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ad0002dd-b426-55c8-9358-e90fc40773ea",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "21937773",
+        "action": "collect",
+        "url": "https://www.douban.com/game/21937773/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

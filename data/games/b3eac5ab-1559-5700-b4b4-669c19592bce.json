@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "b3eac5ab-1559-5700-b4b4-669c19592bce",
+  "slug": "douban-36389734",
+  "title": "宇宙之轮姐妹会",
+  "original_title": "The Cosmic Wheel Sisterhood",
+  "full_title": "宇宙之轮姐妹会 The Cosmic Wheel Sisterhood",
+  "external_ids": {
+    "douban": "36389734"
+  },
+  "release": {
+    "dates": [
+      "2023-08-16"
+    ],
+    "platforms": [
+      "PC",
+      "NS"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / NS / 冒险 / 2023-08-16 / 2023-08-16"
+  },
+  "cover": {
+    "path": "/covers/douban-36389734.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34515842.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "85bc5924-6281-592f-a230-eb5cd80931e9",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-06-26",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36389734",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36389734/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

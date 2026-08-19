@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "4f2fc654-89b3-523d-ba84-667eb11b5a08",
+  "slug": "douban-35184766",
+  "title": "黑神话：悟空",
+  "original_title": "Black Myth: Wukong",
+  "full_title": "黑神话：悟空 Black Myth: Wukong",
+  "external_ids": {
+    "douban": "35184766"
+  },
+  "release": {
+    "dates": [
+      "2024-08-20"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / 角色扮演 / 冒险 / 动作 / 2024-08-20 / 2024-08-20"
+  },
+  "cover": {
+    "path": "/covers/douban-35184766.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34809882.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "28eb8ec2-0aac-54b4-9dfa-80ed1f422a25",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-08-27",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35184766",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35184766/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

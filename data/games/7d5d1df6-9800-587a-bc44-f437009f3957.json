@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "7d5d1df6-9800-587a-bc44-f437009f3957",
+  "slug": "douban-26365568",
+  "title": "杀戮空间2",
+  "original_title": "Killing Floor 2",
+  "full_title": "杀戮空间2 Killing Floor 2",
+  "external_ids": {
+    "douban": "26365568"
+  },
+  "release": {
+    "dates": [
+      "2015-04-21",
+      "2015-04-22"
+    ],
+    "platforms": [
+      "PC",
+      "PS4"
+    ],
+    "genres": [
+      "第一人称射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS4 / 第一人称射击 / 动作 / 2015-04-21 / 2015-04-22"
+  },
+  "cover": {
+    "path": "/covers/douban-26365568.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29740049.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "7c6d599f-8afb-575c-b248-d3dd7868a575",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26365568",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26365568/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "24a154fa-7d73-5427-bd92-8d353db41afe",
+  "slug": "douban-35061783",
+  "title": "尘埃5",
+  "original_title": "DiRT 5",
+  "full_title": "尘埃5 DiRT 5",
+  "external_ids": {
+    "douban": "35061783"
+  },
+  "release": {
+    "dates": [
+      "2020-11-06"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "模拟",
+      "竞速"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / Stadia / 模拟 / 竞速 / 2020-11-06 / 2020-11-06"
+  },
+  "cover": {
+    "path": "/covers/douban-35061783.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s35552495.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b76aaabf-08fe-534c-827d-bb72743f3300",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35061783",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35061783/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

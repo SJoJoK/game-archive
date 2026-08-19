@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "c7300e7d-4e79-5294-b823-7b77d3e08caf",
+  "slug": "douban-33425912",
+  "title": "女神异闻录5 乱战 魅影攻手 ペルソナ5 スクランブル ザ・ファントムストライカーズ",
+  "original_title": null,
+  "full_title": "女神异闻录5 乱战 魅影攻手 ペルソナ5 スクランブル ザ・ファントムストライカーズ",
+  "external_ids": {
+    "douban": "33425912"
+  },
+  "release": {
+    "dates": [
+      "2020-02-20"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / 乱斗/清版 / 角色扮演 / 动作 / 2020-02-20 / 2020-02-20"
+  },
+  "cover": {
+    "path": "/covers/douban-33425912.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33672800.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9c33c1b8-99e5-5966-b488-2cae2e4196e8",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "33425912",
+        "action": "collect",
+        "url": "https://www.douban.com/game/33425912/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "930f7805-09c4-509c-82ca-90d70e92cd4b",
+  "slug": "douban-26615836",
+  "title": "十三机兵防卫圈 十三機兵防衛圏",
+  "original_title": null,
+  "full_title": "十三机兵防卫圈 十三機兵防衛圏",
+  "external_ids": {
+    "douban": "26615836"
+  },
+  "release": {
+    "dates": [
+      "2019-11-28"
+    ],
+    "platforms": [
+      "PS5",
+      "NS",
+      "NS 2",
+      "PS4"
+    ],
+    "genres": [
+      "文字冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PS5 / NS / NS 2 / PS4 / 文字冒险 / 策略 / 2019-11-28"
+  },
+  "cover": {
+    "path": "/covers/douban-26615836.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33450386.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "949eb2af-8e9f-53b3-a088-416683f05311",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26615836",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26615836/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

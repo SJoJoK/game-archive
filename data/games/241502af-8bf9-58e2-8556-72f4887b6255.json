@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "241502af-8bf9-58e2-8556-72f4887b6255",
+  "slug": "douban-36910870",
+  "title": "宇宙机器人",
+  "original_title": "Astro Bot",
+  "full_title": "宇宙机器人 Astro Bot",
+  "external_ids": {
+    "douban": "36910870"
+  },
+  "release": {
+    "dates": [
+      "2024-09-06"
+    ],
+    "platforms": [
+      "PS5"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PS5 / 冒险 / 动作 / 2024-09-06 / 2024-09-06"
+  },
+  "cover": {
+    "path": "/covers/douban-36910870.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34945796.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "14e8890d-660d-5516-8b34-afe2e34336ce",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-03-13",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36910870",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36910870/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

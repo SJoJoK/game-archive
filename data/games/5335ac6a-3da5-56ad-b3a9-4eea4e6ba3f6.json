@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "5335ac6a-3da5-56ad-b3a9-4eea4e6ba3f6",
+  "slug": "douban-27111025",
+  "title": "仁王2",
+  "original_title": null,
+  "full_title": "仁王2",
+  "external_ids": {
+    "douban": "27111025"
+  },
+  "release": {
+    "dates": [
+      "2020-03-12"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 角色扮演 / 动作 / 2020-03-12 / 2020-03-12"
+  },
+  "cover": {
+    "path": "/covers/douban-27111025.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34518952.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "aa9635cc-a4cb-52f4-bbc9-d2d0cae12584",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-06-24",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27111025",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27111025/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

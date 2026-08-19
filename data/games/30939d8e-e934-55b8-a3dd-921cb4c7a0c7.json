@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "30939d8e-e934-55b8-a3dd-921cb4c7a0c7",
+  "slug": "douban-26697497",
+  "title": "博德之门2：增强版",
+  "original_title": "Baldur's Gate II: Enhanced Edition",
+  "full_title": "博德之门2：增强版 Baldur's Gate II: Enhanced Edition",
+  "external_ids": {
+    "douban": "26697497"
+  },
+  "release": {
+    "dates": [
+      "2013-11-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "角色扮演"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / PS4 / XONE / 角色扮演 / 2013-11-14"
+  },
+  "cover": {
+    "path": "/covers/douban-26697497.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29708016.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2caa03f3-9715-55b3-98c7-b13c004bc4ec",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26697497",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26697497/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

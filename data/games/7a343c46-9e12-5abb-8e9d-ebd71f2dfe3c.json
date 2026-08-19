@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "7a343c46-9e12-5abb-8e9d-ebd71f2dfe3c",
+  "slug": "douban-25751037",
+  "title": "杀手：赦免",
+  "original_title": "Hitman: Absolution",
+  "full_title": "杀手：赦免 Hitman: Absolution",
+  "external_ids": {
+    "douban": "25751037"
+  },
+  "release": {
+    "dates": [
+      "2012-11-20"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2012-11-20"
+  },
+  "cover": {
+    "path": "/covers/douban-25751037.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s27101188.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2fd6a1d0-fa7e-557a-ab63-9ceb7c778481",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "25751037",
+        "action": "collect",
+        "url": "https://www.douban.com/game/25751037/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

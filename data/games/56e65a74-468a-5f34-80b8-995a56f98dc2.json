@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "56e65a74-468a-5f34-80b8-995a56f98dc2",
+  "slug": "douban-26652745",
+  "title": "底特律：化身为人",
+  "original_title": "Detroit: Become Human",
+  "full_title": "底特律：化身为人 Detroit: Become Human",
+  "external_ids": {
+    "douban": "26652745"
+  },
+  "release": {
+    "dates": [
+      "2018-05-25"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "PS4"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / PS4 / 冒险 / 动作 / 2018-05-25 / 2018-05-25"
+  },
+  "cover": {
+    "path": "/covers/douban-26652745.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29705432.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "69ce7e3b-7d7e-5e30-b26a-60dbeddc0b7b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26652745",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26652745/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

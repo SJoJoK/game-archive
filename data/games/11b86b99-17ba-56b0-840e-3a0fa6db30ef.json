@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "11b86b99-17ba-56b0-840e-3a0fa6db30ef",
+  "slug": "douban-26784847",
+  "title": "堕灭暴徒",
+  "original_title": "Ruiner",
+  "full_title": "堕灭暴徒 Ruiner",
+  "external_ids": {
+    "douban": "26784847"
+  },
+  "release": {
+    "dates": [
+      "2017-09-26"
+    ],
+    "platforms": [
+      "PC",
+      "LIN",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "射击",
+      "动作"
+    ],
+    "raw_descriptor": "PC / LIN / NS / PS4 / XONE / 乱斗/清版 / 射击 / 动作 / 2017-09-26 / 2017-09-26"
+  },
+  "cover": {
+    "path": "/covers/douban-26784847.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29551233.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "41fee923-f668-5b7f-9cd8-71ee738a87e0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26784847",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26784847/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

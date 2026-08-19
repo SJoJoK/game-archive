@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "3fac8779-3d47-5648-9961-056e3ac2fb1f",
+  "slug": "douban-27135766",
+  "title": "万智牌：竞技场",
+  "original_title": "Magic：The Gathering Arena",
+  "full_title": "万智牌：竞技场 Magic：The Gathering Arena",
+  "external_ids": {
+    "douban": "27135766"
+  },
+  "release": {
+    "dates": [
+      "2018-01-01",
+      "2018-09-27"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "IPHN",
+      "ANDR"
+    ],
+    "genres": [
+      "卡牌",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / IPHN / ANDR / 卡牌 / 策略 / 2018-01-01 / 2018-09-27"
+  },
+  "cover": {
+    "path": "/covers/douban-27135766.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s29754512.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4f693731-c57e-590b-a344-5fae1d292a8b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27135766",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27135766/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

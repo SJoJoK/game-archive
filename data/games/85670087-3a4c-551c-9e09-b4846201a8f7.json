@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "85670087-3a4c-551c-9e09-b4846201a8f7",
+  "slug": "douban-35554516",
+  "title": "暖雪",
+  "original_title": "Warm Snow",
+  "full_title": "暖雪 Warm Snow",
+  "external_ids": {
+    "douban": "35554516"
+  },
+  "release": {
+    "dates": [
+      "2022-01-19"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / PS5 / XSX / NS / PS4 / XONE / 乱斗/清版 / 角色扮演 / 动作 / 2022-01-19 / 2022-01-19"
+  },
+  "cover": {
+    "path": "/covers/douban-35554516.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34395580.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "35f35f03-65c4-5793-aede-b7e30b50dc89",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35554516",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35554516/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

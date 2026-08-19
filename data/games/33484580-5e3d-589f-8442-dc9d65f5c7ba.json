@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "33484580-5e3d-589f-8442-dc9d65f5c7ba",
+  "slug": "douban-30434274",
+  "title": "武士零",
+  "original_title": "Katana ZERO",
+  "full_title": "武士零 Katana ZERO",
+  "external_ids": {
+    "douban": "30434274"
+  },
+  "release": {
+    "dates": [
+      "2019-04-18"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "NS",
+      "SD",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "乱斗",
+      "清版",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / NS / SD / XONE / 横版过关 / 乱斗/清版 / 动作 / 2019-04-18 / 2019-04-18"
+  },
+  "cover": {
+    "path": "/covers/douban-30434274.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33518692.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c8e8d24d-49d4-5943-aeb6-dd251e44b1b2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30434274",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30434274/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

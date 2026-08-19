@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "4b328d02-b0f2-52af-ac62-0ce47111772b",
+  "slug": "douban-35396211",
+  "title": "最终幻想7 重启 间奏",
+  "original_title": "FINAL FANTASY VII REMAKE INTERGRADE",
+  "full_title": "最终幻想7 重启 间奏 FINAL FANTASY VII REMAKE INTERGRADE",
+  "external_ids": {
+    "douban": "35396211"
+  },
+  "release": {
+    "dates": [
+      "2021-06-10"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS 2"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS 2 / 角色扮演 / 冒险 / 动作 / 2021-06-10 / 2021-06-10"
+  },
+  "cover": {
+    "path": "/covers/douban-35396211.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33923357.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6d80bccf-1e78-5210-9861-58d3afe85e24",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35396211",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35396211/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

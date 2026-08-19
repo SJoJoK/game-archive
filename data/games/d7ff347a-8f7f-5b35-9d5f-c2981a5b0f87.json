@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "d7ff347a-8f7f-5b35-9d5f-c2981a5b0f87",
+  "slug": "douban-10758454",
+  "title": "暗黑破坏神2：毁灭之王",
+  "original_title": "Diablo II: Lord of Destruction",
+  "full_title": "暗黑破坏神2：毁灭之王 Diablo II: Lord of Destruction",
+  "external_ids": {
+    "douban": "10758454"
+  },
+  "release": {
+    "dates": [
+      "2001-06-29"
+    ],
+    "platforms": [
+      "PC",
+      "MAC"
+    ],
+    "genres": [
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / 角色扮演 / 动作 / 2001-06-29"
+  },
+  "cover": {
+    "path": "/covers/douban-10758454.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s25809809.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6e7e554a-3fd1-51fa-8f83-ac0fab59231b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10758454",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10758454/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

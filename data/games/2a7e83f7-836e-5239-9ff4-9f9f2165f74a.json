@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "2a7e83f7-836e-5239-9ff4-9f9f2165f74a",
+  "slug": "douban-26779853",
+  "title": "Refunct",
+  "original_title": null,
+  "full_title": "Refunct",
+  "external_ids": {
+    "douban": "26779853"
+  },
+  "release": {
+    "dates": [
+      "2015-10-16"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / 冒险 / 动作 / 2015-10-16"
+  },
+  "cover": {
+    "path": "/covers/douban-26779853.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s28662809.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2944a145-4146-5859-b11b-502222eccbca",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26779853",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26779853/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

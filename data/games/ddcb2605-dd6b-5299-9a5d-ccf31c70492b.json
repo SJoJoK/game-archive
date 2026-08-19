@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "ddcb2605-dd6b-5299-9a5d-ccf31c70492b",
+  "slug": "douban-27016363",
+  "title": "风来之国",
+  "original_title": "Eastward",
+  "full_title": "风来之国 Eastward",
+  "external_ids": {
+    "douban": "27016363"
+  },
+  "release": {
+    "dates": [
+      "2021-09-16"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "NS"
+    ],
+    "genres": [
+      "益智",
+      "角色扮演",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / NS / 益智 / 角色扮演 / 冒险 / 2021-09-16 / 2021-09-16"
+  },
+  "cover": {
+    "path": "/covers/douban-27016363.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33969133.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "f25be266-bc06-5d4e-95f0-81f29ddc5109",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27016363",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27016363/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

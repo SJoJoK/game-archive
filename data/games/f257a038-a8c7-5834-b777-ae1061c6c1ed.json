@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "f257a038-a8c7-5834-b777-ae1061c6c1ed",
+  "slug": "douban-26366741",
+  "title": "命运石之门",
+  "original_title": "STEINS;GATE",
+  "full_title": "命运石之门 STEINS;GATE",
+  "external_ids": {
+    "douban": "26366741"
+  },
+  "release": {
+    "dates": [
+      "2009-10-15"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS3",
+      "X360",
+      "VITA",
+      "PSP"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / NS / PS3 / X360 / VITA / PSP / 文字冒险 / 2009-10-15 / 2009-10-15"
+  },
+  "cover": {
+    "path": "/covers/douban-26366741.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29496080.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "4afa06ee-6e91-5181-9f2c-dedba5e56179",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26366741",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26366741/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

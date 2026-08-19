@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "9d71ad61-4262-5a6f-9dc8-fa4c06aed87f",
+  "slug": "douban-26983425",
+  "title": "死亡细胞",
+  "original_title": "Dead Cells",
+  "full_title": "死亡细胞 Dead Cells",
+  "external_ids": {
+    "douban": "26983425"
+  },
+  "release": {
+    "dates": [
+      "2018-08-07"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "PS5",
+      "XSX",
+      "NS",
+      "NS 2",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / PS5 / XSX / NS / NS 2 / SD / PS4 / XONE / 横版过关 / 冒险 / 动作 / 2018-08-07 / 2018-08-07"
+  },
+  "cover": {
+    "path": "/covers/douban-26983425.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s29495525.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "95d90773-7f12-504f-b31d-49e55f850e30",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26983425",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26983425/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

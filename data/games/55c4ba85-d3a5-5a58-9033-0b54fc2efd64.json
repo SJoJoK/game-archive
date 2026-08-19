@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "55c4ba85-d3a5-5a58-9033-0b54fc2efd64",
+  "slug": "douban-27596589",
+  "title": "杀戮尖塔",
+  "original_title": "Slay the Spire",
+  "full_title": "杀戮尖塔 Slay the Spire",
+  "external_ids": {
+    "douban": "27596589"
+  },
+  "release": {
+    "dates": [
+      "2019-01-23"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "SD",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "卡牌",
+      "角色扮演",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / NS / SD / PS4 / XONE / 卡牌 / 角色扮演 / 策略 / 2019-01-23"
+  },
+  "cover": {
+    "path": "/covers/douban-27596589.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29848431.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "b9df12d4-3565-5159-aa25-bad52383d343",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27596589",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27596589/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

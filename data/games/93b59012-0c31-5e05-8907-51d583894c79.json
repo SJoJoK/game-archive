@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "93b59012-0c31-5e05-8907-51d583894c79",
+  "slug": "douban-35496235",
+  "title": "银河战士 生存恐惧 メトロイド ドレッド",
+  "original_title": null,
+  "full_title": "银河战士 生存恐惧 メトロイド ドレッド",
+  "external_ids": {
+    "douban": "35496235"
+  },
+  "release": {
+    "dates": [
+      "2021-10-08"
+    ],
+    "platforms": [
+      "NS"
+    ],
+    "genres": [
+      "横版过关",
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "NS / 横版过关 / 射击 / 冒险 / 动作 / 2021-10-08 / 2021-10-08"
+  },
+  "cover": {
+    "path": "/covers/douban-35496235.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s33923351.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "222c6def-9440-582d-9a3d-f4930d4090b0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35496235",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35496235/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

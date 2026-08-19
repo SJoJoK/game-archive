@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "6937562a-34a4-5bd2-8cd5-aa6e6900bcbe",
+  "slug": "douban-27162657",
+  "title": "人狼村之谜 レイジングループ",
+  "original_title": null,
+  "full_title": "人狼村之谜 レイジングループ",
+  "external_ids": {
+    "douban": "27162657"
+  },
+  "release": {
+    "dates": [
+      "2015-12-03"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "ANDR",
+      "NS",
+      "PS4",
+      "VITA"
+    ],
+    "genres": [
+      "文字冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / ANDR / NS / PS4 / VITA / 文字冒险 / 2015-12-03"
+  },
+  "cover": {
+    "path": "/covers/douban-27162657.jpg",
+    "source_url": "https://img2.doubanio.com/lpic/s29681161.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e3c9f794-8e57-5181-990a-cd58f81746a6",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-07-17",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "27162657",
+        "action": "collect",
+        "url": "https://www.douban.com/game/27162657/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

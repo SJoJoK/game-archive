@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "32d236a2-118a-58ec-8c56-58c867a56882",
+  "slug": "douban-34783182",
+  "title": "暗影火炬城",
+  "original_title": "F.I.S.T.: Forged In Shadow Torch",
+  "full_title": "暗影火炬城 F.I.S.T.: Forged In Shadow Torch",
+  "external_ids": {
+    "douban": "34783182"
+  },
+  "release": {
+    "dates": [
+      "2021-09-07"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4"
+    ],
+    "genres": [
+      "横版过关",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / 横版过关 / 冒险 / 动作 / 2021-09-07 / 2021-09-07"
+  },
+  "cover": {
+    "path": "/covers/douban-34783182.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33448873.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d3c1c39d-a26f-5df6-b767-10933c03bf9d",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-08-30",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34783182",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34783182/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "2a1a40fe-fc9e-51a1-9cb4-6c0117c3236d",
+  "slug": "douban-10734178",
+  "title": "军团要塞2",
+  "original_title": "Team Fortress 2",
+  "full_title": "军团要塞2 Team Fortress 2",
+  "external_ids": {
+    "douban": "10734178"
+  },
+  "release": {
+    "dates": [
+      "2007-10-09"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "第一人称射击",
+      "大型多人在线"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / PS3 / X360 / 第一人称射击 / 大型多人在线 / 2007-10-09"
+  },
+  "cover": {
+    "path": "/covers/douban-10734178.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s27292522.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "1cd71063-bb12-5d4a-a756-c542f65ace56",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "10734178",
+        "action": "collect",
+        "url": "https://www.douban.com/game/10734178/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

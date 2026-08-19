@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "018fc5e7-1e3c-523e-ba7a-50e39df457b8",
+  "slug": "douban-36087617",
+  "title": "赛博朋克",
+  "original_title": "2077：往日之影 Cyberpunk 2077: Phantom Liberty",
+  "full_title": "赛博朋克 2077：往日之影 Cyberpunk 2077: Phantom Liberty",
+  "external_ids": {
+    "douban": "36087617"
+  },
+  "release": {
+    "dates": [
+      "2023-09-26"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "NS 2"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / NS 2 / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2023-09-26 / 2023-09-26"
+  },
+  "cover": {
+    "path": "/covers/douban-36087617.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34656585.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a2cf477b-6490-5fb7-9b1e-db6dae2e9dd0",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2023-10-02",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36087617",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36087617/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

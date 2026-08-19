@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "6fc6e344-102a-5c50-839f-bf82fa121a17",
+  "slug": "douban-26816459",
+  "title": "掠食",
+  "original_title": "Prey",
+  "full_title": "掠食 Prey",
+  "external_ids": {
+    "douban": "26816459"
+  },
+  "release": {
+    "dates": [
+      "2017-05-05"
+    ],
+    "platforms": [
+      "PC",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "第一人称射击",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS4 / XONE / 第一人称射击 / 角色扮演 / 冒险 / 动作 / 2017-05-05 / 2017-05-05"
+  },
+  "cover": {
+    "path": "/covers/douban-26816459.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s29294478.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "9559678b-139f-5eca-9b6f-f2140004421a",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26816459",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26816459/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

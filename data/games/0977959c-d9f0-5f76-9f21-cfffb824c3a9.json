@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "0977959c-d9f0-5f76-9f21-cfffb824c3a9",
+  "slug": "douban-35340157",
+  "title": "文字游戏 文字遊戲",
+  "original_title": null,
+  "full_title": "文字游戏 文字遊戲",
+  "external_ids": {
+    "douban": "35340157"
+  },
+  "release": {
+    "dates": [
+      "2022-01-21"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "NS"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / NS / 冒险 / 动作 / 2022-01-21 / 2022-01-21"
+  },
+  "cover": {
+    "path": "/covers/douban-35340157.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s33812925.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ccbb44e2-2ef3-5f1c-9b3a-cfcd8086ed99",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35340157",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35340157/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

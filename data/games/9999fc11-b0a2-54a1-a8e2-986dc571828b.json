@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "9999fc11-b0a2-54a1-a8e2-986dc571828b",
+  "slug": "douban-35441939",
+  "title": "三伏",
+  "original_title": null,
+  "full_title": "三伏",
+  "external_ids": {
+    "douban": "35441939"
+  },
+  "release": {
+    "dates": [
+      "2023-07-28"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "横版过关",
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / 横版过关 / 益智 / 冒险 / 2023-07-28 / 2023-07-28"
+  },
+  "cover": {
+    "path": "/covers/douban-35441939.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33978412.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "90c44340-e994-594a-9e92-1b661389b8f8",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-02-14",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35441939",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35441939/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

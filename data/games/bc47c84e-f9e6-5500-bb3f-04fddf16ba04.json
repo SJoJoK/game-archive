@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "bc47c84e-f9e6-5500-bb3f-04fddf16ba04",
+  "slug": "douban-26290272",
+  "title": "合金装备V：幻痛",
+  "original_title": "METAL GEAR SOLID V: THE PHANTOM PAIN",
+  "full_title": "合金装备V：幻痛 METAL GEAR SOLID V: THE PHANTOM PAIN",
+  "external_ids": {
+    "douban": "26290272"
+  },
+  "release": {
+    "dates": [
+      "2015-09-01"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "PS4",
+      "XONE",
+      "PS3",
+      "X360"
+    ],
+    "genres": [
+      "射击",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / PS4 / XONE / PS3 / X360 / 射击 / 冒险 / 动作 / 2015-09-01 / 2015-09-01"
+  },
+  "cover": {
+    "path": "/covers/douban-26290272.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s28045405.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "e4dc1a48-7d66-5e93-b118-603a6d17452c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26290272",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26290272/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

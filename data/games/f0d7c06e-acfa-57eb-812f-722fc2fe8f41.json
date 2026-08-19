@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "f0d7c06e-acfa-57eb-812f-722fc2fe8f41",
+  "slug": "douban-20471637",
+  "title": "超越光速",
+  "original_title": "FTL: Faster Than Light",
+  "full_title": "超越光速 FTL: Faster Than Light",
+  "external_ids": {
+    "douban": "20471637"
+  },
+  "release": {
+    "dates": [
+      "2012-09-14"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "IPHN",
+      "IPAD",
+      "ANDR"
+    ],
+    "genres": [
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / IPHN / IPAD / ANDR / 策略 / 2012-09-14"
+  },
+  "cover": {
+    "path": "/covers/douban-20471637.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33444638.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "d0b97c2e-2421-554d-a46f-75053f2afcff",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "20471637",
+        "action": "collect",
+        "url": "https://www.douban.com/game/20471637/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

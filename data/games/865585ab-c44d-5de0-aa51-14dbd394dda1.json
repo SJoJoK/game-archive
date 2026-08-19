@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "865585ab-c44d-5de0-aa51-14dbd394dda1",
+  "slug": "douban-35098364",
+  "title": "烟火",
+  "original_title": null,
+  "full_title": "烟火",
+  "external_ids": {
+    "douban": "35098364"
+  },
+  "release": {
+    "dates": [
+      "2021-02-04"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "genres": [
+      "横版过关",
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / 横版过关 / 益智 / 冒险 / 2021-02-04 / 2021-02-04"
+  },
+  "cover": {
+    "path": "/covers/douban-35098364.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33831199.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "16db21b1-0f8f-5493-8581-b30ece662dd2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35098364",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35098364/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

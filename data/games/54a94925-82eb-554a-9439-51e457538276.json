@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "54a94925-82eb-554a-9439-51e457538276",
+  "slug": "douban-34261532",
+  "title": "博德之门3",
+  "original_title": "Baldur's Gate 3",
+  "full_title": "博德之门3 Baldur's Gate 3",
+  "external_ids": {
+    "douban": "34261532"
+  },
+  "release": {
+    "dates": [
+      "2020-10-07",
+      "2023-08-03"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "PS5",
+      "XSX",
+      "SD"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "策略"
+    ],
+    "raw_descriptor": "PC / MAC / PS5 / XSX / SD / 角色扮演 / 冒险 / 策略 / 2020-10-07 / 2023-08-03"
+  },
+  "cover": {
+    "path": "/covers/douban-34261532.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34612454.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "387153d4-4204-50b3-aaa0-6fadf4704969",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-10-21",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "34261532",
+        "action": "collect",
+        "url": "https://www.douban.com/game/34261532/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

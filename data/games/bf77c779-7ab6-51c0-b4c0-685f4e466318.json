@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "bf77c779-7ab6-51c0-b4c0-685f4e466318",
+  "slug": "douban-33398281",
+  "title": "剑星 스텔라 블레이드",
+  "original_title": null,
+  "full_title": "剑星 스텔라 블레이드",
+  "external_ids": {
+    "douban": "33398281"
+  },
+  "release": {
+    "dates": [
+      "2024-04-26"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "NS 2"
+    ],
+    "genres": [
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / NS 2 / 角色扮演 / 冒险 / 动作 / 2024-04-26 / 2024-04-26"
+  },
+  "cover": {
+    "path": "/covers/douban-33398281.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34852597.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "59e42ee3-60b9-5879-bb90-246c05775796",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-08-13",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "33398281",
+        "action": "collect",
+        "url": "https://www.douban.com/game/33398281/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

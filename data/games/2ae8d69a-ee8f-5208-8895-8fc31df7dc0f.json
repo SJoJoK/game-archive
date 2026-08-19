@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "2ae8d69a-ee8f-5208-8895-8fc31df7dc0f",
+  "slug": "douban-26413481",
+  "title": "赤痕：夜之仪式",
+  "original_title": "Bloodstained: Ritual of the Night",
+  "full_title": "赤痕：夜之仪式 Bloodstained: Ritual of the Night",
+  "external_ids": {
+    "douban": "26413481"
+  },
+  "release": {
+    "dates": [
+      "2019-06-18"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "ANDR",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "横版过关",
+      "角色扮演",
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / ANDR / NS / PS4 / XONE / 横版过关 / 角色扮演 / 冒险 / 动作 / 2019-06-18 / 2019-06-18"
+  },
+  "cover": {
+    "path": "/covers/douban-26413481.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33295900.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "8a41a895-2305-517a-afa2-0b41775975f2",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26413481",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26413481/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

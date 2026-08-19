@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "0f17c4d8-107f-5734-a1cf-38e432063620",
+  "slug": "douban-36487483",
+  "title": "飙酷车神：轰鸣盛典",
+  "original_title": "The Crew Motorfest",
+  "full_title": "飙酷车神：轰鸣盛典 The Crew Motorfest",
+  "external_ids": {
+    "douban": "36487483"
+  },
+  "release": {
+    "dates": [
+      "2023-09-14"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS 2",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "竞速"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS 2 / PS4 / XONE / 竞速 / 2023-09-14 / 2023-09-14"
+  },
+  "cover": {
+    "path": "/covers/douban-36487483.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s34594247.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "cb924295-f9c8-5be6-a794-d0a8c354ca1b",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2026-05-12",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "36487483",
+        "action": "collect",
+        "url": "https://www.douban.com/game/36487483/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

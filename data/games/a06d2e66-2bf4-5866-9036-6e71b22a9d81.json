@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "a06d2e66-2bf4-5866-9036-6e71b22a9d81",
+  "slug": "douban-35043884",
+  "title": "幽灵行者",
+  "original_title": "Ghostrunner",
+  "full_title": "幽灵行者 Ghostrunner",
+  "external_ids": {
+    "douban": "35043884"
+  },
+  "release": {
+    "dates": [
+      "2020-10-28"
+    ],
+    "platforms": [
+      "PC",
+      "PS5",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "乱斗",
+      "清版",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / XSX / NS / PS4 / XONE / 乱斗/清版 / 动作 / 2020-10-28 / 2020-10-28"
+  },
+  "cover": {
+    "path": "/covers/douban-35043884.jpg",
+    "source_url": "https://img3.doubanio.com/lpic/s33749247.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "6f6fd380-ef54-54c8-ad88-f3258a546ff8",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35043884",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35043884/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

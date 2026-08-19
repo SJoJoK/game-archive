@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "14b16829-01d2-5a4b-b4cc-b3a241964892",
+  "slug": "douban-35284125",
+  "title": "漫威蜘蛛侠 复刻版",
+  "original_title": "Marvel's Spider-Man Remastered",
+  "full_title": "漫威蜘蛛侠 复刻版 Marvel's Spider-Man Remastered",
+  "external_ids": {
+    "douban": "35284125"
+  },
+  "release": {
+    "dates": [
+      "2020-11-12"
+    ],
+    "platforms": [
+      "PC",
+      "PS5"
+    ],
+    "genres": [
+      "冒险",
+      "动作"
+    ],
+    "raw_descriptor": "PC / PS5 / 冒险 / 动作 / 2020-11-12 / 2020-11-12"
+  },
+  "cover": {
+    "path": "/covers/douban-35284125.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s34850064.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "c4616c88-29d0-5730-bfd7-e199a1522895",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2025-12-13",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35284125",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35284125/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

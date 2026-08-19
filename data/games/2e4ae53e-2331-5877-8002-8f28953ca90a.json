@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "2e4ae53e-2331-5877-8002-8f28953ca90a",
+  "slug": "douban-30374897",
+  "title": "雨中冒险2",
+  "original_title": "Risk of Rain 2",
+  "full_title": "雨中冒险2 Risk of Rain 2",
+  "external_ids": {
+    "douban": "30374897"
+  },
+  "release": {
+    "dates": [
+      "2020-08-11"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE",
+      "Stadia"
+    ],
+    "genres": [
+      "射击",
+      "角色扮演",
+      "动作"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / Stadia / 射击 / 角色扮演 / 动作 / 2020-08-11 / 2020-08-11"
+  },
+  "cover": {
+    "path": "/covers/douban-30374897.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s33664869.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "a236a978-60b1-536d-b6c5-b482a9290868",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "30374897",
+        "action": "collect",
+        "url": "https://www.douban.com/game/30374897/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

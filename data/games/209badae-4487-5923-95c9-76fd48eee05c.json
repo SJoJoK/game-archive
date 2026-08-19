@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "209badae-4487-5923-95c9-76fd48eee05c",
+  "slug": "douban-26308123",
+  "title": "看火人",
+  "original_title": "Firewatch",
+  "full_title": "看火人 Firewatch",
+  "external_ids": {
+    "douban": "26308123"
+  },
+  "release": {
+    "dates": [
+      "2016-02-10"
+    ],
+    "platforms": [
+      "PC",
+      "MAC",
+      "LIN",
+      "XSX",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "冒险"
+    ],
+    "raw_descriptor": "PC / MAC / LIN / XSX / NS / PS4 / XONE / 冒险 / 2016-02-10 / 2016-02-10"
+  },
+  "cover": {
+    "path": "/covers/douban-26308123.jpg",
+    "source_url": "https://img9.doubanio.com/lpic/s27989874.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "2795bb45-c6af-583f-8deb-bc2198ed8e7c",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26308123",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26308123/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

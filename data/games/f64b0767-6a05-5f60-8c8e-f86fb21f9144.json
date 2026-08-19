@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "f64b0767-6a05-5f60-8c8e-f86fb21f9144",
+  "slug": "douban-26339586",
+  "title": "幽灵诡计 ゴーストトリック",
+  "original_title": null,
+  "full_title": "幽灵诡计 ゴーストトリック",
+  "external_ids": {
+    "douban": "26339586"
+  },
+  "release": {
+    "dates": [
+      "2010-06-19"
+    ],
+    "platforms": [
+      "PC",
+      "IPHN",
+      "IPAD",
+      "NS",
+      "PS4",
+      "DS"
+    ],
+    "genres": [
+      "文字冒险",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / IPHN / IPAD / NS / PS4 / DS / 文字冒险 / 冒险 / 2010-06-19"
+  },
+  "cover": {
+    "path": "/covers/douban-26339586.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s9127259.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "ffe14eb0-77db-5e6e-8261-e28048310c83",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2022-04-28",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "26339586",
+        "action": "collect",
+        "url": "https://www.douban.com/game/26339586/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}

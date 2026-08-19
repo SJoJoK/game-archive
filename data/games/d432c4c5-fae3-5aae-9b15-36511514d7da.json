@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "d432c4c5-fae3-5aae-9b15-36511514d7da",
+  "slug": "douban-35513825",
+  "title": "AI：梦境档案 涅槃肇始 AI: The Somnium Files - nirvanA Initiative",
+  "original_title": null,
+  "full_title": "AI：梦境档案 涅槃肇始 AI: The Somnium Files - nirvanA Initiative",
+  "external_ids": {
+    "douban": "35513825"
+  },
+  "release": {
+    "dates": [
+      "2022-06-23",
+      "2022-06-24"
+    ],
+    "platforms": [
+      "PC",
+      "NS",
+      "PS4",
+      "XONE"
+    ],
+    "genres": [
+      "文字冒险",
+      "益智",
+      "冒险"
+    ],
+    "raw_descriptor": "PC / NS / PS4 / XONE / 文字冒险 / 益智 / 冒险 / 2022-06-23 / 2022-06-24"
+  },
+  "cover": {
+    "path": "/covers/douban-35513825.jpg",
+    "source_url": "https://img1.doubanio.com/lpic/s34251529.jpg",
+    "source": "douban"
+  },
+  "relations": [],
+  "playthroughs": [
+    {
+      "id": "29c67f0c-836a-5dee-aa8d-634c3b478aa5",
+      "status": "completed",
+      "platform": null,
+      "edition": null,
+      "finished": null,
+      "recorded_at": "2024-08-20",
+      "note": null,
+      "tags": [],
+      "source": {
+        "provider": "douban",
+        "item_id": "35513825",
+        "action": "collect",
+        "url": "https://www.douban.com/game/35513825/",
+        "imported_at": "2026-08-19T14:28:37.570Z"
+      }
+    }
+  ]
+}
